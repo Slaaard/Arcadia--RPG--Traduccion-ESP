@@ -1,0 +1,251 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "1BC4C82E0DE96AE4"
+	group: "3368DAD22055D0D9"
+	icon: "cataclysm:abyss_eye"
+	id: "1BC4C82E0DE96AE4"
+	images: [
+		{
+			click: "#43289BB673DA3A01"
+			dependency: "13DEC98C19BDA42A"
+			height: 1.0d
+			hover: ["The future is yet to be seen..."]
+			image: "enigmaticlegacy:item/abyssal_heart"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			click: "#13DEC98C19BDA42A"
+			dependency: "3D0635E384C040E0"
+			height: 1.0d
+			hover: ["...!"]
+			image: "enigmaticlegacy:item/enigmatic_eye_dormant_2"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.0d
+			y: 1.7d
+		}
+		{
+			click: "#0EFC99330CC068FD"
+			height: 1.0d
+			hover: ["..."]
+			image: "enigmaticlegacy:item/enigmatic_eye_dormant"
+			rotation: 0.0d
+			width: 1.0d
+			x: -1.7d
+			y: 0.0d
+		}
+		{
+			click: "#3D0635E384C040E0"
+			dependency: "0EFC99330CC068FD"
+			height: 1.0d
+			hover: ["...?"]
+			image: "enigmaticlegacy:item/enigmatic_eye_dormant_1"
+			rotation: 0.0d
+			width: 1.0d
+			x: 1.7d
+			y: 0.0d
+		}
+		{
+			height: 5.0d
+			image: "forbidden_arcanus:textures/effect/magic_circle/outer/absolute.png"
+			order: -10
+			rotation: 0.0d
+			width: 5.0d
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Así que, lo has encontrado. El símbolo que no debió ser hallado. Descorriste la piel de tu mundo y descubriste el capítulo oculto, la cicatriz en tu crónica. Crees haberlo encontrado gracias a tu propia astucia. Un mortal ingenioso, siguiendo un rastro de susurros."
+				""
+				"Estás equivocado."
+				""
+				"Esa marca... ese &o&9Símbolo del Vacío&r&r... no es una llave que encontraste. Es un ojo que &ose abrió&r. Ha estado observando, esperando en el silencio entre mundos, y en ti, ha encontrado un reflejo. Ha llamado a ti, y en tu arrogancia, has respondido. Y al responder, has llamado &7a mí&r."
+			]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "enigmaticlegacy:item/enigmatic_eye_dormant"
+				}
+			}
+			id: "0EFC99330CC068FD"
+			secret: true
+			size: 1.0E-6d
+			tasks: [{
+				id: "39FBE2C258A88EC9"
+				title: "El Susurro en el Tuétano"
+				type: "checkmark"
+			}]
+			title: "El Eco en el Vacío"
+			x: -1.7d
+			y: 0.0d
+		}
+		{
+			description: [
+				"No busques respuestas sobre los dioses que conoces. Son niños, jugando con la luz. El artefacto que ahora buscas no &ofue hecho&r. Fue &omanifestado&r por una mente antediluviana, un ser que durmió en el frío y oscuro océano del potencial antes de que la primera estrella fuera encendida."
+				""
+				"Es una promesa. Un pacto de poder. Llama a mortales y seres superiores por igual, susurrando sobre riquezas incalculables, de un poder inconmensurable, de la capacidad de deshacer a tus enemigos y reescribir tu destino."
+				""
+				"Esta es su primera, y &4más amable&r, decepción."
+				""
+				"Innumerables almas han sido atraídas por esta promesa. Reyes, hechiceros, &bsemidioses&r. Todos se creyeron la excepción. Creyeron, a través de la arrogancia o la ignorancia, que podrían aprovechar su poder, que podrían controlar el abismo. Sus gritos se han desvanecido hace mucho tiempo. Su sufrimiento... desafía toda descripción."
+			]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "enigmaticlegacy:item/enigmatic_eye_dormant_1"
+				}
+			}
+			id: "3D0635E384C040E0"
+			secret: true
+			size: 1.0E-6d
+			tasks: [{
+				id: "688DF19FF4657F93"
+				title: "El Sendero de la Luz Decreciente."
+				type: "checkmark"
+			}]
+			title: "La Voluntad Antediluviana"
+			x: 1.7d
+			y: 0.0d
+		}
+		{
+			description: [
+				"Debes comprender: este artefacto no es una herramienta. No es una espada que puedas enfundar ni una corona que puedas quitarte."
+				""
+				"Tocarlo es ser reconocido por él. Llevártelo puesto... es entrar en un pacto."
+				""
+				"Se fusionará con tu mismísima alma. Se entrelazará con tu destino, convirtiéndose en una parte de ti, inseparables. Incluso en la muerte, no seréis separados."
+				""
+				"Exigirá un precio. Un precio incesante y agonizante. Hará que tus cicatrices sangren abiertas como heridas frescas. Convertirá a la bestia indiferente en un cazador voraz, sintiendo la plaga que llevas. Tu armadura se sentirá como papel, tu fuerza fallará contra los horrores que acechan en la oscuridad. La propia llama se aferrará a ti, negándose a morir. Y con cada tropiezo, cada fracaso, cada muerte... desgarrará otro fragmento de tu alma, dejándote progresivamente menos... &otú&r."
+			]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "enigmaticlegacy:item/enigmatic_eye_dormant_2"
+				}
+			}
+			id: "13DEC98C19BDA42A"
+			secret: true
+			size: 1.0E-6d
+			tasks: [{
+				id: "6E67287D46EC19A5"
+				title: "El Precio de la Transformación."
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 1.7d
+		}
+		{
+			dependencies: ["0E078D24C0A27566"]
+			description: [
+				"Has escuchado la advertencia. Te han mostrado el camino del tormento. Y sin embargo, sigues aquí. El vacío te observa, y yo soy su voz. Lo buscaste. Abriste el libro. No puedes desver lo que has visto."
+				""
+				"Ahora, debes elegir."
+				""
+				"¡Contemplad! El Anillo de las Siete Maldiciones."
+				""
+				"Guarda un poder sin igual, fiel a su promesa. El poder de lograr hazañas que de otro modo serían imposibles. Pero este poder está encadenado a un sufrimiento igualmente absoluto. Ofrece siete bendiciones, pero exige siete maldiciones a cambio."
+				""
+				"El Anillo está aquí. Es tuyo. Pero La Elección permanece."
+				""
+				"¿Aceptarás &4las maldiciones&r, atando tu mismísima alma a este tormento eterno a cambio de sus oscuras bendiciones?"
+				""
+				"¿O &brechazarás las bendiciones&r, arrojando este relicario de vuelta al vacío y marchándote, sabiendo para siempre el poder que rehusaste?"
+				""
+				"Elige, mortal. Tu destino aguarda a su amo."
+			]
+			disable_toast: true
+			icon: "enigmaticlegacy:cursed_ring"
+			id: "448FF36DB55A9BA0"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					id: "3B58A985D45900BF"
+					item: "enigmaticlegacy:cursed_ring"
+					team_reward: false
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "/setnoringtime @p 0"
+					elevate_perms: true
+					id: "4289C7C155CC54AB"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "pentagon"
+			size: 1.25d
+			subtitle: "Reclama tu Anillo de las Siete Maldiciones."
+			tasks: [{
+				disable_toast: true
+				id: "29C87EA6BD17D4E2"
+				title: "¡Reclama!"
+				type: "checkmark"
+			}]
+			title: "La Elección."
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			disable_toast: true
+			id: "43289BB673DA3A01"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/execute as @p at @p run effect give @p minecraft:levitation 20 2"
+					elevate_perms: true
+					id: "74F79CD20DE45AAB"
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/execute as @p at @p run effect give @p regeneration 15 2"
+					elevate_perms: true
+					id: "7B5BAB75CA5BAB28"
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/execute as @p at @p run closeguiscreen"
+					elevate_perms: true
+					id: "25FED42CBF04211A"
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/execute as @p at @p run title @p actionbar [\"An unforeseen force pulls you off the ground \"]"
+					elevate_perms: true
+					id: "5D64954F6B675B31"
+					silent: true
+					type: "command"
+				}
+			]
+			secret: true
+			size: 1.0E-6d
+			subtitle: "Contempla el Vacío."
+			tasks: [{
+				id: "5E4CA026B60EA8AA"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+	title: "..."
+}

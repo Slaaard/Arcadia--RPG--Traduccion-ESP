@@ -1,0 +1,2643 @@
+{
+	autofocus_id: "1D4C42DAF914FDAC"
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "traveling"
+	group: "478F493742D3F387"
+	icon: {
+		Count: 1
+		id: "sophisticatedbackpacks:backpack"
+		tag: {
+			borderColor: 3949738
+			clothColor: 3949738
+		}
+	}
+	id: "1D24C398A990FE26"
+	images: [
+		{
+			height: 5.0d
+			image: "loe:textures/other/bandit-arcadia1.png"
+			order: 1
+			rotation: 0.0d
+			width: 15.0d
+			x: 7.5d
+			y: -7.5d
+		}
+		{
+			click: "#1816EBC6544A9E83"
+			height: 1.0d
+			image: "minecraft:textures/gui/sprites/widget/page_backward.png"
+			rotation: 0.0d
+			width: 1.7692307692307692d
+			x: -10.0d
+			y: 0.5d
+		}
+		{
+			height: 2.7d
+			image: "loe:textures/other/alerus_lore.png"
+			rotation: 0.0d
+			width: 15.0d
+			x: 1.5714285714285694d
+			y: -2.2857142857142847d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Bienvenida al mundo de Arcadia."
+				""
+				"Este es el comienzo de tus aventuras, aquí comienza tu nueva vida."
+				""
+				"Viaja por las tierras, construye un imperio y lucha contra monstruos ancestrales en una frenética búsqueda de más poder."
+				""
+				"Un potencial infinito te aguarda, ahora aventúrate y &2¡RECLAMA LO QUE TE PERTENECE POR DERECHO!&f"
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:shield"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1D4C42DAF914FDAC"
+			rewards: [
+				{
+					auto: "no_toast"
+					id: "0DFA005289A34B0D"
+					item: "valhelsia_structures:white_sleeping_bag"
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					count: 4
+					id: "5840B99016B19129"
+					item: "minecraft:torch"
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			subtitle: "Es peligroso aventurarse solo."
+			tasks: [
+				{
+					dimension: "minecraft:overworld"
+					disable_toast: true
+					icon: {
+						Count: 1
+						id: "minecraft:shield"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "4E9E1C0C684109C0"
+					title: "El Mundo de &l&aArcadia!"
+					type: "dimension"
+				}
+				{
+					id: "09D3CE8F9D56C037"
+					item: {
+						Count: 1
+						id: "minecraft:wooden_sword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			x: -3.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4FD482871FCF2831"]
+			dependency_requirement: "one_started"
+			description: ["Corriste y saltaste bastante para llegar hasta aquí. Descansa, aventurero."]
+			id: "182B71F1B42077BC"
+			rewards: [
+				{
+					id: "3BFE88F52DBF2FFE"
+					item: "skillcloaks:agility_cloak"
+					type: "item"
+				}
+				{
+					id: "5E3CAB5A505ACC29"
+					item: "skillcloaks:agility_hood"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2FA62B4DEF1B7143"
+					table_id: 7425475955515657121L
+					type: "loot"
+				}
+				{
+					count: 2
+					id: "7A55D86A21DF37EA"
+					item: "paraglider:stamina_vessel"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					icon: {
+						Count: 1
+						id: "artifacts:rooted_boots"
+						tag: {
+							abilities: {
+								devouring: {
+									points: 0
+									stats: {
+										frequency: 120.21476d
+									}
+									temp: {
+										ticking: 1b
+									}
+								}
+							}
+						}
+					}
+					id: "11B9BD0672D09731"
+					stat: "minecraft:sprint_one_cm"
+					type: "stat"
+					value: 160000
+				}
+				{
+					icon: {
+						Count: 1
+						id: "eidolon:summoning_staff"
+						tag: {
+							selected: 0
+						}
+					}
+					id: "25E972475C01E31A"
+					stat: "minecraft:jump"
+					type: "stat"
+					value: 3200
+				}
+			]
+			title: "Nómada"
+			x: -6.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["32A79C8E0246F46B"]
+			description: ["Botín es un mod que añade contenedores instanciados por jugador con toneladas de objetos valiosos. ¡Abre suficientes de estos y obtendrás algo para conmemorar tu codicia!"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "73945EE6D8B667AC"
+			rewards: [{
+				id: "3E8973BC129E9F55"
+				item: "coinsje:iron_coin"
+				type: "item"
+			}]
+			shape: "octagon"
+			subtitle: "¡Hay de sobra para todos!"
+			tasks: [{
+				advancement: "lootr:100loot"
+				criterion: ""
+				id: "7A508F9E60BDA26A"
+				type: "advancement"
+			}]
+			title: "Abre 100 Cofres de Botín"
+			x: -7.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["58C607A4668C5733"]
+			description: ["Eh... podría haber cosas peligrosas viviendo en él, eso sí. Practica tu nado crol, ¡lo necesitarás para cruzar ese cuerpo de agua lo suficientemente rápido como para salir con casi toda la piel intacta!"]
+			icon: "minecraft:oak_boat"
+			id: "0434AF51B3C6D102"
+			rewards: [{
+				id: "5813202EB384AFA4"
+				type: "xp"
+				xp: 10
+			}]
+			subtitle: "¡Ay, los mares llaman...!"
+			tasks: [{
+				icon: {
+					Count: 1
+					id: "create:copper_diving_helmet"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "193C1621E4FF689D"
+				stat: "minecraft:swim_one_cm"
+				type: "stat"
+				value: 100
+			}]
+			title: "...y Mar"
+			x: -3.797619047619051d
+			y: 3.499999999999993d
+		}
+		{
+			dependencies: ["0434AF51B3C6D102"]
+			id: "5558A1FF605CA48F"
+			rewards: [
+				{
+					id: "704AC0C2615F0CAB"
+					item: "skillcloaks:fishing_cloak"
+					type: "item"
+				}
+				{
+					id: "7272DF6922EDF90C"
+					item: "skillcloaks:fishing_hood"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2C3C22660DDC3DEF"
+					table_id: 7425475955515657121L
+					type: "loot"
+				}
+				{
+					id: "290FDCBB6662112A"
+					item: "paraglider:stamina_vessel"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			subtitle: "Si tan solo pudiera hablar con los peces..."
+			tasks: [
+				{
+					icon: "aquamirae:fin"
+					id: "2A9C66BBA7A2BFC5"
+					stat: "minecraft:swim_one_cm"
+					type: "stat"
+					value: 15000
+				}
+				{
+					icon: "aquamirae:fin"
+					id: "5E971190CD6D39F2"
+					stat: "minecraft:walk_under_water_one_cm"
+					type: "stat"
+					value: 15000
+				}
+			]
+			title: "AquaHombre"
+			x: -5.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["0434AF51B3C6D102"]
+			id: "0024EA15B5D0A4DD"
+			rewards: [{
+				auto: "invisible"
+				command: "/tellraw @p \"Watcher: Hmmm..  a Shipwreck? Maybe some good loot in there..\""
+				elevate_perms: true
+				id: "0EBE7F43098E0840"
+				title: "mensaje"
+				type: "command"
+			}]
+			tasks: [{
+				id: "2CA0B126C2B01E39"
+				structure: "minecraft:shipwreck"
+				type: "structure"
+			}]
+			title: "¡Una Nave Naufragada!"
+			x: -5.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["0024EA15B5D0A4DD"]
+			id: "33C8AB7E5A1A3F59"
+			rewards: [
+				{
+					id: "18DDFDE7A7016D53"
+					item: "minecraft:heart_of_the_sea"
+					type: "item"
+				}
+				{
+					id: "078BDD676D0EE521"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "59C0C0CE7E251C22"
+					item: "paraglider:stamina_vessel"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			subtitle: "De las profundidades marinas…"
+			tasks: [{
+				id: "288615964C7B3E2E"
+				item: "minecraft:heart_of_the_sea"
+				type: "item"
+			}]
+			title: "Encuentra el Corazon"
+			x: -3.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["34B5593ED765D223"]
+			description: [
+				"Era inevitable. La desgracia, la aventura fallida, un bloque crucial perdido… de una forma u otra, vuestros corazones se fueron."
+				""
+				"Sorprendentemente, ¡eso no fue el End! Apareces del Reino Envuelto de almas con una llave que muestra el camino de regreso a la ubicación de tu muerte prematura y puede desbloquear el cofre para devolverte tus posesiones del mundo."
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: true
+			id: "41B784594D6C0F08"
+			rewards: [
+				{
+					id: "593694A61257CBDE"
+					type: "xp"
+					xp: 10
+				}
+				{
+					auto: "invisible"
+					command: "/tellraw @p \"Watcher: What.. Dead already?? Pathetic...\""
+					elevate_perms: true
+					id: "0D3F73AF0FAF72F5"
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			subtitle: "¡Vaya, qué espeluznante!"
+			tasks: [{
+				advancement: "tombstone:adventure/first_grave"
+				criterion: ""
+				id: "2C78910043D0C921"
+				type: "advancement"
+			}]
+			x: -13.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["32A79C8E0246F46B"]
+			description: ["Una cama portátil que no establecerá un nuevo punto de reaparición. Verdaderamente la mejor opción cuando necesites un poco de descanso durante tus viajes. Descansa tranquilo, Viajero."]
+			id: "2C5D5EAC9E4A4B2E"
+			rewards: [
+				{
+					id: "65DEA3490F0D2CA5"
+					item: "minecraft:campfire"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "146D692B8169B2C2"
+					item: "minecraft:beef"
+					type: "item"
+				}
+			]
+			tasks: [{
+				block: "valhelsia_structures:white_sleeping_bag"
+				block_type: 0
+				id: "66D8FE799E98E52B"
+				replace: false
+				replaced: "minecraft:air"
+				type: "questsadditions:place"
+				value: 1L
+			}]
+			title: "Colocar tu saco de dormir."
+			x: -6.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["2C5D5EAC9E4A4B2E"]
+			description: [
+				"Una parte esencial de cualquier campamento clásico. ¡Cocina algo de carne mientras está en marcha!"
+				""
+			]
+			id: "5F7A0414A10E2DD8"
+			rewards: [{
+				id: "786C61DD1387B5D3"
+				item: {
+					Count: 1
+					id: "minecraft:golden_sword"
+					tag: {
+						Damage: 0
+						Tiered: {
+							Tier: "tiered:standard_tools/uncommon"
+						}
+					}
+				}
+				type: "item"
+			}]
+			subtitle: "¡Útil para la cocina en las primeras etapas del juego!"
+			tasks: [{
+				block: "minecraft:campfire"
+				block_type: 0
+				id: "2D983D4FE35A0F85"
+				replace: false
+				replaced: "minecraft:air"
+				type: "questsadditions:place"
+				value: 1L
+			}]
+			title: "Coloca la Hoguera."
+			x: -6.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["5F7A0414A10E2DD8"]
+			description: [
+				"Muchos expertos argumentarán que cocinar a fuego abierto es el método superior para preparar un delicioso filete."
+				""
+				"No sé si haya alguna forma de distinguir entre un filete cocinado sobre un fuego rugiente, o uno hecho en un horno caliente en este mundo..."
+			]
+			id: "1EFA772AAB0C5A1E"
+			rewards: [{
+				id: "7AE7D0E682F93F80"
+				item: "paraglider:spirit_orb"
+				type: "item"
+			}]
+			subtitle: "¡Filete asado!"
+			tasks: [{
+				count: 4L
+				id: "7336E63184F31A12"
+				item: "minecraft:cooked_beef"
+				type: "item"
+			}]
+			title: "¡Llama-asada Delicia!"
+			x: -9.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["32A79C8E0246F46B"]
+			description: ["Encuentra una Torre completamente normal, totalmente regular."]
+			hide_until_deps_visible: true
+			id: "63E1635A59F6125F"
+			rewards: [{
+				id: "3BB1507F60AA1B70"
+				item: "paraglider:stamina_vessel"
+				type: "item"
+			}]
+			shape: "octagon"
+			subtitle: "¡Qué vista tan impresionante!"
+			tasks: [{
+				advancement: "totw_modded:regular_tower"
+				criterion: ""
+				id: "182BB56DA60F3288"
+				type: "advancement"
+			}]
+			x: -4.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["63E1635A59F6125F"]
+			description: [
+				"¡A disfrutar del vuelo, usa tu ala delta!"
+				""
+				"Este pequeño y útil objeto disminuirá tu caída y te impulsará en la dirección a la que te enfrentas. La lentitud es la clave aquí."
+				""
+				"Vigila tu indicador de resistencia, es limitado y, al agotarse, ¡ya no podrás sostener el planeador!"
+			]
+			id: "27CA777A26318CCF"
+			rewards: [
+				{
+					id: "5A111216E1898A90"
+					item: "paraglider:stamina_vessel"
+					type: "item"
+				}
+				{
+					id: "5F0B4EB6E792BEAE"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			subtitle: "¡Veamos qué hay en la CAJA!"
+			tasks: [{
+				advancement: "paraglider:paraglider"
+				criterion: ""
+				id: "433AE682EED37C88"
+				type: "advancement"
+			}]
+			x: -4.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["6715C9CA02E2B404"]
+			id: "663F48ECD12CF075"
+			rewards: [
+				{
+					count: 5
+					id: "00ED0EDD0969E638"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"dungeons_libraries:built_in_enchantments": { }
+						}
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "01C92332B4BF5019"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"dungeons_libraries:built_in_enchantments": { }
+						}
+						id: "paraglider:spirit_orb"
+					}
+					type: "item"
+				}
+				{
+					command: "/skills add @p ATTACK 1"
+					elevate_perms: true
+					icon: "sophisticatedbackpacks:xp_pump_upgrade"
+					id: "5E84DCBDF2781D4A"
+					title: "Nivel de Ataque"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				entity: "minecraft:zombie"
+				id: "2BBFB892DEAC249A"
+				type: "kill"
+				value: 10L
+			}]
+			x: -0.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["455C07BEAA106F6A"]
+			id: "32CBCACFFCDAB5F8"
+			rewards: [
+				{
+					count: 24
+					id: "1C59B4C807E2409D"
+					item: "minecraft:arrow"
+					type: "item"
+				}
+				{
+					id: "609144FD08963F13"
+					item: "paraglider:spirit_orb"
+					type: "item"
+				}
+				{
+					command: "/skills add @p ATTACK 1"
+					elevate_perms: true
+					icon: "sophisticatedbackpacks:xp_pump_upgrade"
+					id: "569A5F8339E336C4"
+					title: "Nivel de Ataque"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				entity: "minecraft:skeleton"
+				id: "3CB3D5ED5EE973D5"
+				type: "kill"
+				value: 10L
+			}]
+			x: -2.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["387935F2ABDBCF6A"]
+			id: "27B3611A821DC20A"
+			rewards: [
+				{
+					id: "677C5EAEE67AA822"
+					item: "paraglider:heart_container"
+					type: "item"
+				}
+				{
+					id: "6D2D9F5012826B9F"
+					item: "paraglider:spirit_orb"
+					type: "item"
+				}
+				{
+					command: "/skills add @p ATTACK 1"
+					elevate_perms: true
+					icon: "sophisticatedbackpacks:xp_pump_upgrade"
+					id: "5434738461A5D802"
+					title: "Nivel de Ataque"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				entity: "minecraft:creeper"
+				id: "606492D5087A6019"
+				type: "kill"
+				value: 10L
+			}]
+			x: 2.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["5973DD2832C01463"]
+			id: "7DC8473843E1F148"
+			rewards: [
+				{
+					count: 12
+					id: "3F84E8FF52905258"
+					item: "minecraft:string"
+					type: "item"
+				}
+				{
+					id: "25E949E0AE5E6588"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "3374E3CAEC4A8D47"
+					item: "paraglider:spirit_orb"
+					type: "item"
+				}
+				{
+					command: "/skills add @p ATTACK 1"
+					elevate_perms: true
+					icon: "sophisticatedbackpacks:xp_pump_upgrade"
+					id: "4AA92B4F698D9F9D"
+					title: "Nivel de Ataque"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				entity: "minecraft:spider"
+				id: "0784D4D2BF07D10A"
+				type: "kill"
+				value: 10L
+			}]
+			x: 0.5d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"32CBCACFFCDAB5F8"
+				"7DC8473843E1F148"
+				"663F48ECD12CF075"
+				"27B3611A821DC20A"
+			]
+			id: "0A574E9D49743B1C"
+			rewards: [
+				{
+					id: "43B7AFF03AF63655"
+					item: "paraglider:heart_container"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7A4A56EA3B88C56B"
+					table_id: 3407043161375062910L
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			subtitle: "Excelente trabajo"
+			tasks: [{
+				id: "0F0B8AF64AB6DE52"
+				title: "Asesino Aventurero"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["32A79C8E0246F46B"]
+			description: ["Úsalos para viajar rápidamente."]
+			id: "55ACABAFB65EA778"
+			rewards: [
+				{
+					id: "33FB5B40A4BBC9A1"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+				{
+					id: "09BF8610BF85917C"
+					item: {
+						Count: 1
+						id: "minecraft:painting"
+						tag: {
+							EntityTag: {
+								variant: "goblins_tyranny:hunters_in_the_forest"
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			tasks: [{
+				icon: "waystones:waystone"
+				id: "4604434BA3EB62A2"
+				stat: "waystones:waystone_activated"
+				type: "stat"
+				value: 1
+			}]
+			title: "Piedras de Teletransporte Activadas!"
+			x: -3.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["41B784594D6C0F08"]
+			description: [
+				"Combinar tu llave funeraria con los restos calcificados de Ender la imbuye con la habilidad de teletransportarte directamente a la tumba correspondiente."
+				""
+				"Esto también puede lograrse haciendo clic derecho en la llave sobre una tumba que contenga un alma (pequeña esfera púrpura o azul que gira sobre la lápida)."
+			]
+			icon: "tombstone:grave_key"
+			id: "19FEA4DB924DF8A1"
+			rewards: [{
+				count: 2
+				id: "31AAE7427209BF59"
+				item: "forbidden_arcanus:ender_pearl_fragment"
+				type: "item"
+			}]
+			shape: "rsquare"
+			subtitle: "El nuevo /retroceso"
+			tasks: [
+				{
+					id: "751F221CBE599374"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "5B93A3E036DDBB33"
+					item: "tombstone:grave_key"
+					type: "item"
+				}
+			]
+			title: "La Llave Funeraria"
+			x: -12.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["32A79C8E0246F46B"]
+			description: ["Realiza tu primera transacción con un &aAldeano."]
+			id: "513DE71C2CA3DFF7"
+			rewards: [{
+				count: 6
+				id: "7B2ECE1EFE41BF1B"
+				item: "minecraft:emerald"
+				type: "item"
+			}]
+			shape: "octagon"
+			subtitle: "Tanta. Variedad."
+			tasks: [{
+				advancement: "minecraft:adventure/trade"
+				criterion: ""
+				id: "4AE2DE4065298CD0"
+				type: "advancement"
+			}]
+			x: -6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1D4C42DAF914FDAC"]
+			description: [
+				"Si vas a gobernar este lugar, necesitarás conocerlo bien."
+				""
+				"Sal y contempla los paisajes, ¡y conoce gente! Mientras estés afuera, mantén los ojos abiertos para encontrar cosas interesantes que llevar a casa."
+			]
+			disable_toast: true
+			hide_until_deps_visible: true
+			id: "32A79C8E0246F46B"
+			rewards: [{
+				id: "5195171B2DF7BC13"
+				item: "valhelsia_structures:explorers_tent"
+				type: "item"
+			}]
+			shape: "pentagon"
+			subtitle: "Un mundo vasto, ¡y grandes zapatos que llenar!"
+			tasks: [{
+				id: "41EB3197BA001D35"
+				item: {
+					Count: 1
+					id: "minecraft:wooden_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Caminos por Recorrer"
+			x: -6.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["55ACABAFB65EA778"]
+			description: ["Esta pequeña maravilla puede usarse para crear más piedras de camino, o puede ser llevada contigo como un medio portátil para viajar a cualquier piedra de camino que ya hayas descubierto."]
+			icon: {
+				Count: 1
+				id: "waystones:warp_stone"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1C6F0BC071AC9283"
+			rewards: [
+				{
+					count: 2
+					id: "23730F4EE90714D0"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+				{
+					id: "618D87D73F6A92FD"
+					type: "xp"
+					xp: 10
+				}
+			]
+			subtitle: "En tu bolsillo."
+			tasks: [{
+				id: "5E521B488C4DED8C"
+				item: {
+					Count: 1
+					id: "waystones:warp_stone"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Pequeña Piedra de Teletransporte."
+			x: -1.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["55ACABAFB65EA778"]
+			description: [
+				"¿No quieres acceso completamente público? ¿Estás cansado de hacer clic y gastar experiencia obtenida con tanto esfuerzo para moverte entre las construcciones de tu base?"
+				""
+				"¡No te preocupes! ¡La placa de transporte es la más nueva y avanzada en redes de transporte personal!"
+				""
+				"Una vez colocado, puedes hacer clic derecho en la placa de transporte para acceder a su interfaz gráfica y recuperar el precioso Fragmento Sintonizado. Colocando este fragmento en otra placa de transporte, podrás pisar la placa y ser transportado (casi) instantáneamente a la ubicación sintonizada."
+			]
+			icon: "waystones:warp_plate"
+			id: "25128D84B40DA032"
+			rewards: [
+				{
+					id: "5BCA9D2184B0C566"
+					type: "xp"
+					xp: 10
+				}
+				{
+					count: 2
+					id: "06DE521D6CB74487"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "40E2AE78F869ECFF"
+				item: "waystones:warp_plate"
+				type: "item"
+			}]
+			title: "¡Allí estaba... desaparecido!"
+			x: -3.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["55ACABAFB65EA778"]
+			description: [
+				"El transporte Público nunca ha sido tan sencillo."
+				""
+				"Codificar un Sharestone con Color te permite viajar a cualquier otro Sharestone del mismo Color. Utilízalos cuando quieras que un área esté abierta a visitas públicas, como salones de intercambio o granjas de generación de monstruos específicas de dimensión."
+			]
+			id: "6FCD4B3A0D506778"
+			optional: true
+			rewards: [{
+				id: "068EEDF9D55C2AF5"
+				item: "lootbundles:fragment"
+				type: "item"
+			}]
+			subtitle: "¡Ahora con un millón de por ciento menos de espacios confinados!"
+			tasks: [{
+				id: "02FD656DCA2DEF7D"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "waystones:sharestones"
+					}
+				}
+				match_nbt: false
+				title: "Cualquier #piedrasdecamino:piedrascompartidas"
+				type: "item"
+			}]
+			title: "Transporte Público"
+			x: -3.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["1D4C42DAF914FDAC"]
+			description: ["El mundo está lleno de vida. ¡Avanza, obsérvalo, y mata y cómetelo también!"]
+			disable_toast: true
+			hide_until_deps_visible: true
+			id: "34B5593ED765D223"
+			shape: "pentagon"
+			subtitle: "No estás solo ahí fuera..."
+			tasks: [{
+				id: "419D21F0E805A5D1"
+				item: {
+					Count: 1
+					id: "minecraft:wooden_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Encuentros en la &eSelva Salvaje!"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["34B5593ED765D223"]
+			icon: "minecraft:cow_spawn_egg"
+			id: "7421CD13A6596B83"
+			rewards: [
+				{
+					id: "52D9194CF987FB19"
+					type: "xp"
+					xp: 10
+				}
+				{
+					count: 2
+					id: "55D64A8C10976266"
+					item: "minecraft:gold_nugget"
+					type: "item"
+				}
+			]
+			tasks: [{
+				icon: "butcher:cowcorpseitem"
+				id: "6C84DA58D2C76C76"
+				observe_type: 5
+				timer: 0L
+				title: "Vaca"
+				to_observe: "minecraft:cow"
+				type: "observation"
+			}]
+			title: "Altamente propicio."
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["34B5593ED765D223"]
+			icon: "minecraft:pig_spawn_egg"
+			id: "10D0331276621E00"
+			rewards: [
+				{
+					id: "60B5695E74018649"
+					type: "xp"
+					xp: 10
+				}
+				{
+					count: 2
+					id: "65EADC19FDEAC18B"
+					item: "minecraft:gold_nugget"
+					type: "item"
+				}
+			]
+			tasks: [{
+				icon: "butcher:pig_corpse_item"
+				id: "6D3E2A216676E884"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:pig"
+				type: "observation"
+			}]
+			title: "Eliminación de Residuos Ambulante"
+			x: 5.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["34B5593ED765D223"]
+			icon: "minecraft:chicken_spawn_egg"
+			id: "67C175399324CBFD"
+			rewards: [
+				{
+					id: "087BEA8284854D72"
+					type: "xp"
+					xp: 10
+				}
+				{
+					count: 2
+					id: "2AF895498AECA1BF"
+					item: "minecraft:gold_nugget"
+					type: "item"
+				}
+			]
+			tasks: [{
+				icon: "butcher:chicken_corpse_item"
+				id: "46E38CBA7A3FFEA5"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:chicken"
+				type: "observation"
+			}]
+			title: "Fábrica de Huevos"
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["34B5593ED765D223"]
+			icon: "minecraft:sheep_spawn_egg"
+			id: "27219F7FF4D03E5E"
+			rewards: [
+				{
+					id: "3C9274A85999E30B"
+					type: "xp"
+					xp: 10
+				}
+				{
+					count: 2
+					id: "17F373692E3F3931"
+					item: "minecraft:gold_nugget"
+					type: "item"
+				}
+			]
+			tasks: [{
+				icon: "butcher:sheep_corpse_item"
+				id: "39A236DB7CE2066D"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:sheep"
+				type: "observation"
+			}]
+			title: "Cortacésped Esponjoso"
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7421CD13A6596B83"]
+			id: "7DB15D30461C3ACA"
+			rewards: [
+				{
+					count: 4
+					icon: "minecraft:beef"
+					id: "1563B7535C823C9D"
+					item: "minecraft:beef"
+					random_bonus: 4
+					type: "item"
+				}
+				{
+					id: "22EA3BB816AF2815"
+					item: "minecraft:leather"
+					random_bonus: 3
+					type: "item"
+				}
+				{
+					command: "/skills add @p GATHERING 1"
+					elevate_perms: true
+					icon: "sophisticatedbackpacks:xp_pump_upgrade"
+					id: "6E2C80207A3C2C37"
+					title: "Nivel de Reunir"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				entity: "minecraft:cow"
+				id: "0CBFA2C918849F3D"
+				type: "kill"
+				value: 10L
+			}]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["10D0331276621E00"]
+			id: "76A63BAEC20D503B"
+			rewards: [
+				{
+					count: 4
+					id: "4EC471AAD165C845"
+					item: "minecraft:porkchop"
+					random_bonus: 4
+					type: "item"
+				}
+				{
+					id: "065F1DD52DED01BB"
+					item: "untamedwilds:material_fat"
+					random_bonus: 3
+					type: "item"
+				}
+				{
+					command: "/skills add @p GATHERING 1"
+					elevate_perms: true
+					icon: "sophisticatedbackpacks:xp_pump_upgrade"
+					id: "56987A276CDBEC5A"
+					title: "Nivel de Reunir"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				entity: "minecraft:pig"
+				id: "76706FFA1CFB6F2F"
+				type: "kill"
+				value: 10L
+			}]
+			x: 5.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["27219F7FF4D03E5E"]
+			id: "4365C313CFED305F"
+			rewards: [
+				{
+					count: 4
+					id: "5E9B43F78DB7A0B9"
+					item: "minecraft:mutton"
+					random_bonus: 4
+					type: "item"
+				}
+				{
+					id: "309123B03AFCB323"
+					item: "minecraft:white_wool"
+					random_bonus: 3
+					type: "item"
+				}
+				{
+					command: "/skills add @p GATHERING 1"
+					elevate_perms: true
+					icon: "sophisticatedbackpacks:xp_pump_upgrade"
+					id: "2C226562C1CE9791"
+					title: "Nivel de Reunir"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				entity: "minecraft:sheep"
+				id: "23335BAAE5289B28"
+				type: "kill"
+				value: 10L
+			}]
+			x: 2.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["67C175399324CBFD"]
+			id: "094BCD0ECBD37B32"
+			rewards: [
+				{
+					count: 4
+					id: "6E49474506BAEAC6"
+					item: "minecraft:chicken"
+					random_bonus: 4
+					type: "item"
+				}
+				{
+					id: "400A5B7C110DEFF1"
+					item: "minecraft:feather"
+					random_bonus: 3
+					type: "item"
+				}
+				{
+					command: "/skills add @p GATHERING 1"
+					elevate_perms: true
+					icon: "sophisticatedbackpacks:xp_pump_upgrade"
+					id: "08C0FEA4513C96B3"
+					title: "Nivel de Reunir"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				entity: "minecraft:chicken"
+				id: "40D733731477205E"
+				type: "kill"
+				value: 10L
+			}]
+			x: 7.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1D4C42DAF914FDAC"]
+			disable_toast: true
+			hide_until_deps_visible: true
+			id: "58C607A4668C5733"
+			shape: "pentagon"
+			subtitle: "“Entonces, ¿para qué sirven las mejores botas?” “Para caminar”, dijo Mat. “Todo granjero sabe el valor de unas buenas botas cuando tienes que recorrer una distancia.”"
+			tasks: [{
+				id: "654BE25A3F86D797"
+				item: {
+					Count: 1
+					id: "minecraft:wooden_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "El caminante sobre el mar de nubes con Experiencia"
+			x: -3.797619047619051d
+			y: 1.6904761904761898d
+		}
+		{
+			dependencies: ["37C4C7FF71E4F203"]
+			description: ["Vas a necesitar una forma de transportar todos tus elementos esenciales, ¡así que, por qué no coser un poco de cuero y crear una práctica alforja para sujetar a tu espalda!"]
+			icon: "sophisticatedbackpacks:backpack"
+			id: "7A26315B512024CA"
+			rewards: [{
+				id: "5FA5C033B900C15E"
+				item: "sophisticatedbackpacks:upgrade_base"
+				type: "item"
+			}]
+			shape: "pentagon"
+			tasks: [{
+				id: "1B21A3DABAC84CF9"
+				item: "sophisticatedbackpacks:backpack"
+				type: "item"
+			}]
+			x: -10.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["7A26315B512024CA"]
+			description: ["Uno te llevará a casa, ¡los otros te llevarán a aventuras!"]
+			icon: "minecraft:compass"
+			id: "326D33EEEE583376"
+			rewards: [
+				{
+					id: "4B8E14CFE1AECE93"
+					type: "xp"
+					xp: 10
+				}
+				{
+					count: 2
+					id: "0A5ADC47D9BF7525"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+			]
+			subtitle: "Señalan el camino."
+			tasks: [{
+				id: "2F2E60D6E46920EE"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "minecraft:compasses"
+					}
+				}
+				only_from_crafting: false
+				title: "Cualquier #minecraft:brújulas"
+				type: "item"
+			}]
+			title: "Herramientas de Navegación"
+			x: -10.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["58C607A4668C5733"]
+			icon: "minecraft:grass_block"
+			id: "4FD482871FCF2831"
+			rewards: [{
+				id: "35677C5C3A7ED604"
+				item: {
+					Count: 1
+					id: "minecraft:chainmail_boots"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			subtitle: "Cumple con tus pasos diarios."
+			tasks: [
+				{
+					icon: {
+						Count: 1
+						id: "alexsmobs:roadrunner_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "68748B1A11A6B48A"
+					stat: "minecraft:sprint_one_cm"
+					type: "stat"
+					value: 5000
+				}
+				{
+					icon: {
+						Count: 1
+						id: "immersive_armors:slime_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "44B06B24B0CFC5ED"
+					stat: "minecraft:jump"
+					type: "stat"
+					value: 100
+				}
+			]
+			title: "Sobre la Tierra..."
+			x: -5.55952380952381d
+			y: 1.7380952380952337d
+		}
+		{
+			dependencies: ["41B784594D6C0F08"]
+			id: "53CBAAC062AC57D0"
+			rewards: [
+				{
+					id: "00377CABB22631DD"
+					item: "improvableskills:parchment_fragment"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5E583EEC04F86F8F"
+					table_id: 3407043161375062910L
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			subtitle: "La prudencia es, sin duda, la mejor armadura del valor."
+			tasks: [{
+				advancement: "tombstone:adventure/strong_or_careful"
+				criterion: ""
+				id: "0C5DF7C8B164732C"
+				type: "advancement"
+			}]
+			title: "Mantente con vida."
+			x: -13.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["34B5593ED765D223"]
+			description: [
+				"Has caído. Has llegado a tu fin. Has sido derrotado por completo. Has muerto, señor. Has sido asesinado."
+				""
+				"Pero ese lugar extraño por el que pasaste, el Reino Envuelto, no puede retenerte. Una fuerza invisible e incognoscible tira de tu conciencia, te atrae de vuelta al Overworld."
+				""
+				"Tu labor no está concluida, tu propósito sin cumplir. Pero ahora sabes que existen otros lugares que no puedes ver, y puedes usar este conocimiento para extraer su poder."
+			]
+			hide_dependency_lines: true
+			id: "1F332BEAD02EEC3D"
+			rewards: [{
+				id: "58F7E46B801A889B"
+				item: {
+					Count: 1
+					id: "farmersdelight:flint_knife"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			shape: "octagon"
+			subtitle: "Un viaje como ningún otro."
+			tasks: [{
+				advancement: "tombstone:adventure/first_knowledge"
+				criterion: ""
+				id: "20A3502B3F309A35"
+				type: "advancement"
+			}]
+			title: "Conocer la Muerte"
+			x: -2.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["7A569228CA277403"]
+			description: [
+				"Cuando se destruyen, en raras ocasiones, los no-muertos dejarán caer una sustancia viscosa y de olor fétido que puede ser recolectada en una botella."
+				""
+				"Cuando se utiliza junto con piedra especialmente preparada, esta sustancia permite la creación de lápidas encantadas capaces de atraer y contener almas del Reino Envuelto. Una vez que un alma está ligada a uno de estos monumentos especiales, puede ser utilizada para una variedad de propósitos."
+			]
+			id: "2939544C85349F98"
+			rewards: [{
+				id: "7F575572A6921B2E"
+				item: "tombstone:grave_plate"
+				type: "item"
+			}]
+			subtitle: "Alma Corrompido… cosas."
+			tasks: [
+				{
+					id: "221BEBA9B61EC688"
+					item: "tombstone:essence_of_undeath"
+					type: "item"
+				}
+				{
+					id: "2935E0F1AD160C73"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "tombstone:decorative_graves"
+						}
+					}
+					title: "Cualquier #tombstone:decorative_graves"
+					type: "item"
+				}
+			]
+			x: 0.5d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"1F332BEAD02EEC3D"
+				"663F48ECD12CF075"
+				"32CBCACFFCDAB5F8"
+			]
+			description: ["El polvo de tumbas se deja atrás ocasionalmente cuando se destruye a un monstruo no-muerto. También puedes obtenerlo de los regalos de las lápidas, y está disponible para el intercambio con los Guardias de la tumba."]
+			hide_details_until_startable: true
+			id: "7A569228CA277403"
+			rewards: [{
+				id: "33E7F92330342758"
+				item: "tombstone:grave_dust"
+				random_bonus: 1
+				type: "item"
+			}]
+			subtitle: "¿Pero por qué es azul?"
+			tasks: [{
+				count: 4L
+				id: "064F970796FA8F16"
+				item: "tombstone:grave_dust"
+				type: "item"
+			}]
+			title: "Restos Funerarios"
+			x: -1.0d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"7421CD13A6596B83"
+				"10D0331276621E00"
+				"67C175399324CBFD"
+				"27219F7FF4D03E5E"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"La jaula suplementaria te permite atrapar pequeños mobs, como pollos y crías."
+				""
+				"Son útiles para comenzar una buena colección de ganado, y las gallinas mantenidas en jaulas aún producirán huevos."
+			]
+			hide_dependency_lines: true
+			id: "3B67B0106770EE73"
+			rewards: [{
+				id: "72BB00A83D7E755C"
+				type: "xp"
+				xp: 10
+			}]
+			subtitle: "El pastoreo libre es mejor."
+			tasks: [{
+				id: "309BB8CAD0C0121C"
+				item: "supplementaries:cage"
+				type: "item"
+			}]
+			x: -11.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["513DE71C2CA3DFF7"]
+			description: [
+				"De vez en cuando, mientras te encuentras bajo tierra, uno de estos diminutos habitantes de las cavernas se acercará para ver si tienes huevos de tortuga deliciosos, materiales de construcción o minerales a mano."
+				""
+				"Pueden usar sus poderes mágicos de pequeños para crear más lingotes de los que tú puedes con esos minerales en bruto, y de alguna manera tienen acceso a encantamientos superiores. Esos encantamientos son bastante caros, sin embargo, y nunca sabrás qué herramientas sus extraños chamanes han mejorado y están enviando al mercado."
+			]
+			id: "0D57D559DA13844D"
+			rewards: [{
+				id: "149238F428BA9667"
+				table_id: 162941360134059119L
+				type: "random"
+			}]
+			subtitle: "Verde como los esmeraldas que anhelan."
+			tasks: [{
+				checkItem: false
+				entity: "goblintraders:goblin_trader"
+				id: "483C152D05EE6A45"
+				nbt: { }
+				type: "questsadditions:interaction"
+				value: 1L
+			}]
+			title: "¡Pequeños Mercaderes!"
+			x: -7.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["513DE71C2CA3DFF7"]
+			description: [
+				"Estos pequeños emprendedores habitan el Nether, consumidos por la necesidad de adquirir escombros antiguos y zanahorias."
+				""
+				"Al igual que sus primos ligeramente menos tostados, poseen extrañas magias de procesamiento que aumentan el rendimiento de los materiales, proporcionando un 25% más de restos de netherita al recibir escombros antiguos y garantizando un retorno completo de cuatro polvo de piedra luminosa al intercambiar un bloque de piedra luminosa. También tienen sus propios chamanes, que ofrecen una selección de encantamientos superiores."
+			]
+			id: "4031045857672FF8"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "12D019E627837A1A"
+				table_id: 2614350496967698251L
+				type: "random"
+			}]
+			subtitle: "¡Contempla! ¡Los furiosos fuegos del comercio!"
+			tasks: [{
+				checkItem: false
+				entity: "goblintraders:vein_goblin_trader"
+				id: "70456783D8585918"
+				nbt: { }
+				type: "questsadditions:interaction"
+				value: 1L
+			}]
+			title: "¡Pequeños Mercaderes Ígneos!"
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["513DE71C2CA3DFF7"]
+			description: [
+				"Vestidos con túnicas de un azul brillante y acompañados por un par de llamas de carga, estos mercaderes itinerantes aparecerán con una variedad de objetos aparentemente aleatorios a la venta."
+				""
+				"Los comerciantes errantes también pueden encontrarse en sus establos de llamas cuidando de sus leales compañeros o acampados en el campo junto a carros cargados de provisiones. El rumor dice que hay reuniones de los comerciantes en ubicaciones secretas en ubicaciones remotas y aisladas."
+			]
+			id: "3935634B0E4D1CA1"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "39281FF22BDBD231"
+				table_id: 7425475955515657121L
+				type: "loot"
+			}]
+			subtitle: "Al menos no venden pólizas de seguros."
+			tasks: [{
+				checkItem: false
+				entity: "minecraft:wandering_trader"
+				id: "305F8A714338BDA5"
+				nbt: { }
+				type: "questsadditions:interaction"
+				value: 1L
+			}]
+			title: "¿Puerta a Puerta?"
+			x: -8.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["34B5593ED765D223"]
+			icon: "minecraft:skeleton_spawn_egg"
+			id: "455C07BEAA106F6A"
+			rewards: [
+				{
+					count: 2
+					id: "6B912AC508F25641"
+					item: "minecraft:iron_nugget"
+					type: "item"
+				}
+				{
+					id: "6832B2798E8703F6"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				icon: "minecraft:skeleton_spawn_egg"
+				id: "11E84136DF5A7DEF"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:skeleton"
+				type: "observation"
+			}]
+			title: "Huesos Secos"
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["34B5593ED765D223"]
+			icon: "minecraft:spider_spawn_egg"
+			id: "5973DD2832C01463"
+			rewards: [
+				{
+					count: 2
+					id: "10ADF11443DF4B96"
+					item: "minecraft:iron_nugget"
+					type: "item"
+				}
+				{
+					id: "65A11A830FB66456"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				icon: "minecraft:spider_spawn_egg"
+				id: "09CD8F9EE9978BC2"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:spider"
+				type: "observation"
+			}]
+			title: "Insectos Susurrantes"
+			x: 0.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["34B5593ED765D223"]
+			icon: "minecraft:zombie_spawn_egg"
+			id: "6715C9CA02E2B404"
+			rewards: [
+				{
+					count: 2
+					id: "69604AD6E70484E5"
+					item: "minecraft:iron_nugget"
+					type: "item"
+				}
+				{
+					id: "2D7226A322E0EAFC"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				icon: "minecraft:zombie_spawn_egg"
+				id: "2676EEBA842C68A0"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:zombie"
+				type: "observation"
+			}]
+			title: "Podredumbre Errante"
+			x: -0.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["34B5593ED765D223"]
+			icon: "minecraft:creeper_spawn_egg"
+			id: "387935F2ABDBCF6A"
+			rewards: [
+				{
+					count: 2
+					id: "3BE810F9E2CBCD24"
+					item: "minecraft:iron_nugget"
+					type: "item"
+				}
+				{
+					id: "033C736A04A5D347"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				icon: "minecraft:creeper_spawn_egg"
+				id: "61014B2267E76E18"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:creeper"
+				type: "observation"
+			}]
+			title: "Bombas Sigilosas"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["670093DB9F0E272B"]
+			description: [
+				"Contemplar ese cálido y acogedor resplandor es contemplar un lugar de seguridad y consuelo."
+				""
+				"Las Antorchas producen luz hasta 14 bloques de distancia. Mantener tu base bien iluminada evita que los monstruos aparezcan cerca de ti."
+			]
+			id: "0A2E9D5FBCF3FFC3"
+			rewards: [{
+				id: "27EF4949840B7336"
+				item: "minecraft:torch"
+				random_bonus: 3
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "2BACEDA51C3BCD73"
+				item: "minecraft:torch"
+				type: "item"
+			}]
+			title: "¡Dejaremos una luz encendida para ti!"
+			x: -10.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["670093DB9F0E272B"]
+			description: [
+				"Las vallas y portones aparentan tener solo un bloque de altura, pero se consideran un bloque y medio de alto para evitar que las criaturas los salten (excepto las arañas)."
+				""
+				"Las puertas son compatibles con redstone. Usa una placa de presión para cerrar la puerta al entrar en tu perímetro, ¡y olvídate de los zombis y los creeper sigilosos!"
+			]
+			icon: "minecraft:oak_fence"
+			id: "52EB76E688DD47D6"
+			rewards: [
+				{
+					id: "633877F07B4A3281"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "1AF69A7731A3F2D7"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5DDF9B399BAE22C5"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:fences"
+						}
+					}
+					title: "Cualquier #forja:vallas"
+					type: "item"
+				}
+				{
+					id: "4A21475A42B3E448"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:fence_gates"
+						}
+					}
+					title: "Cualquier #forja:vallas_con_puertas"
+					type: "item"
+				}
+			]
+			title: "Las buenas vallas hacen buenos vecinos."
+			x: -10.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["670093DB9F0E272B"]
+			description: ["Dejar que diversas criaturas deambulen justo fuera de tu valla se volverá desagradable antes de que pase mucho tiempo. Usa estas púas para mantener el hacinamiento bajo control. Incluso puedes llenar el fondo de un pozo con ellas, luego usar trampas de puertas abiertas en la parte superior del pozo para engañar a &mvíctimas&rvisitantes para que caigan mientras deambulan."]
+			id: "628644AA5D7290C0"
+			rewards: [
+				{
+					id: "5686E5C7AF3C3631"
+					item: "supplementaries:bamboo_spikes"
+					random_bonus: 7
+					type: "item"
+				}
+				{
+					id: "64026B7DB4AA40E2"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "03543CFF06DA424A"
+				item: "supplementaries:bamboo_spikes"
+				type: "item"
+			}]
+			title: "Diles que no son bienvenidos aquí..."
+			x: -9.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["32A79C8E0246F46B"]
+			description: [
+				"Colocando tu cama y haciendo clic derecho en ella, establecerás tu punto de reaparición. Protégela bien, ¡porque si la cama es destruida, tu punto de aparecer se restablecerá!"
+				""
+				"En las primeras etapas de tu viaje, considera usar una pequeña cueva o construir una humilde cabaña con materiales de fácil obtención, como madera o tierra."
+			]
+			icon: "minecraft:orange_bed"
+			id: "670093DB9F0E272B"
+			rewards: [
+				{
+					id: "11D12C9E6E9222B6"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "1A525F8EEA8BB300"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			tasks: [
+				{
+					block: "minecraft:beds"
+					block_type: 1
+					id: "1F8EE63702CD9811"
+					replace: false
+					replaced: "minecraft:air"
+					type: "questsadditions:place"
+					value: 1L
+				}
+				{
+					id: "123FAC5E2C13ADDF"
+					item: "minecraft:crafting_table"
+					type: "item"
+				}
+				{
+					id: "57B5ED5676783BDE"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:chests"
+						}
+					}
+					title: "Cualquier #forja:cofres"
+					type: "item"
+				}
+			]
+			title: "Donde recuesto mi cabeza es mi Hogar."
+			x: -9.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["32A79C8E0246F46B"]
+			description: [
+				"Las primeras herramientas que usarás para recolectar materiales."
+				""
+				"Existen dos métodos para avanzar desde aquí:"
+				"1) sigue utilizando materiales progresivamente más resistentes a la manera tradicional de Minecraft, o"
+				"2) Consulta el Capítulo de la Misión de Cinturón de herramientas de Tetra para aprender cómo crear herramientas totalmente actualizables y reparables."
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:wooden_pickaxe"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "37C4C7FF71E4F203"
+			rewards: [
+				{
+					id: "1B9DA8E460E77310"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "1733CFB3796FA9A4"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7424D03457A78BFD"
+					item: {
+						Count: 1
+						id: "minecraft:wooden_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "53E7313F253FE3FD"
+					item: {
+						Count: 1
+						id: "minecraft:wooden_shovel"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "66BAB8F5022FBD3B"
+					item: {
+						Count: 1
+						id: "minecraft:wooden_axe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7C53F6DFAC1B51D9"
+					item: {
+						Count: 1
+						id: "minecraft:wooden_hoe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Herramientas para Principiantes"
+			x: -9.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["670093DB9F0E272B"]
+			description: ["Un buen descanso nocturno mantiene a los espectros a raya. También aleja cosas como la lluvia y el trueno."]
+			id: "7399CF090FD00888"
+			rewards: [{
+				id: "7102187B5E80B7A2"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "octagon"
+			tasks: [{
+				advancement: "minecraft:adventure/sleep_in_bed"
+				criterion: ""
+				id: "5CB017BE3963F197"
+				type: "advancement"
+			}]
+			x: -9.0d
+			y: -5.0d
+		}
+		{
+			description: ["¡Has logrado evitar un viaje al Reino Envuelto durante diez horas!"]
+			id: "37D28B97D817D4E6"
+			rewards: [
+				{
+					id: "00EC228175C37A5C"
+					item: "tombstone:gemstone_of_guardian"
+					type: "item"
+				}
+				{
+					id: "528C869E8AA4DAE4"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "396307F5C9ABCC39"
+					item: "improvableskills:parchment_fragment"
+					random_bonus: 1
+					type: "item"
+				}
+			]
+			shape: "gear"
+			subtitle: "El Guerrero Sabio evita la batalla."
+			tasks: [{
+				advancement: "tombstone:adventure/almost_unkillable"
+				criterion: ""
+				id: "5D51B9DA96D0594C"
+				type: "advancement"
+			}]
+			title: "Aún vivo."
+			x: -12.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3699DEF425F9DDB8"]
+			description: ["Herramientas de piedra, labradas a partir de diversos tipos de material pedernoso, se han utilizado desde los albores de la memoria. Culturas Antiguas formaron grandes monolitos y ciudades expansivas utilizando estas herramientas para extraer y dar forma a la piedra más blanda, y finalmente para extraer materiales más avanzados."]
+			id: "649FA1DD844E861E"
+			rewards: [{
+				id: "3C3C18CA16464024"
+				type: "xp"
+				xp: 10
+			}]
+			subtitle: "Aún en uso hasta el día de hoy."
+			tasks: [
+				{
+					id: "008E7C7A98A19152"
+					item: {
+						Count: 1
+						id: "minecraft:stone_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3D750990EB1814C4"
+					item: {
+						Count: 1
+						id: "minecraft:stone_sword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Búsquedas Paleolíticas"
+			x: 11.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["76B1B31183BAEFF7"]
+			description: ["El descubrimiento del hierro revolucionó el crafteo. Ahora puedes crear versiones superiores de las herramientas de piedra utilizadas desde que el hombre primitivo comenzó a craftear, y con la forma refinada y la dureza, puedes fabricar herramientas más afiladas para aplicaciones más intrincadas."]
+			id: "776EBAB5A2333EF2"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "111EA2A1B9CAC332"
+					table_id: 6140479905622921234L
+					type: "loot"
+				}
+				{
+					command: "/skills add @p ATTACK 1"
+					elevate_perms: true
+					icon: "sophisticatedbackpacks:xp_pump_upgrade"
+					id: "7AD77BDCBE547177"
+					title: "Nivel de Ataque"
+					type: "command"
+				}
+				{
+					id: "4D68CB46B7B2AE90"
+					item: "paraglider:stamina_vessel"
+					type: "item"
+				}
+			]
+			subtitle: "Barato, resistente, desechable."
+			tasks: [
+				{
+					id: "57908B021B39A580"
+					item: {
+						Count: 1
+						id: "minecraft:iron_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "32A3B42B539F51CD"
+					item: {
+						Count: 1
+						id: "minecraft:iron_sword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Mejoras Industriales"
+			x: 11.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["6C4D283ABB732DE0"]
+			description: ["Combinando algunos aspectos de las herramientas de piedra y metal, el diamante ofrece la excepcional durabilidad esperada de un material avanzado, así como el filo afilado que se encuentra en cosas como el vidrio volcánico y las pedernales. Una red cristalina fuerte y ordenada permite que los objetos forjados a partir de esta maravillosa sustancia absorban una gran cantidad de energías místicas."]
+			id: "364209FA865BA98E"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "572D30053ED0C733"
+					table_id: 5393747632124787178L
+					type: "loot"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "25DCD4BC8DDBCFA6"
+					table_id: 3407043161375062910L
+					type: "loot"
+				}
+				{
+					command: "/skills add @p ATTACK 1"
+					elevate_perms: true
+					icon: "sophisticatedbackpacks:xp_pump_upgrade"
+					id: "03B6BB950974DDB5"
+					title: "Nivel de Ataque"
+					type: "command"
+				}
+			]
+			subtitle: "Hermoso y letal."
+			tasks: [
+				{
+					id: "064CDD06BBB364F0"
+					item: {
+						Count: 1
+						id: "minecraft:diamond_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "44C4EE90D4ABE7C7"
+					item: {
+						Count: 1
+						id: "minecraft:diamond_sword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Artesanía Adamantina"
+			x: 11.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["07092D57D694A95A"]
+			id: "4901C416D28F9E21"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "218505EDEFE42383"
+					table_id: 255314140086928802L
+					type: "choice"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "53C89DBE1047B4C7"
+					table_id: 3407043161375062910L
+					type: "loot"
+				}
+			]
+			subtitle: "Herramientas a prueba de fuego"
+			tasks: [
+				{
+					id: "4D97FDBE9F903D37"
+					item: {
+						Count: 1
+						id: "minecraft:netherite_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "203DEDD03C127391"
+					item: {
+						Count: 1
+						id: "minecraft:netherite_sword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Lucha contra el Fuego con..."
+			x: 11.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["649FA1DD844E861E"]
+			description: ["Un material abundante y fácil de encontrar y obtener, el hierro ha sido un pilar para los metalúrgicos durante eras. Técnicas Simple para refinarlo y trabajarlo lo hacen ideal para la producción masiva de herramientas y armaduras, perfecto para equipar a una gran fuerza, ya sea para el trabajo o la guerra."]
+			id: "76B1B31183BAEFF7"
+			rewards: [
+				{
+					id: "1607A37AD79BDB62"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "5581D618CBB26E2F"
+					item: "minecraft:iron_ingot"
+					random_bonus: 4
+					type: "item"
+				}
+			]
+			subtitle: "La columna vertebral de la industria."
+			tasks: [{
+				id: "2606C881F20A37E8"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			x: 10.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3699DEF425F9DDB8"]
+			description: ["Armaduras forjadas con varas y listones de madera y reforzadas con material tejido han sido utilizadas durante generaciones por guerreros nativos y tropas comunes por su excelente protección contra ataques de proyectiles. Es pesada y no muy duradera, por lo que necesitará ser reemplazada con frecuencia."]
+			id: "7A2BBC896E90FC46"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1E8BC312CAD43BDB"
+					table_id: 2878545973601917989L
+					type: "loot"
+				}
+				{
+					id: "7444FEC3DA075C25"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/skills add @p DEFENSE 1"
+					elevate_perms: true
+					icon: "sophisticatedbackpacks:xp_pump_upgrade"
+					id: "5892C6CBBE10AA59"
+					title: "Nivel de Defensa"
+					type: "command"
+				}
+			]
+			subtitle: "Primitivo, pero sorprendentemente efectivo."
+			tasks: [
+				{
+					id: "27DC7D1E9162B25D"
+					item: {
+						Count: 1
+						id: "immersive_armors:wooden_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "57007C2ADF4B1BC7"
+					item: {
+						Count: 1
+						id: "immersive_armors:wooden_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0DDA13BC9FA9F9D5"
+					item: {
+						Count: 1
+						id: "immersive_armors:wooden_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6EB913410C17DA0D"
+					item: {
+						Count: 1
+						id: "immersive_armors:wooden_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "¿Armaduras que pueden Renovar?"
+			x: 8.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["76B1B31183BAEFF7"]
+			description: ["El hierro, y sus diversas aleaciones, ha sido utilizado durante siglos para craftear equipo protector duradero. Aunque sigue siendo bastante pesado, el material permite la creación de láminas más delgadas que pueden ser dispuestas y articuladas para una movilidad superior."]
+			id: "466AD926F57BC24F"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "13C4D9E98A0FE486"
+					table_id: 6140479905622921234L
+					type: "loot"
+				}
+				{
+					command: "/skills add @p DEFENSE 1"
+					elevate_perms: true
+					icon: "sophisticatedbackpacks:xp_pump_upgrade"
+					id: "403B0119913ED075"
+					title: "Nivel de Defensa"
+					type: "command"
+				}
+			]
+			subtitle: "El material protector por excelencia durante siglos."
+			tasks: [
+				{
+					id: "2F224F794B711631"
+					item: {
+						Count: 1
+						id: "minecraft:iron_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "583B0DB0665EEF44"
+					item: {
+						Count: 1
+						id: "minecraft:iron_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0D9692B0604B1B8F"
+					item: {
+						Count: 1
+						id: "minecraft:iron_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6898D285BB2193E0"
+					item: {
+						Count: 1
+						id: "minecraft:iron_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Encapsulado en Hierro"
+			x: 8.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["776EBAB5A2333EF2"]
+			description: ["Pueblos Antiguos se refirieron al cristal azulado que llamamos Diamante como 'Adamant', significando 'invencible'. A pesar de su apariencia, que se asemeja al vidrio o cristales menores, el Diamante posee dureza y durabilidad como ninguna otra. Aprender a forjar herramientas y armaduras a partir de este material sería muy beneficioso."]
+			id: "6C4D283ABB732DE0"
+			rewards: [
+				{
+					id: "3D12B8A5DA0910DC"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "6CA4E20821D125DA"
+					item: "minecraft:diamond"
+					random_bonus: 4
+					type: "item"
+				}
+			]
+			subtitle: "Adamantino, pero no como crees."
+			tasks: [{
+				id: "7ECAFFB5A3255E25"
+				item: "minecraft:diamond"
+				type: "item"
+			}]
+			x: 10.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["6C4D283ABB732DE0"]
+			description: ["Una vez llamado Adamant y Dimantine por culturas antiguas, lo que ahora simplemente llamamos diamante ofrece una durabilidad inigualable y excelentes cualidades protectoras. Las técnicas avanzadas requeridas para su producción también aseguran excelentes cualidades místicas a pesar de no estar hecho de un metal noble."]
+			id: "08C71E24BAAFCE1C"
+			rewards: [
+				{
+					id: "6461E8837E34C60B"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3DED0990592723D0"
+					table_id: 7386055547922529481L
+					type: "loot"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2C8F05AC878F0B87"
+					table_id: 3407043161375062910L
+					type: "loot"
+				}
+				{
+					command: "/skills add @p DEFENSE 1"
+					elevate_perms: true
+					icon: "sophisticatedbackpacks:xp_pump_upgrade"
+					id: "2D83444D0541494F"
+					title: "Nivel de Defensa"
+					type: "command"
+				}
+			]
+			subtitle: "Equipo de protección de leyendas y mitos."
+			tasks: [
+				{
+					id: "69B2A9218D1AC7AE"
+					item: {
+						Count: 1
+						id: "minecraft:diamond_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3FB691093DE99923"
+					item: {
+						Count: 1
+						id: "minecraft:diamond_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1C9FD2FC6C1D81FF"
+					item: {
+						Count: 1
+						id: "minecraft:diamond_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1E106C7DB52B10CE"
+					item: {
+						Count: 1
+						id: "minecraft:diamond_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Ejemplar Resplandeciente"
+			x: 8.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"07092D57D694A95A"
+				"08C71E24BAAFCE1C"
+			]
+			description: [""]
+			id: "6BD84E16C8C8B7AF"
+			rewards: [
+				{
+					id: "05E5458CE36A6B6F"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [{
+								id: "minecraft:fire_protection"
+								lvl: 4s
+							}]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "681AB690BFEA67AA"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "09369BF24B92E176"
+					item: {
+						Count: 1
+						id: "simplyswords:stormbringer"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4A98BFF1347F3A56"
+					table_id: 3407043161375062910L
+					type: "loot"
+				}
+				{
+					command: "/skills add @p DEFENSE 1"
+					elevate_perms: true
+					icon: "sophisticatedbackpacks:xp_pump_upgrade"
+					id: "2F9DA995F96B1AE7"
+					title: "Nivel de Defensa"
+					type: "command"
+				}
+			]
+			subtitle: "Material restos de una época pasada, refinados en el furioso infierno de En las Profundidades."
+			tasks: [
+				{
+					id: "0D46DD783AE22D1B"
+					item: {
+						Count: 1
+						id: "minecraft:netherite_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2DB7435AB89FEDA3"
+					item: {
+						Count: 1
+						id: "minecraft:netherite_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "653DE3A450AA063F"
+					item: {
+						Count: 1
+						id: "minecraft:netherite_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "73A068B53FFFCEB1"
+					item: {
+						Count: 1
+						id: "minecraft:netherite_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Panoplia Profana"
+			x: 8.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["364209FA865BA98E"]
+			description: [
+				"En las profundidades del Inframundo, bajo océanos de piedra fundida y geología extraña, has descubierto una sustancia metálica dispersa a lo largo de las capas más bajas. Solo puede describirse como maléficamente maleable y tu conocimiento de la metalurgia y la forja te lleva a creer que una aleación con oro podría producir un nuevo material con propiedades increíbles."
+				""
+				"En tus viajes a través de este Reino, te has topado con restos de una civilización de humanoides porcinos. Sus imponentes estructuras de piedra negra, ahora en ruinas, aún están habitadas por su cultura extinta. En sus antiguas ruinas has descubierto planos que describen un proceso que permite recubrir herramientas y armaduras con una sustancia potente y altamente maleable que ofrece inmunidad completa al calor y un refuerzo inmenso de atributos."
+			]
+			id: "07092D57D694A95A"
+			rewards: [
+				{
+					id: "38FA3D66FA4D0264"
+					item: "minecraft:netherite_upgrade_smithing_template"
+					type: "item"
+				}
+				{
+					id: "0DBA25D4D5781370"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					exclude_from_claim_all: true
+					id: "23FE3D7680C47832"
+					table_id: 3407043161375062910L
+					type: "loot"
+				}
+			]
+			subtitle: "Increíblemente infernal."
+			tasks: [
+				{
+					id: "30FF146432B61F1B"
+					item: "minecraft:ancient_debris"
+					type: "item"
+				}
+				{
+					id: "13219DFCECB6D721"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					id: "22DDA8A90ABB5C3F"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					id: "5117B4E9C118B5E8"
+					item: "minecraft:netherite_upgrade_smithing_template"
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: -2.5d
+		}
+		{
+			description: ["Cada aventura conlleva un elemento de peligro. Antes de enfrentarte a los desafíos más difíciles, querrás contar con equipo de protección y algunas herramientas básicas."]
+			icon: "minecraft:armor_stand"
+			id: "3699DEF425F9DDB8"
+			rewards: [{
+				id: "6BBC114C5766D8AD"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "gear"
+			size: 2.0d
+			subtitle: "La Preparación Adecuada Evita un Rendimiento Deficiente."
+			tasks: [{
+				id: "39E705F62A578AE6"
+				title: "Equipándose"
+				type: "checkmark"
+			}]
+			x: 10.0d
+			y: 5.0d
+		}
+		{
+			disable_toast: true
+			id: "556591C9B08422B1"
+			rewards: [{
+				auto: "invisible"
+				command: "/ftbquests open_book"
+				elevate_perms: true
+				id: "7027509EDD22D18F"
+				type: "command"
+			}]
+			secret: true
+			size: 0.01d
+			tasks: [{
+				id: "338B835F9AD49292"
+				stat: "minecraft:walk_one_cm"
+				type: "stat"
+				value: 1
+			}]
+			x: 5.5d
+			y: -8.0d
+		}
+	]
+	subtitle: ["Tu Gremio de inicio en los Reinos..."]
+	title: "&e&oAl Principio."
+}

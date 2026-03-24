@@ -1,0 +1,1191 @@
+{
+	autofocus_id: "0000000000000E83"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "eidolon_wip"
+	group: "3368DAD22055D0D9"
+	icon: "eidolon:unholy_symbol"
+	id: "0000000000000E7F"
+	images: [{
+		height: 2.0d
+		image: "eidolon:textures/item/unholy_symbol.png"
+		rotation: 0.0d
+		width: 2.0d
+		x: 5.0d
+		y: 1.0d
+	}]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"El Ídolo es un mod de magia oscura enfocado en oraciones, alquimia, sacrificios y travesuras mágicas."
+				""
+				""
+				"Agarra tu Ars Ecclesia, guía de cada paso que darás en el mod y prepárate para complacer al Señor Oscuro."
+				""
+				""
+			]
+			id: "0000000000000E80"
+			optional: true
+			rewards: [{
+				id: "5855578CE2117C3E"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "Significa \"imagen espiritual de una persona viva o muerta\", por cierto."
+			tasks: [
+				{
+					icon: "eidolon:codex"
+					id: "0000000000000E81"
+					type: "checkmark"
+				}
+				{
+					id: "595D0E62045CC3FD"
+					item: "eidolon:codex"
+					only_from_crafting: false
+					type: "item"
+				}
+			]
+			title: "Bienvenida a Eidolon."
+			x: 1.5d
+			y: -0.75d
+		}
+		{
+			dependencies: ["0000000000000E85"]
+			description: [
+				"Deberías conocer ahora la Señal Nefasta y cómo usarla para realizar una Oración Oscura, pero ¿dónde deberías realizarla? ¡Construyamos un altar para todas nuestras necesidades de Oración!"
+				""
+				"Un Altar de Madera es el más básico que puedes craftear, así que será suficiente por ahora. También necesitarás una Efigie, así que crea una de paja por ahora y colócala encima del Altar."
+				""
+				"Orar a la Efigia ahora aumentará tu favor con el Señor Oscuro, y si lo haces lo suficiente, incluso podría decidir revelarte nuevo conocimiento…"
+				""
+				"Ten cuidado, sin embargo: cada plegaria solo puede ser realizada una vez al día, cualquier intento duplicado fallará. Sabrás si una plegaria ha funcionado porque los ojos del Efigie se iluminarán y escucharás un sonido de tormenta."
+				""
+				"Recomiendo establecer un altar lo antes posible y orar una vez al día, incluso si no planeas avanzar en el mod: así estarás preparado cuando llegue el momento."
+			]
+			icon: "eidolon:wooden_altar"
+			id: "0000000000000E83"
+			min_width: 300
+			rewards: [
+				{
+					count: 2
+					id: "0000000000000ECE"
+					item: "eidolon:candle"
+					title: "Vela"
+					type: "item"
+				}
+				{
+					id: "0000000000000ECF"
+					item: "minecraft:zombie_head"
+					title: "Cabeza de zombi"
+					type: "item"
+				}
+			]
+			subtitle: "Una plegaria casual al Señor Oscuro."
+			tasks: [
+				{
+					id: "0000000000000E84"
+					item: "eidolon:wooden_altar"
+					type: "item"
+				}
+				{
+					id: "0000000000000E96"
+					item: "eidolon:straw_effigy"
+					type: "item"
+				}
+			]
+			title: "Altar Básico"
+			x: 1.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["0000000000000E80"]
+			description: [
+				"Los Cantos son una mecánica importante en Ídolo, que te permitirá progresar en Teurgía y desbloquear los objetos y herramientas más poderosos en el mod."
+				""
+				"Para interpretar cánticos, necesitarás aprender Señales y Cánticos y luego combinarlos de tu Ars Ecclesia para componer un cántico a tu deidad."
+				""
+				"Comienza buscando a una Bruja y pídele que examine tu libro..."
+			]
+			id: "0000000000000E85"
+			rewards: [{
+				id: "246851CEE18D3212"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "Esto va a ser escalofriante..."
+			tasks: [{
+				icon: {
+					Count: 1
+					id: "eidolon:warlock_hat"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "0000000000000E86"
+				title: "Cánticos"
+				type: "checkmark"
+			}]
+			title: "Señales y Cánticos"
+			x: 1.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["0000000000000E80"]
+			description: [
+				"Los Rituales son una forma de crear ciertos objetos u obtener determinados efectos, como transformar el día en noche o viceversa, invocar criaturas y más (consulta el Ars Ecclesia para una lista completa)."
+				""
+				"Cuando estés listo, toma un pedernal y un mechero y enciende el Brasero para comenzar el ritual."
+			]
+			icon: "eidolon:brazier"
+			id: "0000000000000E87"
+			rewards: [
+				{
+					count: 2
+					id: "0000000000000EC6"
+					item: "eidolon:stone_hand"
+					title: "Mano de Piedra"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "0000000000000EC7"
+					item: "eidolon:enchanted_ash"
+					title: "Cenizas Encantadas"
+					type: "item"
+				}
+			]
+			subtitle: "¡Está encendido, familia!"
+			tasks: [
+				{
+					id: "0000000000000E88"
+					item: "eidolon:brazier"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "0000000000000E89"
+					item: "eidolon:stone_hand"
+					type: "item"
+				}
+			]
+			title: "Rituales"
+			x: 1.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["0000000000000E87"]
+			description: [
+				"Algunos rituales, como los de invocación de criaturas, requieren un receptáculo de objetos más avanzado, identificable por una textura diferente en la receta del Ritual."
+				""
+				"Para realizar estos rituales necesitarás craftear un Foco Necrótico y colocarlo alrededor del Brasero. Como una Mano de Piedra normal, puedes colocar objetos sobre él, pero para esos rituales especiales, un objeto en particular debe estar sobre el Foco Necrótico."
+				""
+				"¡Asegúrate de tener el correcto!"
+			]
+			id: "0000000000000E8A"
+			rewards: [{
+				id: "0000000000000EC9"
+				item: {
+					Count: 1
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:harming"
+					}
+				}
+				title: "Poción de daño"
+				type: "item"
+			}]
+			subtitle: "Enfoques Aterrador"
+			tasks: [{
+				id: "0000000000000E8B"
+				item: "eidolon:necrotic_focus"
+				type: "item"
+			}]
+			x: 3.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["0000000000000E80"]
+			description: [
+				"Uno de los primeros recursos básicos que necesitarás para muchos objetos en el mod es Estaño, una aleación de hierro y plomo."
+				""
+				"Puedes craftearlo en la mayoría de las máquinas de aleación, o también combinando simplemente los dos lingotes y fundiendo la mezcla que obtengas al hacerlo. ¡Abastece tu Culata con muchos, lo necesitarás!"
+			]
+			icon: "eidolon:pewter_ingot"
+			id: "0000000000000E8E"
+			rewards: [
+				{
+					count: 8
+					id: "0000000000000EBC"
+					item: "eidolon:pewter_blend"
+					title: "Mezcla de Peltre"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "056628EEE364536D"
+					item: "eidolon:soul_shard"
+					type: "item"
+				}
+			]
+			subtitle: "¡Vamos a luchar contra Brock!"
+			tasks: [
+				{
+					count: 16L
+					id: "0000000000000E8F"
+					item: "eidolon:pewter_ingot"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "0000000000000EBB"
+					item: "eidolon:pewter_inlay"
+					type: "item"
+				}
+			]
+			title: "Peltre"
+			x: -0.5428571428571303d
+			y: -0.7178571428571345d
+		}
+		{
+			dependencies: ["0000000000000E8E"]
+			description: [
+				"Muchos ingredientes del Ídolo se crean en el Crisol, así que necesitarás familiarizarte con él. Crearte uno, llenarlo de agua, colocarlo sobre una fuente de calor, como lava o un bloque de magma, y esperar a que el agua hierva."
+				""
+				"Notarás que las recetas del Crisol tienen diferentes pasos que deberás seguir. Lanzar todos los objetos de un paso al Crisol, esperar a que el agua cambie de color y luego rápidamente dejar caer todos los objetos del siguiente paso, hasta que todos los pasos estén completados."
+				""
+				"Si eres demasiado lento, el agua se evaporará y perderás los objetos que hayas introducido hasta ahora, ¡así que prepárate!"
+				""
+				"Algunas recetas también requieren que revuelvas el Crisol: puedes hacerlo haciendo clic derecho en el Crisol cuando sea el momento adecuado."
+			]
+			id: "0000000000000E90"
+			min_width: 300
+			rewards: [
+				{
+					count: 2
+					id: "0000000000000EBE"
+					item: "minecraft:redstone"
+					title: "Polvo de redstone"
+					type: "item"
+				}
+				{
+					id: "0000000000000EBF"
+					item: "eidolon:soul_shard"
+					title: "Fragmento del Alma"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "0000000000000EC0"
+					item: "minecraft:gold_ingot"
+					title: "Lingote de oro"
+					type: "item"
+				}
+				{
+					id: "0000000000000EC1"
+					item: "minecraft:magma_block"
+					title: "Bloque de magma"
+					type: "item"
+				}
+			]
+			subtitle: "No sería un mod de magia sin uno de estos."
+			tasks: [{
+				id: "0000000000000E91"
+				item: "eidolon:crucible"
+				type: "item"
+			}]
+			x: -0.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0000000000000E87"]
+			description: [
+				"El primer Ritual de Cristalización que querrás realizar matará a los No-Muertos cercanos y los transformará en Fragmentos del Alma, que son necesarios para muchos objetos y recetas a lo largo del mod."
+				""
+				"Reúne todos los objetos de esta misión para intentar recolectar 16 Fragmentos del Alma."
+			]
+			id: "0000000000000E92"
+			rewards: [
+				{
+					id: "55F978628E85A0E2"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 2
+					id: "717AA05ED434282A"
+					item: "eidolon:tattered_cloth"
+					type: "item"
+				}
+				{
+					id: "07116B21E8D1CF2B"
+					item: "eidolon:basic_belt"
+					type: "item"
+				}
+				{
+					id: "46CDA267C3BBF468"
+					item: "eidolon:death_essence"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			subtitle: "¡Conviértelos en fragmentos!"
+			tasks: [
+				{
+					count: 16L
+					id: "0000000000000E93"
+					item: "eidolon:soul_shard"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "3EA45B7F80FC71E2"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					id: "2514E10294911766"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+				{
+					id: "7EACA390D9396773"
+					item: {
+						Count: 1
+						id: "minecraft:flint_and_steel"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "0224705C5DD1D3C7"
+					item: "eidolon:stone_hand"
+					type: "item"
+				}
+				{
+					id: "395AC34C10D95373"
+					item: "eidolon:brazier"
+					type: "item"
+				}
+			]
+			title: "Ritual de Cristalización"
+			x: 1.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["0000000000000E8E"]
+			description: [
+				"La mayoría de los objetos mágicos del Ídolo requieren un crafteo ligeramente más avanzado que una mesa de crafteo, por lo que necesitarás mejorar a un banco de crafteo mágico."
+				""
+				"Es bastante sencillo: funciona exactamente como un banco de crafteo normal (y puede usarse como tal), pero tiene cuatro ranuras adicionales que necesitarás usar para ciertas recetas mágicas."
+			]
+			id: "0000000000000E94"
+			rewards: [
+				{
+					id: "0A05C3BFFD9F622E"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "36E1D5980299A13F"
+					table_id: 7386055547922529481L
+					type: "loot"
+				}
+			]
+			shape: "diamond"
+			subtitle: "¡Creí que era verde!"
+			tasks: [{
+				id: "0000000000000E95"
+				item: "eidolon:worktable"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["0000000000000E83"]
+			description: [
+				"Puedes colocar más objetos en tu Altar para hacerlo más poderoso. Hay dos atributos que puedes aumentar:"
+				""
+				"El Poder hará que tus oraciones sean más potentes (y así, tomará menos tiempo y menos oraciones para que el Señor te revele nuevo conocimiento)."
+				""
+				"La Capacidad está actualmente sin usar, pero permitirá lanzar oraciones más poderosas al altar en una futura actualización."
+				""
+				"Hay tres categorías diferentes de mejoras, pero ten en cuenta que los objetos de la misma categoría no se apilan, sino que el altar siempre tomará el mayor valor para esa categoría."
+				""
+				"Ejemplo, si colocas una Antorcha y un Candelabro en tu altar, el bono será de solo +2 de poder. Los objetos de diferentes categorías, sin embargo, se apilan como esperarías."
+				""
+				"Consulta la lista completa de mejoras viables en tu Ars Ecclesia: para la categoría de iluminación, lo mejor que puedes usar es un Candelabro (o una Vela)."
+			]
+			id: "0000000000000E97"
+			min_width: 300
+			optional: true
+			rewards: [{
+				id: "0000000000000ED0"
+				item: "eidolon:basic_amulet"
+				title: "Amuleto básico"
+				type: "item"
+			}]
+			shape: "diamond"
+			subtitle: "No, no Rayo McQueen."
+			tasks: [{
+				id: "0000000000000E98"
+				item: "eidolon:candlestick"
+				type: "item"
+			}]
+			title: "Mejoras del Altar: Iluminación"
+			x: 2.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0000000000000E83"]
+			description: [
+				"Puedes colocar más objetos en tu Altar para hacerlo más poderoso. Hay dos atributos que puedes aumentar:"
+				""
+				"El Poder hará que tus oraciones sean más potentes (y así, tomará menos tiempo y menos oraciones para que el Señor te revele nuevo conocimiento)."
+				""
+				"La Capacidad está actualmente sin usar, pero permitirá lanzar oraciones más poderosas al altar en una futura actualización."
+				""
+				"Hay tres categorías diferentes de mejoras, pero ten en cuenta que los objetos de la misma categoría no se apilan, sino que el altar siempre tomará el mayor valor para esa categoría."
+				""
+				"Ejemplo, si colocas una Antorcha y un Candelabro en tu altar, el bono será de solo +2 de poder. Los objetos de diferentes categorías, sin embargo, se apilan como esperarías."
+				""
+				"Consulta la lista completa de mejoras viables en tu Ars Ecclesia: para la categoría de cráneos, lo mejor que puedes usar es una Calavera de esqueleto del Wither."
+			]
+			id: "0000000000000E99"
+			min_width: 300
+			optional: true
+			rewards: [{
+				id: "44CF5214B6682A3B"
+				item: {
+					Count: 1
+					id: "irons_spellbooks:scroll"
+					tag: {
+						ISB_Spells: {
+							data: [{
+								id: "irons_spellbooks:wither_skull"
+								index: 0
+								level: 1
+								locked: 1b
+							}]
+							maxSpells: 1
+							mustEquip: 0b
+							spellWheel: 0b
+						}
+					}
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			subtitle: "Cada buen mod de magia necesita ¡cráneos!"
+			tasks: [{
+				id: "0000000000000E9A"
+				item: "minecraft:wither_skeleton_skull"
+				type: "item"
+			}]
+			title: "Mejoras del Altar: Cráneos"
+			x: 0.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0000000000000E83"]
+			description: [
+				"Puedes colocar más objetos en tu Altar para hacerlo más poderoso. Hay dos atributos que puedes aumentar:"
+				""
+				"El Poder hará que tus oraciones sean más potentes (y así, tomará menos tiempo y menos oraciones para que el Señor te revele nuevo conocimiento)."
+				""
+				"La Capacidad está actualmente sin usar, pero permitirá lanzar oraciones más poderosas al altar en una futura actualización."
+				""
+				"Hay tres categorías diferentes de mejoras, pero ten en cuenta que los objetos de la misma categoría no se apilan, sino que el altar siempre tomará el mayor valor para esa categoría."
+				""
+				"Ejemplo, si colocas una Antorcha y un Candelabro en tu altar, el bono será de solo +2 de poder. Los objetos de diferentes categorías, sin embargo, se apilan como esperarías."
+				""
+				"Consulta la lista completa de mejoras viables en tu Ars Ecclesia: para la categoría de hierbas, lo mejor que puedes usar es una Rosa del Wither en una Maceta."
+			]
+			id: "0000000000000E9B"
+			min_width: 300
+			optional: true
+			rewards: [{
+				id: "2784203EEF3206F1"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			subtitle: "Juegos y rosas"
+			tasks: [{
+				id: "0000000000000E9C"
+				item: "minecraft:wither_rose"
+				type: "item"
+			}]
+			title: "Mejoras del Altar: Hierbas"
+			x: 2.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0000000000000E83"]
+			description: [
+				"Después de algún tiempo y con suficiente oración, el Señor Oscuro te revelará una nueva señal: el Signo de Sangre."
+				""
+				"Esto puede usarse para una oración más poderosa que te otorgará más favor con el Señor, pero también requerirá un Saco de sangre para realizar un Sacrificio."
+				""
+				"Crea un Cáliz y colócalo encima del altar, luego atrae a una criatura viva cerca y elimínala. El Cáliz se llenará de sangre, y podrás realizar el Sacrificio."
+				""
+				"Siempre deberías intentar hacer esto sobre la Oración Oscura si puedes, es mucho más efectivo y reducirá significativamente el tiempo hasta obtener nuevo conocimiento."
+			]
+			id: "0000000000000E9D"
+			rewards: [{
+				id: "691D8DCB465F9B30"
+				item: "minecraft:pig_spawn_egg"
+				type: "item"
+			}]
+			shape: "diamond"
+			subtitle: "Sangre para el Dios de la Sangre"
+			tasks: [{
+				id: "0000000000000E9E"
+				item: "eidolon:goblet"
+				type: "item"
+			}]
+			title: "Sacrificios"
+			x: 0.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0000000000000E9D"]
+			description: [
+				"Con suficiente oración y sacrificio, el Signo del Alma se revelará ante ti. Puede usarse para realizar el cántico del Toque de Oscuridad."
+				""
+				"Deja caer una Incrustación de peltre en el suelo y realiza el cántico para crear un Símbolo Profano."
+				""
+				"Esta reliquia será necesaria para craftear los objetos más avanzados en el mod, pero solo necesitarás una, ya que no se consumirá durante el crafteo."
+			]
+			hide_dependency_lines: true
+			id: "0000000000000E9F"
+			rewards: [
+				{
+					count: 8
+					id: "0000000000000ED5"
+					item: "eidolon:warped_sprouts"
+					title: "Brotes distorsionados"
+					type: "item"
+				}
+				{
+					id: "47439162ED2DBB05"
+					table_id: 6368590923468895226L
+					type: "loot"
+				}
+				{
+					id: "51E997F1796495FE"
+					table_id: 7679661309800464934L
+					type: "loot"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "03014EDE4E83C7B2"
+					table_id: 7386055547922529481L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "¿No es el logo de una banda de metal?"
+			tasks: [{
+				id: "0000000000000EA0"
+				item: "eidolon:unholy_symbol"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["0000000000000E9F"]
+			description: [
+				"Los Cantos más poderosos que desbloquearás solo podrán ser realizados en un altar mejorado hecho de piedra, con una Estatua de Anciano en la parte superior."
+				""
+				"Así es como podrás desbloquear la Señal Mental, la señal final actual en el mod. Lamentablemente, aún no tiene usos, pero te permitirá desbloquear el final del juego del mod muy pronto."
+			]
+			icon: "eidolon:stone_altar"
+			id: "0000000000000EA1"
+			rewards: [
+				{
+					id: "1121245CEBD47938"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "436680E393A727C6"
+					table_id: 5576410721870332972L
+					type: "loot"
+				}
+				{
+					count: 2
+					id: "6830B879CB7E135F"
+					item: "eidolon:ender_calx"
+					type: "item"
+				}
+			]
+			subtitle: "Rolling Piedra Altares"
+			tasks: [
+				{
+					id: "0000000000000EA2"
+					item: "eidolon:stone_altar"
+					type: "item"
+				}
+				{
+					id: "0000000000000EA3"
+					item: "eidolon:unholy_effigy"
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["0000000000000E90"]
+			description: [
+				"¡Es hora de que ocurra algo de magia! Familiarízate con algunos de los ingredientes básicos de alquimia que usarás para craftear objetos mágicos en el Ídolo."
+				""
+				"El Oro Arcano se obtiene al infundir Oro normal con un Fragmento del Alma, quizás quieras echar un vistazo primero a la misión de los Rituales, si aún no lo has hecho."
+				""
+				"Una Gema Alma Menor también proviene de un Fragmento del Alma, pero es una forma mejorada de este último. La necesitarás para recetas ligeramente más avanzadas."
+				""
+				"Si buscas una receta más desafiante, ¡prueba a hacer un crafteo de una Gema de Sombra también! Se utilizará en las recetas más poderosas y avanzadas."
+			]
+			icon: "eidolon:arcane_gold_ingot"
+			id: "0000000000000EAA"
+			rewards: [
+				{
+					count: 16
+					id: "0000000000000EC4"
+					item: "eidolon:soul_shard"
+					title: "Fragmento del Alma"
+					type: "item"
+				}
+				{
+					id: "1D26B79620DBB194"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "2C5D5561AFE2AE0F"
+					table_id: 4541931633169242376L
+					type: "loot"
+				}
+			]
+			subtitle: "Intenta no incendiar el lugar, ¿de acuerdo?"
+			tasks: [
+				{
+					count: 16L
+					id: "0000000000000EAB"
+					item: "eidolon:arcane_gold_ingot"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "0000000000000EAC"
+					item: "eidolon:lesser_soul_gem"
+					type: "item"
+				}
+				{
+					id: "0000000000000EC3"
+					item: "eidolon:shadow_gem"
+					type: "item"
+				}
+			]
+			title: "Práctica de Alquimia."
+			x: -2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0000000000000E8A"]
+			description: [
+				"Los Ítems Sanguíneos son las herramientas más poderosas que puedes crear a través de Rituales (por ahora)."
+				""
+				"La Espada de Desgaste infligirá daño de Wither y te curará por cualquier daño causado por el Wither."
+				""
+				"El Amuleto Sanguíneo actuará como un amortiguador de salud: cuando tu PS esté lleno, drenará tu hambre/cualquier efecto de regeneración que puedas tener para llenar su propia barra de salud, pero estará listo para devolverlo si te encuentras en una situación difícil."
+				""
+				"Asegúrate de leer el Ars Ecclesia con atención, pues estos rituales no solo requieren los objetos descritos en el libro, sino también criaturas vivas cercanas para usarlas como sacrificios con una cierta cantidad de salud."
+				""
+				"Si el Ritual no encuentra ninguna, incluso podría intentar quitártela..."
+			]
+			icon: "eidolon:sanguine_amulet"
+			id: "0000000000000EAD"
+			rewards: [
+				{
+					count: 8
+					id: "0000000000000ECA"
+					item: "eidolon:zombie_heart"
+					title: "Corazon de Zombi"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "0000000000000ECB"
+					item: "eidolon:tattered_cloth"
+					title: "Tela Andrajosa"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "0000000000000ECC"
+					item: "eidolon:wraith_heart"
+					title: "Corazon de Espectro"
+					type: "item"
+				}
+				{
+					id: "38681F692D365351"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0DE45D3E6C690715"
+					table_id: 7386055547922529481L
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			subtitle: "No, ¡no el libro de Magia Sangre!"
+			tasks: [
+				{
+					id: "0000000000000EAE"
+					item: "eidolon:sanguine_amulet"
+					type: "item"
+				}
+				{
+					id: "0000000000000EBA"
+					item: {
+						Count: 1
+						id: "eidolon:sapping_sword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Ítems Sanguíneos"
+			x: 5.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["0000000000000EAA"]
+			description: [
+				"Como todo mod de magia respetable, el Ídolo ofrece varitas increíbles para ayudar en el combate a range."
+				""
+				"La Varita de Fuego Ígnea infligirá daño mágico a tus enemigos, mientras que la Varita Helada Ósea negará la capacidad de cualquier enemigo para regenerar salud. ¡Pruébalas a ambas!"
+				""
+				"Quizás consideres crear alguna Armadura de Nigromante también: podría aumentar aún más tu daño mágico. Aquí tienes algo para empezar, obtener el resto podría ser un poco más difícil..."
+			]
+			hide_dependency_lines: true
+			id: "0000000000000EAF"
+			rewards: [
+				{
+					count: 3
+					id: "0000000000000ED8"
+					item: "eidolon:wicked_weave"
+					title: "Tejido Maligno"
+					type: "item"
+				}
+				{
+					id: "5AB77301F227DB0B"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0FD8CAE40408A59C"
+					table_id: 2614350496967698251L
+					type: "loot"
+				}
+			]
+			shape: "diamond"
+			subtitle: "Simplemente observa esos Efectos de partículas."
+			tasks: [
+				{
+					id: "0000000000000EB0"
+					item: {
+						Count: 1
+						id: "eidolon:soulfire_wand"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0000000000000EB1"
+					item: {
+						Count: 1
+						id: "eidolon:bonechill_wand"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Varitas por doquier"
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["0000000000000EAA"]
+			description: [
+				"El Pico de Inversión es una herramienta divertida que puedes usar mientras §7[§8Pico§7] minas. Como su nombre indica, es lo opuesto a un §7[§8Pico§7] normal."
+				""
+				"Minará más rápido cuanto más duro sea el bloque, y disminuirá la velocidad para los bloques más blandos. ¡Pruébalo con algo de obsidiana!"
+				""
+				"Ten en cuenta que los objetos mostrados aquí no son todo lo que el mod tiene para ofrecer; dejé algunos fuera a propósito para que explores el mod por tu cuenta, ¡así que ve a encontrar todas las cosas geniales!"
+			]
+			id: "0000000000000EB2"
+			rewards: [
+				{
+					count: 16
+					id: "0000000000000ED6"
+					item: "minecraft:obsidian"
+					title: "Obsidiana"
+					type: "item"
+				}
+				{
+					id: "0214154CDA6C0228"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1C3D97625FAFAD70"
+					table_id: 7386055547922529481L
+					type: "loot"
+				}
+			]
+			subtitle: "Esto es desconcertante..."
+			tasks: [{
+				id: "0000000000000EB3"
+				item: {
+					Count: 1
+					id: "eidolon:reversal_pick"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -3.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"0000000000000EAA"
+				"0000000000000E94"
+			]
+			description: [
+				"El Encantador de Almas es una forma diferente y peculiar de Encantar tus objetos: solo puede realizar Encantamientos básicos de nivel 1 y utilizará Fragmentos del Alma, pero podrás Encantar un objeto ya encantado y potenciarlo aún más."
+				""
+				"Si un objeto ya posee un encantamiento, también podrá mejorarlo a un nivel superior del mismo, permitiéndote un control aún mayor."
+			]
+			hide_dependency_lines: true
+			id: "0000000000000EB4"
+			rewards: [
+				{
+					id: "0000000000000EDA"
+					type: "xp"
+					xp: 400
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5122986F3AFBEE01"
+					table_id: 7386055547922529481L
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			subtitle: "Encantamiento controlado"
+			tasks: [{
+				id: "0000000000000EB5"
+				item: "eidolon:soul_enchanter"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"0000000000000EAA"
+				"0000000000000E94"
+			]
+			description: ["La Mano de Cristal es el arma de Cristal definitiva para todos los audaces: duplicará tu fuerza, pero aumentará cualquier daño que recibas por cinco veces. ¿Estás a la altura del desafío?"]
+			hide_dependency_lines: true
+			id: "0000000000000EB6"
+			rewards: [
+				{
+					id: "0000000000000EDB"
+					item: "eidolon:music_disc_parousia"
+					title: "Disco de Música"
+					type: "item"
+				}
+				{
+					id: "2D22320B88D6B667"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "octagon"
+			subtitle: "Es frágil..."
+			tasks: [{
+				id: "0000000000000EB7"
+				item: "eidolon:glass_hand"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0000000000000E9F"
+				"0000000000000EAC"
+			]
+			description: ["Aún puede ser una buena forma de abastecerse de Fragmentos para craftear todos los demás objetos en el mod."]
+			id: "0000000000000EB8"
+			rewards: [
+				{
+					id: "0000000000000ED9"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 12
+					id: "1A8F8E9BB95E9AD3"
+					item: "eidolon:soul_shard"
+					type: "item"
+				}
+				{
+					id: "3EEF38111AD77BC2"
+					table_id: 5576410721870332972L
+					type: "loot"
+				}
+			]
+			subtitle: "Prueba también el Hacha Partidora."
+			tasks: [{
+				id: "0000000000000EB9"
+				item: {
+					Count: 1
+					id: "eidolon:reaper_scythe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["0000000000000E9F"]
+			description: ["¡Cuidado, que es afilado!"]
+			id: "6CCFBCA72FE9BA2E"
+			rewards: [
+				{
+					id: "3FBA13771C00A385"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "043F00155844DFB6"
+					item: "eidolon:lesser_soul_gem"
+					type: "item"
+				}
+				{
+					id: "51D589B0016CDA84"
+					item: "eidolon:gold_inlay"
+					type: "item"
+				}
+			]
+			subtitle: "También prueba la Guadaña de los Segadores."
+			tasks: [{
+				id: "28BB47204B05281A"
+				item: {
+					Count: 1
+					id: "eidolon:cleaving_axe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 3.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["0000000000000E9F"]
+			id: "07CE87643EEA720B"
+			rewards: [
+				{
+					count: 4
+					id: "51375C8D68762DF9"
+					item: "eidolon:lesser_soul_gem"
+					type: "item"
+				}
+				{
+					id: "698971AA874B1C13"
+					item: "eidolon:basic_amulet"
+					type: "item"
+				}
+				{
+					id: "583917998EB4A986"
+					item: {
+						Count: 1
+						id: "eidolon:top_hat"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5F8FF9E8DEE20B05"
+					table_id: 5576410721870332972L
+					type: "loot"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5B4A7042F78D4A3C"
+					table_id: 7386055547922529481L
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			subtitle: "Los atributos son importantes."
+			tasks: [
+				{
+					id: "5E9A43AF41E9F4D4"
+					item: {
+						Count: 1
+						id: "eidolon:warlock_hat"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2B9BF89C89D058D4"
+					item: {
+						Count: 1
+						id: "eidolon:warlock_cloak"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "411E1AB78FB948AA"
+					item: {
+						Count: 1
+						id: "eidolon:warlock_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Hechicero Listo"
+			x: 0.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["0000000000000E9F"]
+			id: "7F14E274B4AC68A0"
+			rewards: [
+				{
+					count: 12
+					id: "0ABC5995BEE570E3"
+					item: "eidolon:pewter_inlay"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5C79D832073FAAC9"
+					item: "eidolon:fungus_sprouts"
+					type: "item"
+				}
+				{
+					count: 12
+					id: "4B83A92294E33142"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2B19C91B2D757B6C"
+					table_id: 7386055547922529481L
+					type: "loot"
+				}
+			]
+			subtitle: "Es como estar en la luna..."
+			tasks: [
+				{
+					id: "063ABCAF720C851C"
+					item: "eidolon:gravity_belt"
+					type: "item"
+				}
+				{
+					id: "71340E8656D24ECB"
+					item: "eidolon:resolute_belt"
+					type: "item"
+				}
+			]
+			title: "¡Hebilla Brillante!"
+			x: 3.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["0000000000000E94"]
+			id: "097C3B323AB31C0A"
+			rewards: [{
+				id: "40457E2EB664B489"
+				item: "eidolon:pewter_ingot"
+				type: "item"
+			}]
+			shape: "pentagon"
+			tasks: [{
+				id: "306AC49EEE42E69B"
+				item: "eidolon:basic_ring"
+				type: "item"
+			}]
+			x: -1.9285714285714164d
+			y: -0.8392857142857224d
+		}
+		{
+			dependencies: ["097C3B323AB31C0A"]
+			id: "36C6B72E45FCDB98"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "37E942C002800CB5"
+				table_id: 7386055547922529481L
+				type: "loot"
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "085B2F6B65427577"
+				item: {
+					Count: 1
+					id: "eidolon:angels_sight"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: -3.464285714285708d
+			y: -0.8035714285714377d
+		}
+	]
+	title: "&dEidolon Elogiado"
+}

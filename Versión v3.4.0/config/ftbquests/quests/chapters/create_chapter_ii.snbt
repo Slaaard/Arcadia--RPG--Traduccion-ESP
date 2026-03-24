@@ -1,0 +1,656 @@
+{
+	autofocus_id: "0E206952DB226B11"
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "create_chapter_ii"
+	group: "02AD8609A8FE6EE4"
+	icon: {
+		Count: 1
+		id: "create:brass_casing"
+		tag: { }
+	}
+	id: "4D68873C4929A08D"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3F7988BC5FEC3080"]
+			description: [
+				"&eBienvenido al Capítulo II: Latón, Procesamiento y Automatización Adecuada."
+				""
+				"Aquí es donde Crear deja de ser \"bloques giratorios geniales\" y se convierte en una fábrica."
+				""
+				"Consejo: Usa Reflexión en cualquier cosa que te confunda. Crear se explica mejor que la mayoría de los mods. "
+			]
+			disable_toast: true
+			icon: {
+				Count: 1
+				id: "create:brass_casing"
+				tag: { }
+			}
+			id: "0E206952DB226B11"
+			rewards: [
+				{
+					id: "1E6471DD571670ED"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 4
+					id: "5F95401F25965486"
+					item: "create:brass_ingot"
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			subtitle: "De la rotación… a la producción."
+			tasks: [{
+				id: "6118C84F530A567E"
+				item: "create:brass_ingot"
+				type: "item"
+			}]
+			title: "&6Crear: &eCapítulo II — Latón y Automatización"
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0E206952DB226B11"]
+			description: [
+				"Los Revestimientos de Latón desbloquean una gran parte de los componentes más \"inteligentes\" de Crear."
+				""
+				"Si puedes craftear latón de forma fiable, podrás escalar todo lo demás."
+			]
+			id: "702CB3DE8D07A911"
+			rewards: [
+				{
+					id: "0DD5FE65130BD4C7"
+					type: "xp"
+					xp: 75
+				}
+				{
+					count: 2
+					id: "25C610E0DCF46042"
+					item: "create:brass_sheet"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6A87F023C0C03C79"
+					table_id: 4935671014145890216L
+					type: "loot"
+				}
+			]
+			subtitle: "El camino de mejora comienza"
+			tasks: [{
+				id: "3D85B0AB20F36E20"
+				item: "create:brass_casing"
+				type: "item"
+			}]
+			title: "Vaina de Latón"
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["702CB3DE8D07A911"]
+			description: [
+				"Una Cuenca es el contenedor principal de crafteo de Crear para mezclar y prensar."
+				""
+				"La mayoría de las cadenas de procesamiento comienzan aquí."
+			]
+			id: "05C2582933CC4183"
+			rewards: [
+				{
+					id: "4DF106F6FC5C5DDF"
+					type: "xp"
+					xp: 75
+				}
+				{
+					exclude_from_claim_all: true
+					id: "28778120ECE7708C"
+					table_id: 4935671014145890216L
+					type: "loot"
+				}
+			]
+			subtitle: "Donde se forjan los secretos."
+			tasks: [{
+				id: "7E8E84A69DE48638"
+				item: "create:basin"
+				type: "item"
+			}]
+			title: "Cuenco"
+			x: -2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["05C2582933CC4183"]
+			description: [
+				"La Prensa mecánica gestiona las recetas de compactación y Presiona."
+				""
+				"Combínalo con una Cuenca y un Depósito para automatización temprana."
+			]
+			id: "4B31732E1891CE2F"
+			rewards: [
+				{
+					id: "56020BD75C929D5E"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "67150F1A30D1DD47"
+					item: "create:iron_sheet"
+					type: "item"
+				}
+			]
+			subtitle: "Smash, aplastar, comprimir"
+			tasks: [{
+				id: "7EA796A6EA60E1FF"
+				item: "create:mechanical_press"
+				type: "item"
+			}]
+			title: "Prensadora Mecánica"
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["05C2582933CC4183"]
+			description: [
+				"La Mezcladora mecánica realiza recetas de mezcla en una Cuenca."
+				""
+				"Una vez que añadas movimiento de objetos (conductos/canalones), podrás producir componentes en masa."
+			]
+			id: "2FE0D1FA5A5B11F0"
+			rewards: [
+				{
+					id: "7FD2057F5C409B3C"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1E5C69D9E47D7491"
+					table_id: 4935671014145890216L
+					type: "loot"
+				}
+			]
+			subtitle: "El corazón del crafteo por lotes"
+			tasks: [{
+				id: "3C2DFC5577AB930C"
+				item: "create:mechanical_mixer"
+				type: "item"
+			}]
+			title: "Mezclador Mecánico"
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"4B31732E1891CE2F"
+				"2FE0D1FA5A5B11F0"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"Un Depósito es una estación de trabajo de \"un solo objeto\" para prensas, desplegadores y más."
+				""
+				"Hace que la automatización temprana sea mucho más ordenada que simplemente dejar caer objetos al suelo."
+			]
+			id: "7A7D9B83B6A5EDD3"
+			rewards: [
+				{
+					id: "0E39786CA9934978"
+					type: "xp"
+					xp: 75
+				}
+				{
+					exclude_from_claim_all: true
+					id: "07B87F6CE42365BF"
+					table_id: 3283448521356161865L
+					type: "loot"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2C8DEF3C3173E912"
+					table_id: 3964824304375825551L
+					type: "loot"
+				}
+			]
+			subtitle: "Una estación de procesamiento ordenada."
+			tasks: [{
+				id: "0CF9FA4E1CF51A3D"
+				item: "create:depot"
+				type: "item"
+			}]
+			title: "Almacén"
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7A7D9B83B6A5EDD3"]
+			description: [
+				"Los Embudo de latón son más inteligentes que los Embudo de andesita."
+				""
+				"Pueden activarse con redstone y admiten una enrutamiento más preciso."
+			]
+			id: "3C211EA28702DB17"
+			rewards: [
+				{
+					id: "7A780A920AED7481"
+					type: "xp"
+					xp: 75
+				}
+				{
+					exclude_from_claim_all: true
+					id: "054AF30DC50E7B07"
+					table_id: 3283448521356161865L
+					type: "loot"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "291B3B4BCA81C5D1"
+					table_id: 3964824304375825551L
+					type: "loot"
+				}
+			]
+			subtitle: "Enrutamiento de ítems más inteligente"
+			tasks: [{
+				id: "3EB095D4DBD5EAFB"
+				item: "create:brass_funnel"
+				type: "item"
+			}]
+			title: "Embudo de Latón"
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3C211EA28702DB17"]
+			description: [
+				"Los Filtros te permiten controlar qué se mueve a dónde."
+				""
+				"Úsalos con conductos, canalones y, más adelante, brazos."
+			]
+			id: "36E057C5BF62980B"
+			rewards: [
+				{
+					id: "48DF6EDDB9D4643B"
+					type: "xp"
+					xp: 75
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1F024203509C28DD"
+					table_id: 3283448521356161865L
+					type: "loot"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6EB27144008CD098"
+					table_id: 3964824304375825551L
+					type: "loot"
+				}
+			]
+			subtitle: "No permitas que el caos prevalezca."
+			tasks: [{
+				id: "50A81D324AEE2F50"
+				item: "create:filter"
+				type: "item"
+			}]
+			title: "Filtrar"
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["36E057C5BF62980B"]
+			description: [
+				"Los Vertedores son el método más sencillo de transporte vertical de objetos \"verticales\"."
+				""
+				"Ideal para alimentar Cuencas desde arriba o dejar caer objetos en sistemas de cinturones/depósitos."
+			]
+			id: "6A6A879E540155A1"
+			rewards: [
+				{
+					id: "6B1A71EE25D87DB1"
+					type: "xp"
+					xp: 50
+				}
+				{
+					exclude_from_claim_all: true
+					id: "11830A59B25AB2D5"
+					table_id: 3283448521356161865L
+					type: "loot"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "734479679DAB2B89"
+					table_id: 3964824304375825551L
+					type: "loot"
+				}
+			]
+			subtitle: "Logística de Gravedad"
+			tasks: [{
+				id: "575528C259A36693"
+				item: "create:chute"
+				type: "item"
+			}]
+			title: "Vertedor"
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["6A6A879E540155A1"]
+			description: [
+				"Los Vertedores Inteligentes pueden extraer de inventarios y respetar los filtros."
+				""
+				"Esta es una de las mejoras más sencillas para una automatización eficiente."
+			]
+			id: "076D4FDDF75FF928"
+			rewards: [
+				{
+					id: "09A1E5855BB39E5F"
+					type: "xp"
+					xp: 75
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0998D001BBD0B00C"
+					table_id: 3283448521356161865L
+					type: "loot"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2D625E647253F9BC"
+					table_id: 3964824304375825551L
+					type: "loot"
+				}
+			]
+			subtitle: "Gravedad Filtrada"
+			tasks: [{
+				id: "1D888E4E0FDBA189"
+				item: "create:smart_chute"
+				type: "item"
+			}]
+			title: "Vertedor Inteligente"
+			x: 8.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["702CB3DE8D07A911"]
+			description: [
+				"Los Ventiladores revestidos permiten múltiples métodos de procesamiento de Crear."
+				""
+				"Se vuelven ridículos una vez que los combinas con los bloques adecuados (y más adelante, fluidos)."
+			]
+			id: "5EDA494F34443CC8"
+			rewards: [{
+				id: "752EF2634F939D58"
+				type: "xp"
+				xp: 75
+			}]
+			subtitle: "El procesamiento comienza aquí."
+			tasks: [{
+				id: "641E3DC2987108BA"
+				item: "create:encased_fan"
+				type: "item"
+			}]
+			title: "Ventilador Encapsulado"
+			x: -2.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["702CB3DE8D07A911"]
+			description: [
+				"Un Embrague te permite activar o desactivar la rotación con redstone."
+				""
+				"Así es como detienes que las máquinas funcionen para siempre (o destruyan tu presupuesto de paciencia)."
+			]
+			id: "360905A059AE376A"
+			rewards: [
+				{
+					id: "43FF6348D6AA5FF1"
+					type: "xp"
+					xp: 75
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2903D26B8437AF76"
+					table_id: 4935671014145890216L
+					type: "loot"
+				}
+			]
+			subtitle: "Control de redstone"
+			tasks: [{
+				id: "1A013D0FB386D38B"
+				item: "create:clutch"
+				type: "item"
+			}]
+			title: "Dispositivo de Sujeción"
+			x: -4.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["702CB3DE8D07A911"]
+			description: [
+				"Una Caja de cambios invierte la rotación con redstone."
+				""
+				"Esto es más importante de lo que parece, especialmente para artilugios y ciertas máquinas."
+			]
+			id: "59851DB4318448D3"
+			rewards: [{
+				id: "59BC8D3C764AA54C"
+				type: "xp"
+				xp: 75
+			}]
+			subtitle: "Retrocede a la orden."
+			tasks: [{
+				id: "27617AC8B1668C5C"
+				item: "create:gearshift"
+				type: "item"
+			}]
+			title: "Cambia-Engranaje"
+			x: -6.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["36E057C5BF62980B"]
+			description: [
+				"El Brazo mecánico es el cerebro logístico \"real\" de Crear."
+				""
+				"Transporta objetos entre inventarios, cinturones, depósitos y más, según los filtros."
+			]
+			id: "385A80BD27B524C7"
+			rewards: [
+				{
+					id: "5869D48B4E2A564D"
+					type: "xp"
+					xp: 125
+				}
+				{
+					exclude_from_claim_all: true
+					id: "31E4703913380183"
+					table_id: 3283448521356161865L
+					type: "loot"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "71FCCFEF51FD8EC3"
+					table_id: 3964824304375825551L
+					type: "loot"
+				}
+			]
+			subtitle: "Ahora estás automatizando como una amenaza."
+			tasks: [{
+				id: "09B60C8B6D2F3CD0"
+				item: "create:mechanical_arm"
+				type: "item"
+			}]
+			title: "Brazo Mecánico"
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["385A80BD27B524C7"]
+			description: [
+				"Los Mecanismos de precisión son uno de los componentes de progresión más importantes de Crear."
+				""
+				"Si puedes automatizar esto, básicamente lo \"has logrado\" en Crear."
+			]
+			id: "49168519EA66E77F"
+			rewards: [
+				{
+					id: "2A41587867723A8D"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 2
+					id: "178F12A69F51503F"
+					item: "minecraft:gold_ingot"
+					random_bonus: 2
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5A3FC8103A7853AB"
+					table_id: 3283448521356161865L
+					type: "loot"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2EC48F003CC191F2"
+					table_id: 3964824304375825551L
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			subtitle: "La fábrica \" desbloqueada \" objeto"
+			tasks: [{
+				id: "63085F828C5A06D9"
+				item: "create:precision_mechanism"
+				type: "item"
+			}]
+			title: "Mecanismo de Precisión"
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["49168519EA66E77F"]
+			description: [
+				"Has alcanzado el bucle medio de Crear:"
+				""
+				"Latón → Procesamiento → Filtrado → Automatización Controlada."
+				""
+				"Desde aquí, la ampliación es principalmente diseño y gestión del estrés."
+			]
+			id: "0B2BB277C3B0EA75"
+			rewards: [
+				{
+					id: "1600D28E21700D01"
+					type: "xp"
+					xp: 300
+				}
+				{
+					exclude_from_claim_all: true
+					id: "03FAEA13901602E5"
+					table_id: 3283448521356161865L
+					type: "loot"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "10F83FC8F356EB65"
+					table_id: 3964824304375825551L
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			size: 1.35d
+			subtitle: "Estás dirigiendo una fábrica oficialmente."
+			tasks: [{
+				id: "024E23F457E0B021"
+				title: "Capítulo II hito completado."
+				type: "checkmark"
+			}]
+			title: "Fábrica En línea"
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["49168519EA66E77F"]
+			description: [
+				"Las Ruedas trituradoras son la puerta de entrada al procesamiento de minerales a gran escala."
+				""
+				"No es necesario en cada partida, pero increíblemente gratificante si construyes alrededor de ello."
+			]
+			id: "6442E0A842AAF6FF"
+			optional: true
+			rewards: [
+				{
+					id: "32B2EC0BFB9625BC"
+					type: "xp"
+					xp: 150
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1798AFBAA9741B0B"
+					table_id: 3283448521356161865L
+					type: "loot"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6A8ABDB9FB5F5675"
+					table_id: 3964824304375825551L
+					type: "loot"
+				}
+			]
+			subtitle: "Potencia de procesamiento masivo"
+			tasks: [{
+				id: "45879C2F6050B273"
+				item: "create:crushing_wheel"
+				type: "item"
+			}]
+			title: "Rueda para Aplastar"
+			x: 2.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["702CB3DE8D07A911"]
+			description: [
+				"El Papel de lija es la herramienta de pulido de Crear."
+				""
+				"Si tu paquete utiliza recetas de pulido, este es tu punto de entrada."
+			]
+			id: "0BE32213BAB89710"
+			optional: true
+			rewards: [
+				{
+					id: "3DBAEB50C310B8AD"
+					type: "xp"
+					xp: 75
+				}
+				{
+					exclude_from_claim_all: true
+					id: "67D3BB80308BBFA1"
+					table_id: 4935671014145890216L
+					type: "loot"
+				}
+			]
+			subtitle: "Pulir a la perfección"
+			tasks: [{
+				id: "179D30D9C8240DE1"
+				item: {
+					Count: 1
+					id: "create:sand_paper"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Papel de arena"
+			x: -2.0d
+			y: 4.0d
+		}
+	]
+	subtitle: ["Progreso de Crear a mitad de juego: latón, procesamiento, filtrado y automatización."]
+	title: "&6Crear &7— &eCapítulo II"
+}

@@ -1,0 +1,2820 @@
+{
+	autofocus_id: "0C6A76ADEA5C0A31"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "enigmatic_legacy"
+	group: "3368DAD22055D0D9"
+	icon: "enigmaticlegacy:unwitnessed_amulet"
+	id: "7AEED523FAE23767"
+	images: [
+		{
+			height: 0.75d
+			image: "enigmaticlegacy:item/eldritch_pan"
+			rotation: 0.0d
+			width: 0.75d
+			x: -2.5d
+			y: -8.0d
+		}
+		{
+			height: 2.0d
+			image: "enigmaticlegacy:item/enigmatic_amulet"
+			rotation: 0.0d
+			width: 2.0d
+			x: -2.0d
+			y: -12.0d
+		}
+		{
+			click: "#1816EBC6544A9E83"
+			height: 1.0d
+			image: "minecraft:textures/gui/sprites/widget/page_backward.png"
+			rotation: 0.0d
+			width: 1.7692307692307692d
+			x: 15.5d
+			y: -10.5d
+		}
+		{
+			height: 3.0d
+			image: "loe:textures/other/woe_lore.png"
+			rotation: 0.0d
+			width: 14.0d
+			x: 6.8d
+			y: -11.049999999999999d
+		}
+	]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"El Reconocimiento—un tomo antiguo, encuadernado no con hilo y cuero, sino con destino y legado. Entendido"
+				""
+				"Es tu guía a través del Viaje del Legado Enigmático, un faro en la oscuridad, susurrando verdades largamente sepultadas."
+				""
+				"Dentro de sus páginas que giran sin cesar, yace cada fragmento de conocimiento que descubras: los secretos de artefactos malditos, los orígenes de reliquias olvidadas y las historias grabadas en los huesos de este mundo."
+				""
+				"“No enseña—recuerda. Y a través de él, tú también recordarás.”"
+				""
+				"Agarrar bien, Aventura. Porque en un mundo perdido en el tiempo… el conocimiento es poder."
+				""
+				"\"...\""
+				""
+				"\"Ah, y quieres hacer cosplay de John Wick? Entonces, esta es el Arma para ti.\""
+			]
+			id: "4BABCC4A07F44E07"
+			rewards: [
+				{
+					count: 2
+					id: "5C0968AF42D7531C"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+				{
+					id: "506699FCD6E78459"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "rsquare"
+			subtitle: "Craftear el Reconocimiento"
+			tasks: [{
+				id: "0EE630645A48CB12"
+				item: "enigmaticlegacy:the_acknowledgment"
+				type: "item"
+			}]
+			x: 4.0d
+			y: -7.0d
+		}
+		{
+			description: ["El tomo… alberga un inmenso conocimiento que se creía perdido en su interior. Bordes desgarrados y tinta desvanecida marcan su historia milenaria, pero quizás… si observas con atención, los susurros de antiguos eruditos aún resuenan a través de algunas de sus páginas sobrevivientes."]
+			id: "0C6A76ADEA5C0A31"
+			min_required_dependencies: 1
+			rewards: [{
+				id: "3EB740CEB106DB8C"
+				item: {
+					Count: 1
+					id: "enigmaticlegacy:tattered_tome"
+					tag: { }
+				}
+				type: "item"
+			}]
+			subtitle: "Comienza a recolectar tomos andrajosos."
+			tasks: [{
+				id: "30F69020C18DC77F"
+				item: {
+					Count: 1
+					id: "enigmaticlegacy:tattered_tome"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: -2.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["0C6A76ADEA5C0A31"]
+			description: ["El tomo… alberga un inmenso conocimiento que se creía perdido en su interior. La descomposición ha reclamado la mayor parte de su forma, quebradiza y apenas unida, pero quizás… entre el polvo y la putrefacción, yace una revelación largamente sepultada con el tiempo mismo."]
+			id: "1B0E0919ECA86CD6"
+			rewards: [{
+				id: "0BE0DD42AC3FDAD0"
+				item: {
+					Count: 1
+					id: "enigmaticlegacy:withered_tome"
+					tag: { }
+				}
+				type: "item"
+			}]
+			subtitle: "Recolecta los Tomos del Wither."
+			tasks: [{
+				id: "1AE9A0C294DA30A2"
+				item: {
+					Count: 1
+					id: "enigmaticlegacy:withered_tome"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: -1.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["0C6A76ADEA5C0A31"]
+			description: ["El tomo… alberga un inmenso conocimiento que se creía perdido en su interior. Aunque muchas de sus páginas están sumergidas en la oscuridad y distorsionadas más allá del reconocimiento, quizás… solo quizás, aún puedas encontrar fragmentos de sabiduría prohibida enterrados en sus profundidades."]
+			id: "6748B7085A06688D"
+			rewards: [{
+				id: "3C236A9595E628DC"
+				item: {
+					Count: 1
+					id: "enigmaticlegacy:corrupted_tome"
+					tag: { }
+				}
+				type: "item"
+			}]
+			subtitle: "Recolecta los Tomos Corrompidos."
+			tasks: [{
+				id: "13662F3407F25860"
+				item: {
+					Count: 1
+					id: "enigmaticlegacy:corrupted_tome"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: -4.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["4BABCC4A07F44E07"]
+			description: ["Equipa el Anillo de Hierro para aumentar tu defensa. ¡Imprescindible para aventureros!"]
+			id: "39A933A2770D643D"
+			rewards: [{
+				id: "4D0EA7B33EC22F46"
+				item: "minecraft:iron_block"
+				type: "item"
+			}]
+			subtitle: "Craftear o Encontrar un Anillo de Hierro"
+			tasks: [{
+				id: "620FAC8FB63C80B3"
+				item: "enigmaticlegacy:iron_ring"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["39A933A2770D643D"]
+			description: [
+				"\"Busca el &aCorazón de la Tierra&r dentro de cofres dispersos por el Overworld.\""
+				""
+				"Un núcleo raro y vital, palpitante con vida ancestral—esencial en el crafteo de la mayoría de los Artefactos que tu alma pueda desear. \""
+			]
+			id: "62859BB1F4E230CB"
+			rewards: [
+				{
+					count: 3
+					id: "2BFA2544657605B7"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "522C62869D5D762B"
+					item: "minecraft:gold_ingot"
+					type: "item"
+				}
+			]
+			subtitle: "Recolecta un Corazon de la Tierra"
+			tasks: [{
+				id: "1982D798DA5F9F70"
+				item: {
+					Count: 1
+					id: "enigmaticlegacy:earth_heart"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: -2.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["448FF36DB55A9BA0"]
+			description: [
+				"Forja un Corazón Retorcido—un receptáculo de esencia distorsionadas y deseo sombrío."
+				""
+				"En su interior palpita el poder de la magia prohibida, sellado por la voluntad de aquellos que osaron desafiar a la luz."
+				""
+				"Crear… y el velo entre tú y el abismo arcano se desgarrará."
+				""
+				"Así que dime, viajero... ¿estás preparado para abrazar la oscuridad?"
+			]
+			id: "64BB495A6EB14DCF"
+			rewards: [
+				{
+					id: "52964610DDF861FF"
+					item: {
+						Count: 1
+						id: "enigmaticlegacy:earth_heart"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "3352B78890160DCC"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Fabricación de un Corazon Retorcido"
+			tasks: [{
+				id: "06A2B0C8341781A8"
+				item: "enigmaticlegacy:twisted_heart"
+				type: "item"
+			}]
+			x: 11.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["64BB495A6EB14DCF"]
+			description: [
+				"…La muerte es solo un revés pasajero para un ser como tú—un Semidiós, tocado por la eternidad. Sin embargo, el costo de la resurrección es alto… pues los ecos de lo que perdiste quizás no regresen tan fácilmente."
+				""
+				"Este… es el Buscardor de los Condenados—una reliquia ligada a las almas que vagan. Te guiará de vuelta al lugar de tu caída, donde fragmentos de tu esencia aún perduran, esperando... o quizás, observando."
+			]
+			id: "43844AAAA07AC76A"
+			rewards: [{
+				count: 6
+				id: "35E1928755C4E138"
+				item: "lootbundles:fragment"
+				type: "item"
+			}]
+			subtitle: "Fabricación: Un Rastreador de los Condenados"
+			tasks: [{
+				id: "72684BB5657C7AFD"
+				item: "enigmaticlegacy:soul_compass"
+				type: "item"
+			}]
+			x: 11.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["64BB495A6EB14DCF"]
+			description: [
+				"El Pacto de Avaricia Infinita—una reliquia de codicia antigua, forjada para retorcer los corazones de los Piglin que vagan por las profundidades ardientes del Nether."
+				""
+				"Su único propósito es doblegar su deseo, nublar su furia y atar su lealtad a ti."
+				""
+				"Mientras el pacto se mantenga, jamás dirigirán sus espadas ni garras contra ti—sin importar lo que hagas."
+				""
+				"Usa este artefacto sabiamente… pues incluso la codicia, cuando se domina, puede convertirse en un escudo tan poderoso como cualquier espada."
+			]
+			id: "28ACF94EF13485BF"
+			rewards: [
+				{
+					id: "531D5ABB549D4FB6"
+					item: "minecraft:gold_block"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "04B5A5839DF7F767"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+			]
+			subtitle: "Fabricación del Pacto del Infinito Avaricia"
+			tasks: [{
+				id: "734468117C999D7E"
+				item: "enigmaticlegacy:avarice_scroll"
+				type: "item"
+			}]
+			x: 12.5d
+			y: -9.5d
+		}
+		{
+			dependencies: ["39A933A2770D643D"]
+			description: [
+				"La leyenda cuenta que los Piglin aprobarán a quien lleve este Anillo."
+				""
+				"&7Recompensas: x1 bloque de oro, x3 manzana dorada"
+			]
+			id: "72BD2C013517FAEF"
+			rewards: [
+				{
+					id: "23E5245FB918D988"
+					item: "minecraft:gold_block"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "1F9EB54BB7F0E7C6"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+			]
+			subtitle: "Craftear un Anillo Exquisito."
+			tasks: [{
+				id: "76F1F85173DABBF6"
+				item: "enigmaticlegacy:golden_ring"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -8.5d
+		}
+		{
+			description: [
+				"Usa el pergamino en blanco para craftear otros pergaminos útiles."
+				""
+				"&7Recompensas: x4 botella de encantamiento, x3 pluma"
+			]
+			id: "41715B42D35EDF22"
+			rewards: [
+				{
+					count: 4
+					id: "6291EF0F23F0094B"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "34237BA2C4C867C0"
+					item: "minecraft:feather"
+					type: "item"
+				}
+			]
+			subtitle: "Puede encontrarse en cualquier lugar."
+			tasks: [{
+				id: "4159EF79BA139BD9"
+				item: "enigmaticlegacy:thicc_scroll"
+				type: "item"
+			}]
+			title: "Pergamino en blanco"
+			x: -6.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["41715B42D35EDF22"]
+			description: [
+				"En el eterno y retorcido baile cruel del destino, la experiencia es a menudo el primer sacrificio ante el abrazo de la muerte. Pero, ¿qué pasaría si tu preciado conocimiento pudiera ser preservado, indemne a la descomposición del tiempo y la mortalidad?"
+				""
+				"El Pergamino de la Sabiduría Eterna actúa como un receptáculo eterno, un almacenamiento sagrado que absorbe y protege toda tu experiencia. No temas la pérdida de sabiduría arduamente obtenida."
+				""
+				"Cuando llegue el momento, y busques una vez más el poder de los siglos, el pergamino devolverá cada fragmento de tu conocimiento reunido."
+				""
+				"Tu viaje es largo, pero tu sabiduría jamás se desvanecerá..."
+			]
+			id: "08637E44D20B542C"
+			rewards: [
+				{
+					id: "7950101F86349296"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 3
+					id: "7A9E0A929C00E7F6"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+			]
+			subtitle: "Fabricación de un (Pergamino) de la Sabiduría Eterna."
+			tasks: [{
+				id: "7F12C8CD2D40AA1F"
+				item: {
+					Count: 1
+					id: "enigmaticlegacy:xp_scroll"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: -7.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["41715B42D35EDF22"]
+			description: [
+				"Incluso para un ser tocado por la divinidad como tú, la muerte sigue siendo un fastidioso inconveniente. Cada caída te despoja de tus tesoros, tu conocimiento arduamente ganado y los incontables relicarios que llevabas."
+				""
+				"Pero ya no."
+				""
+				"Con el Pergamino de Recordación Póstuma, este ciclo cruel se rompe. Tras tu muerte, todo lo que llevases—tus armas, tus artefactos, incluso tus recuerdos—será preservado, atado a tu alma. Al despertar, todo permanecerá contigo, como si la propia muerte no hubiera hecho más que rozarte, impotente."
+				""
+				"Sin embargo... el Pergamino en sí no te seguirá. Permanecerá, imponente y solemne donde cayó tu cuerpo, un testigo silencioso de tu última batalla. Esperando tu regreso... o para ser perdido en el tiempo para siempre."
+				""
+				"¿Te arriesgarás, Aventura? ¿Aceptarás su bendición—o dejarás un pedazo de tu destino atrás?"
+				""
+				"&7Recompensas: x1 Saco de botín"
+			]
+			id: "6DE1630D1AA519E8"
+			rewards: [{
+				id: "76148C6EEF91E993"
+				item: "lootbundles:loot_bundle"
+				type: "item"
+			}]
+			subtitle: "Fabricación de un (Pergamino) de Recordatorio Post mortem."
+			tasks: [{
+				id: "3BFF434C841A0DAC"
+				item: "enigmaticlegacy:escape_scroll"
+				type: "item"
+			}]
+			x: -5.5d
+			y: -9.0d
+		}
+		{
+			description: [
+				"\"El &dOjo de la Nebulosa&f, una Piedra Mágica cristalizada de la esencia pura de el End\"."
+				""
+				"Descubierto en las extrañas tierras distorsionadas al borde de la realidad, rebosa de energía endérica pura—un eco del alma misma de la dimensión. \"\""
+				""
+				"Aquellos que se atrevan a sintonizar con ello, podrían encontrarse vislumbrando a través de los velos del espacio, el tiempo y el destino. \"\""
+				""
+				"Pero ten cuidado, lo que te muestre, jamás podrás olvidarlo…"
+				""
+				"&7Recompensas: x1 Saco de botín"
+			]
+			id: "0D2B6CF259929CB2"
+			rewards: [
+				{
+					id: "4D0C0405CF0E56D6"
+					item: "lootbundles:loot_bundle"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "4460EC190EA715BF"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+			]
+			subtitle: "Localiza un Ojo de la Nebulosa."
+			tasks: [{
+				id: "7120CCFA7426ACC4"
+				item: "enigmaticlegacy:eye_of_nebula"
+				type: "item"
+			}]
+			x: 2.3d
+			y: -2.8000000000000007d
+		}
+		{
+			dependencies: ["41715B42D35EDF22"]
+			description: [
+				"Este no es un simple Pergamino. El Pergamino Más Oscuro es un artefacto envuelto en tinta antigua y secretos aún más oscuros. Se cree que ha sido testigo silencioso de cada vil pecado que la humanidad haya cometido: cada traición, cada crueldad, cada deseo inconfesado."
+				""
+				"Oscurecido no por el tiempo, sino por la insaciable codicia y corrupción del hombre, este pergamino lo ha absorbido todo. Su escritura se retuerce con tinta que se mueve por sí sola, susurrando nombres olvidados e intenciones malditas."
+				""
+				"Ahora, descansa en las profundidades de los tesoros de los Piglin, quienes lo protegen ferozmente. No comprenden su verdadera naturaleza, solo que contiene poder—poder retorcido, prohibido."
+				""
+				"Algunos dicen que leer el pergamino podría otorgar conocimiento prohibido… otros dicen que maldecirá tu mismísima alma."
+				""
+				"¿Te atreverás a desenvolverlo, Aventura? ¿O lo dejarás dormir entre oro y ceniza, esperando al próximo necio que busque sus secretos?"
+				""
+				"&7Recompensas: x1 manzana dorada encantada, x4 polvo de Blaze, 1x Saco de botín"
+			]
+			id: "7C948366E70BFDBA"
+			rewards: [
+				{
+					id: "4F0B1CB019C9C77E"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "27D05B310F2089C6"
+					item: "minecraft:blaze_powder"
+					type: "item"
+				}
+				{
+					id: "22DD387DEFFB49E3"
+					item: "lootbundles:loot_bundle"
+					type: "item"
+				}
+			]
+			subtitle: "Se puede encontrar en Remanente de Bastión."
+			tasks: [{
+				id: "1A174653584B81EE"
+				item: "enigmaticlegacy:darkest_scroll"
+				type: "item"
+			}]
+			x: -6.5d
+			y: -10.0d
+		}
+		{
+			dependencies: ["41715B42D35EDF22"]
+			description: [
+				"¿Alguna vez pensaste que el cielo era el límite? ¿Que no había más allá? Entonces, aún no has tocado la verdadera bendición escondida entre las nubes."
+				""
+				"El Don de los Cielos es un pergamino sagrado, que otorga a su portador la habilidad de elevarse por los cielos, como un ángel susurrado a la existencia. Aunque no es completamente libre — tus alas baten con más fuerza dentro del alcance de un faro — sigue siendo un vuelo que pocos podrían jamás soñar."
+				""
+				"Con el poder del Cielo tejido en tu alma, Aventura, el cielo ya no es tu límite. Es tu patio de recreo."
+			]
+			id: "1508BA7FF3791FDE"
+			rewards: [
+				{
+					id: "70D1FE53CE9E1314"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [{
+								id: "minecraft:feather_falling"
+								lvl: 2s
+							}]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6692B16CAE29723B"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "4920A9F33AAF9444"
+					item: "lootbundles:loot_bundle"
+					type: "item"
+				}
+			]
+			subtitle: "Craftear un Don del Cielo."
+			tasks: [{
+				id: "3C2B35A00C9DDB24"
+				item: "enigmaticlegacy:heaven_scroll"
+				type: "item"
+			}]
+			x: -6.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["64BB495A6EB14DCF"]
+			description: [
+				"Tu alma está maldita. Tu armadura y tu espada también. ¿Por qué luchar contra ello… cuando podrías dominarlo?"
+				""
+				"¡Contemplad! Este es el Pergamino de Mil Maldiciones. Con él, todas las maldiciones sobre ti se retorcerán en una fuerza incalculable."
+				""
+				"Pero ten cuidado… el poder nacido de la oscuridad exige un precio. Úsalo con sabiduría, o serás devorado por el abismo que te atreves a dominar."
+				""
+				"&7Recompensas: x1 Saco de botín"
+			]
+			id: "2394FF9DD7778BB3"
+			rewards: [
+				{
+					id: "66CE735F26589C6D"
+					item: "lootbundles:loot_bundle"
+					type: "item"
+				}
+				{
+					id: "64732C8FDD59413F"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:strong_strength"
+						}
+					}
+					type: "item"
+				}
+			]
+			subtitle: "Fabricación de un pergamino de Mil Maldiciones."
+			tasks: [{
+				id: "35EB69B51D9B78E9"
+				item: "enigmaticlegacy:cursed_scroll"
+				type: "item"
+			}]
+			x: 9.5d
+			y: -9.5d
+		}
+		{
+			dependencies: ["39A933A2770D643D"]
+			description: [
+				"Recoge objetos dentro de un radio de 8 bloques."
+				""
+				"&7Recompensas: x2 fragmento de Saco de botín, 2 niveles"
+			]
+			id: "423ED7CC4D6C9698"
+			rewards: [
+				{
+					count: 2
+					id: "196017D1E61D347E"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+				{
+					id: "66DAF322E0F8AF0B"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: "Craftear un anillo magnético."
+			tasks: [{
+				id: "547C530D02FD7C81"
+				item: "enigmaticlegacy:magnet_ring"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["423ED7CC4D6C9698"]
+			description: [
+				"Recoge instantáneamente objetos dentro de un radio de 16 bloques."
+				""
+				"&7Recompensas: x1 ojo de Ender, 1x Saco de botín"
+			]
+			id: "715043E2C1C68A7B"
+			rewards: [
+				{
+					id: "14480A5F73D1548F"
+					item: "minecraft:ender_eye"
+					type: "item"
+				}
+				{
+					id: "66B1297E8F2E93D1"
+					item: "lootbundles:loot_bundle"
+					type: "item"
+				}
+			]
+			subtitle: "Craftear un anillo de desplazamiento."
+			tasks: [{
+				id: "5276B0095BC30AC6"
+				item: "enigmaticlegacy:super_magnet_ring"
+				type: "item"
+			}]
+			x: 4.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["72BD2C013517FAEF"]
+			description: [
+				"Este anillo permite acceso remoto a tu cofre del End."
+				""
+				"&7Recompensas: x1 cofre de Ender, 7x fragmento de Saco de botín"
+			]
+			id: "7FB95183A77C109E"
+			rewards: [
+				{
+					id: "5D2B4301B951A561"
+					item: "minecraft:ender_chest"
+					type: "item"
+				}
+				{
+					count: 7
+					id: "0FF50A65C308EF83"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+			]
+			subtitle: "Fabricación de un anillo de ender."
+			tasks: [{
+				id: "050DE008DAC25EFC"
+				item: "enigmaticlegacy:ender_ring"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -10.0d
+		}
+		{
+			description: [
+				"\"El &6Corazón del Golem&f, una Piedra Mágica nacida del mismísimo tuétano de la tierra, se dice que palpita con resistencia ancestral.\""
+				""
+				"Aquellos que lo porten encontrarán su carne endurecida como acero, su postura inquebrantable incluso ante los golpes más feroces. \"\""
+				""
+				"No es solo poder, es la voluntad de la montaña misma."
+				""
+				"&7Recompensas: x1 Saco de botín"
+			]
+			id: "25CB5DB68033989A"
+			rewards: [
+				{
+					id: "280AE95D38473E6B"
+					item: "lootbundles:loot_bundle"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "039BC29E3DB6AC72"
+					item: "minecraft:iron_ingot"
+					random_bonus: 2
+					type: "item"
+				}
+			]
+			subtitle: "Puede encontrarse en cualquier lugar."
+			tasks: [{
+				id: "1E96055BC6F4476D"
+				item: "enigmaticlegacy:golem_heart"
+				type: "item"
+			}]
+			x: 1.2000000000000002d
+			y: -1.9000000000000004d
+		}
+		{
+			description: [
+				"\"En lo profundo de los templos olvidados, ocultos bajo capas de tierra y tiempo, donde antaño resonaban cantos divinos y rituales sagrados pintaban el aire...\""
+				""
+				"\"...ahora solo persiste el silencio — denso, eterno.\""
+				""
+				"\"Sin embargo, las leyendas susurran aún: la &fBendición de los Ángeles&f, otorgadas en antiguos rituales hace mucho tiempo desvanecidos, permanecen intactas.\""
+				""
+				"\"En los salones destrozados de lo que una vez fue sagrado, entre altares en ruinas y piedras cubiertas de musgo, podrías descubrir la &dBendición del Ángel&f — una Piedra Mágica imbuida con los susurros de un pasado sagrado.\""
+			]
+			id: "0F2D7D1069C860AC"
+			rewards: [
+				{
+					count: 5
+					id: "6AAAE96830C6806B"
+					item: "minecraft:feather"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "45606A57B26C8BB9"
+					item: "minecraft:ink_sac"
+					type: "item"
+				}
+				{
+					id: "7FDC16FD14CBC18A"
+					item: "lootbundles:loot_bundle"
+					type: "item"
+				}
+			]
+			subtitle: "Esta Piedra Mágica se encuentra en templos de la jungla, casas de Clérigo, el Palacio de Shiraz o pirámides del desierto."
+			tasks: [{
+				id: "3E23A4A3703DF7F2"
+				item: "enigmaticlegacy:angel_blessing"
+				type: "item"
+			}]
+			x: 3.4d
+			y: -0.5d
+		}
+		{
+			description: [
+				"\"La &bVoluntad del Océano&f, una Piedra Mágica que se dice aprovecha el poder bruto de los mares abisales.\""
+				""
+				"Forjado en el último aliento de la caída civilización de Atlantida, ahora yace latente—perdido para el tiempo, durmiendo en las trincheras más oscuras y profundas del océano. \"\""
+			]
+			id: "36C6A6A6CB71212A"
+			rewards: [
+				{
+					id: "3A1F396741C19177"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "2857FFB9E6676F8D"
+					item: "lootbundles:loot_bundle"
+					type: "item"
+				}
+			]
+			subtitle: "Encuéntralo en naufragios, ruinas submarinas o cofres del tesoro enterrados."
+			tasks: [{
+				id: "6868E2BDC2584881"
+				item: "enigmaticlegacy:ocean_stone"
+				type: "item"
+			}]
+			x: 1.4d
+			y: -0.40000000000000036d
+		}
+		{
+			description: [
+				"\"El &cNúcleo Ígneo&f, forjado en el corazón abrasador del Nether mismo, palpita con la ira de una llama interminable.\""
+				""
+				"\"Otorga al portador una resistencia y fuerza inigualables, templadas por la resistencia del calor eterno.\""
+				""
+				"Solo aquellos que caminen a través del fuego sin temor podrán reclamar su ardiente voluntad."
+				""
+				"&7Recompensas: x1 Saco de botín"
+			]
+			id: "74B6746298E3616F"
+			rewards: [
+				{
+					id: "6576C917D14603C7"
+					item: "lootbundles:loot_bundle"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "30E7697F742A3933"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+			]
+			subtitle: "Encuentra en la Fortaleza del Nether, Bastión y Ruine del Portal del Nether."
+			tasks: [{
+				id: "0077294FDC7B2ED0"
+				item: "enigmaticlegacy:blazing_core"
+				type: "item"
+			}]
+			x: 2.4d
+			y: -1.4000000000000004d
+		}
+		{
+			description: [
+				"\"Hay algo más en el End... algo mucho más allá del End mismo.\""
+				""
+				"\"Debajo de las islas flotantes y los cielos brillantes yace el &8Gran Vacío&f— un lugar intocado por el tiempo, inalterado por los dioses, donde incluso el aire se atreve a no permanecer.\""
+				""
+				"Muchos que se aventuraron demasiado cerca del borde han desaparecido, sus almas tragadas por el abismo silencioso. Para la mayoría, es un reino de finalidad — un lugar sin retorno. \""
+				""
+				"\"Y sin embargo… habla.\""
+				""
+				"En las profundidades de esa oscuridad informe, existe la &5Perla del Vacío&f — una Piedra Mágica no de llama, ni de escarcha, ni de tormenta, sino de algo... más antiguo.\""
+				""
+				"\"Sus propiedades desafían toda magia conocida, susurrando verdades que desvanecen la realidad misma, como si el Vacío no fuera la ausencia de todos los elementos, sino un elemento propio.\""
+				""
+				"\"Nadie sabe cómo emergió. Nadie sabe el costo de traerla de vuelta. Solo que no debería estar aquí.\""
+				""
+				""
+				""
+				"&7Recompensas: x1 tótem de vacío eterno, x1 Saco de botín"
+			]
+			id: "709F519678E10920"
+			rewards: [
+				{
+					id: "582DD799EAB62925"
+					item: "lootbundles:loot_bundle"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "2545D1A592EEA4A5"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+			]
+			subtitle: "Se puede encontrar en la Ciudad del Fin."
+			tasks: [{
+				id: "1F137D9014072CE6"
+				item: "enigmaticlegacy:void_pearl"
+				type: "item"
+			}]
+			x: 3.5999999999999996d
+			y: -2.0d
+		}
+		{
+			dependencies: ["62859BB1F4E230CB"]
+			description: [
+				"\"El &6Encanto del Cazador de Tesoros&f otorga beneficios y bendiciones a aquellos que habitan bajo la superficie, siempre excavando, siempre buscando, guiados por los susurros de la piedra y el suelo en busca de las esencias ocultas de la tierra.\""
+				""
+				"&7Recompensas: x1 Saco de botín"
+			]
+			id: "03BDA7730DEC14F7"
+			rewards: [
+				{
+					id: "47B690E555FB0DE0"
+					item: "lootbundles:loot_bundle"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "53882369A00ACA84"
+					item: "minecraft:glowstone_dust"
+					type: "item"
+				}
+			]
+			subtitle: "Craftea un Amuleto del Cazador del Tesoro."
+			tasks: [{
+				id: "7C1911254AE48154"
+				item: {
+					Count: 1
+					id: "enigmaticlegacy:mining_charm"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: -1.0d
+			y: -5.0d
+		}
+		{
+			description: [
+				"Hace mucho tiempo, en una era olvidada, existió un guerrero legendario que portaba este emblema: un símbolo de fuerza inigualable, una señal de honor y una promesa de proteger a los débiles de las bestias monstruosas que vagaban por las tierras."
+				""
+				"Pero ahora, ¿qué? El emblema yace hecho añicos, su poder perdido en los vientos de la historia, sus fragmentos dispersos por los vastos y olvidados rincones del mundo. Se dice que el guerrero también ha caído en la oscuridad, dejando tras de sí solo la reliquia, esperando a aquel que pudiera forjarla de nuevo en su antigua gloria."
+				""
+				"¿Podrías ser tú? ¿El elegido para despertar el poder latente del Emblema de Cazador de Monstruos? Quizás, entre las ruinas de tierras ancestrales, encontrarás los fragmentos perdidos y lo restaurarás a su forma legítima. Una vez despertado, este emblema te otorgará el poder para cazar y exterminar Monstruos, la fuerza para enfrentar a las bestias más horribles, y el coraje para oponerte a las sombras."
+				""
+				"¿Asumirás el manto y devolverás vida a este artefacto olvidado?"
+			]
+			id: "1109213EE9466FCA"
+			rewards: [
+				{
+					id: "3ED6DEC1F4FDA3FF"
+					item: "lootbundles:loot_bundle"
+					type: "item"
+				}
+				{
+					id: "51947D8C8784E1E0"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+			]
+			subtitle: "Fabricación de un Emblema de Cazador de Monnnstruos."
+			tasks: [{
+				id: "1A1974552FC4C064"
+				item: "enigmaticlegacy:monster_charm"
+				type: "item"
+			}]
+			x: -8.7d
+			y: -6.5d
+		}
+		{
+			description: [
+				"Es una Esponja."
+				""
+				"Sí, sí... eso es todo, sin historias ni tonterías, solo... una esponja portátil."
+			]
+			id: "3F4CCE49A9041994"
+			rewards: [
+				{
+					count: 3
+					id: "0F776E1EBED474C6"
+					item: "minecraft:sponge"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7830F9B1A331F40E"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+			]
+			subtitle: "Craftear una Megaesponja Extraída."
+			tasks: [{
+				id: "6D1A0A8344151A5E"
+				item: "enigmaticlegacy:mega_sponge"
+				type: "item"
+			}]
+			x: -9.5d
+			y: -5.600000000000001d
+		}
+		{
+			description: [
+				"Un artefacto misterioso y espeluznante, el Ojo Extradimensional posee el poder de capturar la misma esencia de la vida. Al activarse, el ojo abre un portal a otra dimensión, una que ata el alma de un animal, atrapándola dentro de su lente. Este vínculo es irrompible, y una vez atrapado, el alma del animal queda ligada al ojo para siempre."
+				""
+				"Sin embargo, tal poder tiene un gran costo. El ojo es una creación frágil, y una vez usado, se hará añicos y se perderá en el vacío, su magia disipándose con su último uso. El alma de la criatura permanecerá a salvo dentro de su cámara cristalina, pero su libertad se perderá para siempre—hasta que decidas liberarla."
+				""
+				"El ojo puede ser usado para transportar a tu fiel compañero a través de tierras peligrosas, y a los confines más desconocida. Pero ten cuidado: el destino del alma atrapada dentro del ojo está en tus manos. ¿Lo llevarás con cuidado, o desestimarás las consecuencias de un vínculo tan retorcido?"
+				""
+				"Úsalo con sabiduría, pues quizás nunca vuelvas a tener la oportunidad."
+			]
+			id: "761D749A158BD554"
+			rewards: [
+				{
+					count: 3
+					id: "0624021B46A10D2D"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7BC6608C0D9A7817"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+			]
+			subtitle: "Craftear un Ojo Extradimensional."
+			tasks: [{
+				id: "694661D2AC08B1E3"
+				item: {
+					Count: 1
+					id: "enigmaticlegacy:extradimensional_eye"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: -8.7d
+			y: -4.700000000000001d
+		}
+		{
+			description: [
+				"No la bebas."
+				""
+				"Simplemente... no."
+				""
+				"A menos..."
+			]
+			id: "0D248FFA664D7F8B"
+			rewards: [{
+				count: 3
+				id: "2A7DEDB688D9A639"
+				item: "farmersdelight:melon_juice"
+				type: "item"
+			}]
+			subtitle: "Localiza un Grial Impío."
+			tasks: [{
+				id: "166F3757C6553D7A"
+				item: "enigmaticlegacy:unholy_grail"
+				type: "item"
+			}]
+			x: -5.5d
+			y: 1.5d
+		}
+		{
+			description: [
+				"Cuando la oscuridad se cierne y la muerte exhala frío en tu cuello, queda una sola esperanza: la Poción de Recordatorio."
+				""
+				"Bébelo, y en un abrir y cerrar de ojos, te encontrarás a salvo de vuelta en tu cálido y amado hogar, lejos de las fauces del destino."
+				""
+				"Escape del peligro... escápate del agarre de la muerte… como un alma asustada huyendo de su destino inevitable."
+				""
+				"Pero dime, Aventura… ¿realmente elegirías huir como un cobarde? ¿O te quedarías y lucharías, para grabar tu leyenda en el destino mismo?"
+			]
+			id: "4688EFA97FE32B89"
+			rewards: [
+				{
+					id: "3AE7F249C78F48BA"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:luck"
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "2C671D900CD12AF7"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+			]
+			subtitle: "Localiza una poción de recordación."
+			tasks: [{
+				id: "1DD2DB41948571C8"
+				item: "enigmaticlegacy:recall_potion"
+				type: "item"
+			}]
+			x: -4.5d
+			y: 0.0d
+		}
+		{
+			description: ["¡Mira! ¡Reparación en una botella!"]
+			id: "670A23F01AD31FA1"
+			rewards: [
+				{
+					count: 2
+					id: "0D34843B19A699B7"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "14B3015797839A08"
+					item: "minecraft:phantom_membrane"
+					type: "item"
+				}
+			]
+			subtitle: "Fabrica o localiza la mezcla de reparación."
+			tasks: [{
+				id: "7578C345FB778F29"
+				item: "enigmaticlegacy:mending_mixture"
+				type: "item"
+			}]
+			x: -6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["62859BB1F4E230CB"]
+			description: [
+				"Hace mucho tiempo, cuando el End aún estaba intacto y rebosante de energías arcanas, fue bendecido con un mineral raro y radiante conocido como Éterio."
+				""
+				"Forjado a partir de la esencia misma del poder cósmico, el Éterio se convirtió en la columna vertebral de civilizaciones antiguas, tejido en sus armaduras, sus reliquias e incluso en sus almas."
+				""
+				"Pero el tiempo, cruel e implacable, lo consumió todo."
+				""
+				"Ahora, no queda Éterio bajo la superficie del el End."
+				""
+				"Solo las reliquias del pasado guardan su chispa."
+				""
+				"Para obtenerlo, atrévete a las ruinas, los barcos, los cofres dispersos por los escalofriantes cielos del End."
+				""
+				"Solo entonces reclamarás el Mineral..."
+				""
+				"...y despertar el poder perdido en el tiempo."
+				""
+				"&7Recompensas: x2 fragmento de Saco de botín, 3 niveles"
+			]
+			id: "72B258E7EF500A40"
+			rewards: [
+				{
+					count: 2
+					id: "00A45CA06F4FE5A6"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+				{
+					id: "14787EC9F079DC40"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Viaja a las ciudades del fin para localizarlas."
+			tasks: [{
+				id: "75D0BD0590686107"
+				item: "enigmaticlegacy:etherium_ore"
+				type: "item"
+			}]
+			x: -2.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["72B258E7EF500A40"]
+			description: [
+				"Utilizado para crear armaduras y herramientas."
+				""
+				"&7Recompensas: x1 libro encantado saqueo III, x1 libro encantado fortuna III"
+			]
+			id: "0108C8363EDCEB37"
+			rewards: [
+				{
+					id: "412013F1B430AE29"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [{
+								id: "minecraft:looting"
+								lvl: 3s
+							}]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7F9521E121ABA666"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [{
+								id: "minecraft:fortune"
+								lvl: 3s
+							}]
+						}
+					}
+					type: "item"
+				}
+			]
+			subtitle: "Fundir algo de mineral de eterium para obtener una barra de metal."
+			tasks: [{
+				id: "1FB94D7F8EB83979"
+				item: "enigmaticlegacy:etherium_ingot"
+				type: "item"
+			}]
+			x: -2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0108C8363EDCEB37"]
+			description: [
+				"Forjado a partir del místico Éterio, esta armadura no tintinea ni brilla como las demás."
+				""
+				"Ni brillo. Ni sombra."
+				""
+				"Solo silencio."
+				""
+				"Cuando un fragmento se desgasta, se desvanece en la invisibilidad, ocultándose a ti y a tu cuerpo con la magia olvidada de el End."
+				""
+				"Lo sentirás… no lo verás."
+				""
+				"Te moverás como si no llevaras armadura, pero estarás protegido."
+				""
+				"Y cuando las cuatro piezas te abracen…"
+				""
+				"Un silencio caerá."
+				""
+				"El End mismo podría reconocer tu presencia."
+				""
+				"La realidad podría curvarse, apenas perceptiblemente. El Vacío podría observar. Las estrellas podrían parpadear a tu favor."
+				""
+				"Algo extraordinario... podría despertar."
+				""
+				"&7Recompensas: x1 bloque de eterium, x2 Saco de botín"
+			]
+			id: "78203BD8B97C7607"
+			rewards: [
+				{
+					id: "49BB517CB5B2570D"
+					item: "enigmaticlegacy:etherium_block"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "2CAACBCA5C3BC4CD"
+					item: "lootbundles:loot_bundle"
+					type: "item"
+				}
+			]
+			subtitle: "Fabricación de un conjunto de armadura de eterium."
+			tasks: [
+				{
+					id: "60360544B7BB232B"
+					item: {
+						Count: 1
+						id: "enigmaticlegacy:etherium_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "76E1AA16F523D36A"
+					item: {
+						Count: 1
+						id: "enigmaticlegacy:etherium_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2D935C08E8E55912"
+					item: {
+						Count: 1
+						id: "enigmaticlegacy:etherium_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1088D97274B928C6"
+					item: {
+						Count: 1
+						id: "enigmaticlegacy:etherium_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Armaduras de Etherium"
+			x: -0.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["309FE1985BAF49DD"]
+			description: [
+				"Forjado a partir del Contenedor de el End, el mineral olvidado conocido solo como Éterio, estas herramientas no brillan con luz, sino con misterio."
+				""
+				"No atacan simplemente, devoran."
+				""
+				"Al usarlos, no solo destruyen lo que tienes delante, sino todo aquello que rodea tu voluntad."
+				""
+				"La tierra tiembla. El Vacío responde."
+				""
+				"La §7[§8Espada§7] de Éterium, sin embargo, es otra historia por completo."
+				""
+				"No se jacta, caza."
+				""
+				"Cuando lo sostienes, escucha… al movimiento, al peligro."
+				""
+				"Con cada golpe entrante, podría guiarte hacia una esquiva veloz y ofrecerte el momento preciso para contraatacar."
+				""
+				"Una hoja que danza con el destino."
+				""
+				"Un arma digna de el End."
+				""
+				"&7Recompensas: x1 bloque de eterium, x2 Saco de botín"
+			]
+			id: "3EB53951C56D0770"
+			rewards: [
+				{
+					id: "0F6594755D772EED"
+					item: "enigmaticlegacy:etherium_block"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7B27999490C6885D"
+					item: "lootbundles:loot_bundle"
+					type: "item"
+				}
+			]
+			subtitle: "Fabricación de herramientas de eterium y una espada."
+			tasks: [
+				{
+					id: "46A80D2C2D8B0B89"
+					item: {
+						Count: 1
+						id: "enigmaticlegacy:etherium_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "61826F6A9B4F7935"
+					item: {
+						Count: 1
+						id: "enigmaticlegacy:etherium_axe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "333401E751381731"
+					item: {
+						Count: 1
+						id: "enigmaticlegacy:etherium_shovel"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "608EEDF6D5484EB4"
+					item: {
+						Count: 1
+						id: "enigmaticlegacy:etherium_scythe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0C1F074D58ECBC7E"
+					item: {
+						Count: 1
+						id: "enigmaticlegacy:etherium_sword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Herramientas de Eterium"
+			x: -2.0d
+			y: 1.5d
+		}
+		{
+			description: [
+				"Que comience el degollamiento."
+				""
+				"&7Recompensas: x1 Saco de botín"
+			]
+			id: "7C388E7F31698D84"
+			rewards: [
+				{
+					id: "7837C1FA3DA1B7A7"
+					item: "lootbundles:loot_bundle"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3FFC93B44FCECFCC"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+				{
+					id: "4FAA6C614C0E2965"
+					item: "minecraft:wither_skeleton_skull"
+					type: "item"
+				}
+			]
+			subtitle: "Craftear un Hacha del Ejecutor."
+			tasks: [{
+				id: "6CB38D2091143557"
+				item: {
+					Count: 1
+					id: "enigmaticlegacy:forbidden_axe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 1.0d
+			y: -4.5d
+		}
+		{
+			description: [
+				"Cuando una estrella agota su último aliento de vida, sucumbe a su propia gravedad, colapsando sobre sí misma y explotando en una cegadora Supernova."
+				""
+				"Los restos de esta muerte celestial — el Polvo Astral — son fragmentos de sueños cósmicos destrozados a través del universo."
+				""
+				"Estas partículas brillantes, antaño el núcleo de poderosas estrellas, ahora son atesoradas como material esencial para toda creación cósmica."
+				""
+				"Sostener incluso un solo grano de Polvo Astral significa acunar un recuerdo de una estrella caída... y quizás, un susurro de su poder infinito."
+			]
+			id: "1934812AC5CAC82D"
+			rewards: [
+				{
+					count: 10
+					id: "101B4C78CB5CE485"
+					item: "minecraft:baked_potato"
+					type: "item"
+				}
+				{
+					id: "75A4FE0E16399128"
+					item: "minecraft:cake"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5D666C60F64C3EF4"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+			]
+			subtitle: "El polvo astral puede encontrarse en cofres de ciudades del fin."
+			tasks: [{
+				id: "2074F6CE32150420"
+				item: "enigmaticlegacy:astral_dust"
+				type: "item"
+			}]
+			x: -6.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["1934812AC5CAC82D"]
+			description: [
+				"¡Contemplad! ¡La Delicadeza Cósmica!"
+				""
+				"¡Aprobado por Gordon Ramsay!"
+				""
+				"&7Recompensas: x2 linterna de patata pequeña, x1 caja de patatas, 4x fragmento de Saco de botín"
+			]
+			id: "52A5C6F3F000216F"
+			rewards: [
+				{
+					id: "6A8F28C2375F9AE7"
+					item: "farmersdelight:potato_crate"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3F3687C813E3357C"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+			]
+			subtitle: "Craftear un teleportato."
+			tasks: [{
+				id: "42FB178CDE957A02"
+				item: "enigmaticlegacy:astral_potato"
+				type: "item"
+			}]
+			x: -8.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["1934812AC5CAC82D"]
+			description: [
+				"Forjado con la misma dureza del Polvo Astral, el Rompedor Astral es una herramienta de Malicia Inconcebible."
+				""
+				"No solo destruye lo que golpea, sino que arrasa con todo a su alrededor, provocando que la propia tierra tiemble."
+				""
+				"Domina la fuerza cósmica con cautela, pues el cielo mismo algún día podría responder a tu llamada... aplastándote."
+				""
+				"Un arma de dioses... o una maldición sobre el reino mortal. Solo tus manos decidirán."
+			]
+			id: "468718200BF90E97"
+			rewards: [
+				{
+					id: "3DC97DE92D5A6B2F"
+					item: "lootbundles:loot_bundle"
+					type: "item"
+				}
+				{
+					id: "14BA8D53FF8058A2"
+					item: "minecraft:iron_ore"
+					type: "item"
+				}
+				{
+					id: "46162DD312B6ACEF"
+					item: "minecraft:gold_ore"
+					type: "item"
+				}
+				{
+					id: "077AC2E5A3A027A9"
+					item: "minecraft:emerald_ore"
+					type: "item"
+				}
+			]
+			subtitle: "Fabricación de un Rompedor Astral."
+			tasks: [{
+				id: "54AB360816F5283A"
+				item: {
+					Count: 1
+					id: "enigmaticlegacy:astral_breaker"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -6.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0108C8363EDCEB37"]
+			description: [
+				"La vara del Ender se utiliza para crear herramientas de Eterium."
+				""
+				"&7Recompensas: x5 vara de Blaze, 1x vara de Ender"
+			]
+			id: "309FE1985BAF49DD"
+			rewards: [
+				{
+					count: 5
+					id: "483C1865DC5569EE"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+				{
+					id: "63D2DBFE2DB30D13"
+					item: "enigmaticlegacy:ender_rod"
+					type: "item"
+				}
+			]
+			subtitle: "Fabricación de una vara de Ender."
+			tasks: [{
+				id: "4FB3EA85701D263A"
+				item: "enigmaticlegacy:ender_rod"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1934812AC5CAC82D"]
+			description: [
+				"El Don de los Cielos antaño limitaba tu vuelo, encadenándote dentro del frágil alcance de la luz de un faro."
+				""
+				"Pero ahora, con el sagrado Polvo Astral infundido en el Don de los Cielos, la Gracia del Creador ha nacido."
+				""
+				"Con esta bendición divina, ya no estás atado por los límites terrenales."
+				""
+				"Vuela libremente, sin límites, a través de cielos indómitos y estrellas inexploradas, como si hubieras sido forjado por las propias manos del Creador."
+				""
+				"Sin faro, sin ancla — solo tú, el cielo infinito y el polvo de estrellas bajo tus alas."
+			]
+			id: "137D893BA87C8AEE"
+			rewards: [
+				{
+					id: "7EDAE7C1FDDA13EA"
+					item: "lootbundles:loot_bundle"
+					type: "item"
+				}
+				{
+					id: "11E118D341461DE6"
+					item: {
+						Count: 1
+						id: "minecraft:elytra"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			subtitle: "Fabricación: Craftea un Don del Creador."
+			tasks: [{
+				id: "719C2111D5EF6067"
+				item: "enigmaticlegacy:fabulous_scroll"
+				type: "item"
+			}]
+			x: -6.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["1934812AC5CAC82D"]
+			description: [
+				"Nacido de la fusión de incontables Polvo Astral, el Corazón del Cosmos encarna la esencia misma del Universo."
+				""
+				"Este núcleo condensado, un fragmento del último aliento de las estrellas, guarda un poder mucho más allá de la comprensión mortal."
+				""
+				"Sostenerlo es sostener el peso aplastante y la extensión ilimitada del cosmos, comprimido en la palma de tu mano."
+				""
+				"Con él, ya no estás atado por los límites menores de la tierra y el cielo. Te conviertes en un susurro entre las estrellas... o en una calamidad que el mundo jamás olvidará."
+				""
+				"Un Material para los engranajes poderosos y el artefacto. Incluyendo &dEl Cubo..."
+			]
+			id: "19DF6D39AF363A9F"
+			rewards: [
+				{
+					count: 4
+					id: "75BE66EDB814D386"
+					item: "minecraft:ghast_tear"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1A4D0BBF75CF39E2"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+				{
+					id: "17F782D311C916DB"
+					item: "lootbundles:loot_bundle"
+					type: "item"
+				}
+			]
+			subtitle: "Fabricación de un Corazon del Cosmos."
+			tasks: [{
+				id: "58895AFAAF01DD7D"
+				item: {
+					Count: 1
+					id: "enigmaticlegacy:cosmic_heart"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: -4.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["19DF6D39AF363A9F"]
+			description: [
+				"Nom, nom. Consulta el Reconocimiento para más detalles."
+				""
+				"&7Recompensas: Pastel \\& 1x Saco de botín"
+			]
+			id: "72B13E96E546259F"
+			rewards: [
+				{
+					id: "221D02B8FD218329"
+					item: "lootbundles:loot_bundle"
+					type: "item"
+				}
+				{
+					id: "42E705A3314CF265"
+					item: "minecraft:cake"
+					type: "item"
+				}
+			]
+			subtitle: "Fabricación: Un Pastel Eterna."
+			tasks: [{
+				id: "0048C0776D8F93BD"
+				item: "enigmaticlegacy:cosmic_cake"
+				type: "item"
+			}]
+			x: -4.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["62859BB1F4E230CB"]
+			description: [
+				"\"El &aContenedor de Vida Furiosa&f, forjado aprovechando el poder primordial del &aCorazón de la Tierra&r, rebosa de vitalidad indomable.\""
+				""
+				"Al usarse, imita los efectos del Polvo de hueso infinito, insuflando un crecimiento salvaje a tus cultivos con cada toque. \"\""
+				""
+				"&7Recompensas: x2 cactus, x2 caña de azúcar, 4x fragmento de Saco de botín"
+			]
+			id: "434C9007727AB65E"
+			rewards: [
+				{
+					count: 2
+					id: "2C6DEAF20A8CBDD1"
+					item: "minecraft:cactus"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7B9044AD725E3A7C"
+					item: "minecraft:sugar_cane"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "685B8ED488B8ED30"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+			]
+			subtitle: "Craftear el Contenedor de Vida Enfurecida."
+			tasks: [{
+				id: "6ED9EFF4432AAC56"
+				item: "enigmaticlegacy:infinimeal"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["64BB495A6EB14DCF"]
+			description: [
+				"Portador de la Maldición, tu carne arderá con cada paso en falso hacia el abrazo del fuego, una agonía eterna aguardando a aquellos que titubeen."
+				""
+				"Pero no temas, pues este Baluarte de Fiero Resplandor se alza como tu escudo contra las llamas abrasadoras."
+				""
+				"El fuego jamás chamuscará tu piel, ni su calor reclamará tu vida."
+				""
+				"En su estela, cada golpe que bloquees devolverá bendiciones—una recompensa por tu resistencia, y un testimonio de tu voluntad."
+				""
+				"&7Recompensas: x1 Saco de botín"
+			]
+			id: "4E6821B3AF8DD735"
+			rewards: [
+				{
+					id: "723175DB974A35EF"
+					item: "lootbundles:loot_bundle"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7C7F44591F763F56"
+					item: "minecraft:fire_charge"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0FB0C28FBC4517E9"
+					table_id: 7386055547922529481L
+					type: "loot"
+				}
+			]
+			subtitle: "Fabricación de un Baluarte de Deslumbrante Orgullo."
+			tasks: [{
+				id: "7136B76F1505588D"
+				item: {
+					Count: 1
+					id: "enigmaticlegacy:infernal_shield"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 9.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["64BB495A6EB14DCF"]
+			description: [
+				"Cada vez que un Portador de la Maldición como tú cae, un fragmento de tu alma se hace añicos—tu fuerza vital misma, disminuida."
+				""
+				"Esta es la carga que llevas... una luz menguante, atenuada por cada caída."
+				""
+				"Aún en tu sufrimiento reside potencial."
+				""
+				"Con el Emblema de Sangre y Valor, cada fragmento de alma perdido se convierte en combustible: encendiendo lo que queda con feroz fuerza."
+				""
+				"Alza, portador de maldiciones... y deja que la venganza caiga como fuego sobre aquel miserable que osó derribarte."
+				""
+				"&7Recompensas: x1 Saco de botín"
+			]
+			id: "7AECF8E2AF8AE4E9"
+			rewards: [
+				{
+					id: "40D4D91E0209FD42"
+					item: "lootbundles:loot_bundle"
+					type: "item"
+				}
+				{
+					id: "238052A93649DE22"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0935DD317DF966F7"
+					table_id: 7386055547922529481L
+					type: "loot"
+				}
+			]
+			subtitle: "Fabricación de un Emblema de Sangre y Valor."
+			tasks: [{
+				id: "50CD5510D58395A4"
+				item: "enigmaticlegacy:berserk_charm"
+				type: "item"
+			}]
+			x: 11.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["64BB495A6EB14DCF"]
+			description: [
+				"El Wither, engendrado del tormento de mil almas atormentadas, para siempre ligado al corazón del abrasador Nether."
+				""
+				"Su Contenedor es una fuerza de destrucción—intensa e inagotable. Tan potente es su Esencia del Alma que incluso en la muerte, rastros de ella perduran."
+				""
+				"Esta es la Esencia Nefasta, un remanente de la destrucción del Wither, donde el tejido de la vida y la muerte se difumina."
+				""
+				"Recompensas: x3 calavera de esqueleto del Wither"
+			]
+			id: "3D95E76A73543BF4"
+			rewards: [
+				{
+					count: 3
+					id: "7CDF17C8D0680040"
+					item: "minecraft:wither_skeleton_skull"
+					type: "item"
+				}
+				{
+					id: "7FFD2A057F8058F4"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0058B2A64DC76DEB"
+					table_id: 7386055547922529481L
+					type: "loot"
+				}
+			]
+			subtitle: "Reunir algo de esencia nefasta."
+			tasks: [{
+				id: "6AEF273E37AAEE45"
+				item: "enigmaticlegacy:evil_essence"
+				type: "item"
+			}]
+			x: 9.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["3D95E76A73543BF4"]
+			description: [
+				"Portador de la Maldición… ¿Alguna vez te has preguntado cómo sería una vida sin ser tocada por las sombras?"
+				""
+				"¿Qué pasaría si el Anillo de las Siete Maldiciones nunca hubiera tocado tu mano? ¿Qué pasaría si todo esto, el sufrimiento y el poder, fueran solo una pesadilla fugaz?"
+				""
+				"La respuesta reside en la Piedra Profana—un antiguo relicario forjado por los Dioses Ancestrales para desafiar las maldiciones de los Seres Primigenios."
+				""
+				"Sostén esta piedra y busca el Pozo de Lava más profundo en el Nether. Sumérgete en sus profundidades ígneas, y la muerte te reclamará. El Anillo será destruido."
+				""
+				"Al despertar, te encontrarás en el calor de tu lecho, libre de la influencia del Anillo. Las maldiciones, y las bendiciones…desaparecidas."
+				""
+				"Conoce esto, El caminante sobre el mar de nubes—este camino es irreversible. Una vez que elijas, no hay marcha atrás."
+				""
+				"¿Aceptará las Maldiciones que le han moldeado, o rechazará las bendiciones que le han fortalecido?"
+				""
+				"&7Recompensas: x1 Saco de botín"
+			]
+			id: "6800A5A812D0787F"
+			rewards: [
+				{
+					id: "1525D0C81F303AB2"
+					item: "lootbundles:loot_bundle"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "44F5BC28CCE4482A"
+					table_id: 7386055547922529481L
+					type: "loot"
+				}
+			]
+			subtitle: "Craftea una Piedra Profana."
+			tasks: [{
+				id: "446AB69D01FDCEB5"
+				item: "enigmaticlegacy:cursed_stone"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["3D95E76A73543BF4"]
+			description: [
+				"A diferencia del Libro de Sed Necesidad de Saber, el Libro de Devoradora Corrupción solo anhela las maldiciones que atan tus armas y equipo."
+				""
+				"Es un relicario oscuro con un propósito singular: consumir las maldiciones que afligen a tus posesiones, devorándolas por completo."
+				""
+				"Una vez absorbidas, las maldiciones se convierten en parte del tomo, bloqueada en sus páginas. Las conservará mientras lo desees, en caso de que alguna vez desees volver a empuñar tal poder oscuro."
+				""
+				"&7Recompensas: x2 fragmento de Saco de botín"
+			]
+			id: "1836C1DE2045FDF8"
+			rewards: [
+				{
+					count: 2
+					id: "0D595A66A41ABED3"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+				{
+					id: "6C70808D487B73EB"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "05DE1C296517D57E"
+					table_id: 7386055547922529481L
+					type: "loot"
+				}
+			]
+			subtitle: "Fabricación: Un Tomo de la Malignidad Devorada."
+			tasks: [{
+				id: "5B5192F90B5E7BF1"
+				item: "enigmaticlegacy:curse_transposer"
+				type: "item"
+			}]
+			x: 11.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["3D95E76A73543BF4"]
+			description: [
+				"Así que, has derrotado al Wither y reclamado la Esencia Nefasta que persiste en su destrucción…"
+				""
+				"Ahora, es momento de fortalecer tu Reconocimiento. Entendido"
+				""
+				"El Reconocimiento—un tomo poderoso, tanto arma como manantial de conocimiento—te ha servido bien, pero no es nada comparado con lo que te espera. Entendido"
+				""
+				"Al combinar la Esencia Nefasta con el Entendido, crearás El Giro—un artefacto oscuro y retorcido que fusiona la destrucción con la iluminación."
+				""
+				"Este, El Giro, ahora está a tu disposición para manejarlo, doblando tanto las fuerzas del conocimiento como la esencia del vacío a tu voluntad."
+				""
+				""
+				""
+				"&7Recompensas: x1 El Entendido, x1 Saco de botín"
+			]
+			id: "5B5A48AA2750B059"
+			rewards: [
+				{
+					id: "30AA4213E49B77EB"
+					item: "enigmaticlegacy:the_acknowledgment"
+					type: "item"
+				}
+				{
+					id: "3C929D51B02FFABF"
+					item: "lootbundles:loot_bundle"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "215B3EFC6CBE7E70"
+					table_id: 7386055547922529481L
+					type: "loot"
+				}
+			]
+			subtitle: "Craftear la Distorsión."
+			tasks: [{
+				id: "1A51CF75DAB0F11E"
+				item: "enigmaticlegacy:the_twist"
+				type: "item"
+			}]
+			x: 11.5d
+			y: -3.0d
+		}
+		{
+			description: [
+				"¿Eres amante de los Animal? ¿O quizás... un alma bondadosa, un Vegano que atesora cada vida y busca proteger a todas las criaturas? ¿No quieres dañar por error a estos seres inocentes, verdad?"
+				""
+				"Entonces, La Guía para la Compañía Animal es exactamente lo que tu corazón bondadoso necesita."
+				""
+				"Con este libro en tus manos, tu presencia ya no causará daño a ninguna criatura inocente. Incluso el feroz Hoglin, antes naturalmente agresivo, te verá no como una amenaza, sino como un compañero juguetón, moviendo su cola como un cachorro alegre."
+				""
+				"La compasión florece dondequiera que vayas. ⸜(｡˃ ᵕ ˂)⸝"
+			]
+			id: "3CA72ABF6B26E4D7"
+			rewards: [
+				{
+					id: "4F2F8AEB51570AA7"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "593C7A276709546A"
+					item: "minecraft:wolf_spawn_egg"
+					type: "item"
+				}
+			]
+			subtitle: "Fabricación de La Guía para la Compañía Animal."
+			tasks: [{
+				id: "248C1877C2533B5B"
+				item: "enigmaticlegacy:animal_guidebook"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -8.0d
+		}
+		{
+			description: [
+				"¿Alguna vez has sentido un escalofrío recorrer tu espina dorsal, temiendo que tu amada mascota pueda perecer algún día…? Ya sea por las crueles garras de una vil bestia, o un trágico accidente en un charco de lava abrasadora…?"
+				""
+				"No temas más."
+				""
+				"Con la Guía de la Caza Salvaje, el vínculo entre tú y tu leal compañero se vuelve irrompible. Cada daño que se atreva a afligir a tu mascota, cada herida destinada a ellos... se redirigirá hacia ti en su lugar."
+				""
+				"Permanecerán a salvo, protegidos por tu amor eterno... pero tú? Llevarás su dolor, su sufrimiento, todo en silencio."
+				""
+				"Es el precio de la verdadera protección... La marca del corazón de un guardián."
+				""
+				"Recompensas: x1 Generar de gato &7"
+			]
+			id: "36E8244388327032"
+			rewards: [{
+				id: "029CCBEBB0606F84"
+				item: "minecraft:cat_spawn_egg"
+				type: "item"
+			}]
+			subtitle: "Fabricación de La Guía de la Caza Feral."
+			tasks: [{
+				id: "3139A5BC707D1B9B"
+				item: "enigmaticlegacy:hunter_guidebook"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -6.5d
+		}
+		{
+			description: [
+				"El Libro de Sed Necesidad de Saber no es un libro ordinario."
+				""
+				"Posee un deseo insaciable: un hambre para consumir todo el conocimiento que existe en este mundo."
+				""
+				"Al colocarlo en la Mesa de trabajo con un equipo encantado, comenzará a absorber cualquier encantamiento ligado a tus armas, armadura o herramientas, desgarrando la magia de sus recipientes y sellándola dentro de sus páginas interminables."
+				""
+				"Pero no temas. El conocimiento nunca se pierde por completo."
+				""
+				"Cuando llegue el momento, solo debes abrir el tomo… y los encantamientos podrán retornar a tu equipo, como si nunca hubieran partido."
+				""
+				"“Ten cuidado, sin embargo—cuando su página sea arrancada, el tomo desaparecerá, para siempre.”"
+			]
+			id: "6D50912485960708"
+			rewards: [
+				{
+					count: 2
+					id: "1496A5C1A4BB6AA5"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+				{
+					id: "27E48D1612828443"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: "¡Biblioteca en tu mano!"
+			tasks: [{
+				id: "47642F1F517138C4"
+				item: "enigmaticlegacy:enchantment_transposer"
+				type: "item"
+			}]
+			x: 7.0d
+			y: -8.5d
+		}
+		{
+			description: ["¡Contempla! ¡El Basurero Definitivo!"]
+			id: "58B892A32F5EAEFC"
+			rewards: [
+				{
+					id: "2D37408B7613DAC8"
+					item: "lootbundles:loot_bundle"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "2A98ACCF3E76D012"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+			]
+			subtitle: "Localiza la Piedra Angular del Olvido."
+			tasks: [{
+				id: "2410E3E51759628A"
+				item: {
+					Count: 1
+					id: "enigmaticlegacy:void_stone"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: -8.0d
+			y: -5.600000000000001d
+		}
+		{
+			description: [
+				"“¿Cómo el Guardián anciano controla las interminables mareas de su especie?”"
+				""
+				"La respuesta no reside en su tamaño, ni en su fuerza… sino en el antiguo secreto anidado dentro de su pecho—el Corazón del Guardián."
+				""
+				"“Un relicario de profundo poder oceánico, palpitante con magia ancestral más antigua que el tiempo mismo. A través de él, el Anciano doblega la voluntad de los mares, invocando la lealtad inquebrantable de cada Guarda que sus ojos alcanzan.”"
+				""
+				"Y ahora… te preguntas."
+				""
+				"¿Puedes reclamar ese poder?"
+				""
+				"¿Puede un caminante sobre el mar de nubes, cuyo camino apesta a corrupción y ambición, robar el corazón del antiguo centinela del mar?"
+				""
+				"“Quizás.”"
+				""
+				"Pero ten cuidado—algunos corazones no desean ser arrebatados."
+			]
+			id: "1723916D601379C4"
+			rewards: [
+				{
+					id: "5ABCAB7BB4BF1A3C"
+					item: "lootbundles:loot_bundle"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7174B9910A12A03B"
+					item: "minecraft:sea_lantern"
+					type: "item"
+				}
+			]
+			subtitle: "Obtén el Corazon del Guardián."
+			tasks: [{
+				id: "7E4E6D949956387F"
+				item: "enigmaticlegacy:guardian_heart"
+				type: "item"
+			}]
+			x: 5.5d
+			y: -8.5d
+		}
+		{
+			description: [
+				"Existe una leyenda, transmitida de boca en boca, de noches iluminadas por el fuego a silencios bañado por la luna — la leyenda de los Primeros, Adán y Eva, expulsados del jardín celestial por una única, fatídica mordida a una Fruta."
+				""
+				"El Fruto Prohibido."
+				""
+				"“Durante mucho tiempo ha dormido en silencio, su poder menguado… Sin embargo, incluso ahora, después de incontables edades, algo dentro de él se agita.”"
+				""
+				"“Ya no otorga conocimiento divino. Ese don se ha perdido con el tiempo. Pero su Enigmática Habilidad aún persiste — una bendición… o quizás, una maldición.”"
+				""
+				"“Quienes se atrevan a consumirlo jamás conocerán el hambre… ni volverán a comer.”"
+				""
+				"Lleno Eterno. Vacío para siempre."
+				""
+				"¿Es esa la misericordia de los cielos… o la crueldad de lo Divino?"
+				""
+				"&7Recompensas: x1 Saco de botín"
+			]
+			id: "1C4E52F8A7494A24"
+			rewards: [{
+				id: "7352918C84B8B81B"
+				item: "lootbundles:loot_bundle"
+				type: "item"
+			}]
+			subtitle: "Localiza La Fruta Prohibida."
+			tasks: [{
+				id: "582FD57A72E2D4D4"
+				item: "enigmaticlegacy:forbidden_fruit"
+				type: "item"
+			}]
+			x: 5.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["72BD2C013517FAEF"]
+			description: [
+				"&fEl &eAmuleto Inexplorado&f—un artefacto forjado a partir del silencio y la sombra."
+				""
+				"Cuando aparezca por primera vez ante ti, escarbará en tu alma, juzgará tu esencia..."
+				""
+				"Entonces, y solo entonces, cambiará su forma—convirtiéndose en el &6Amuleto Enigmático&f,"
+				""
+				"sus efectos quedarían para siempre marcados por el veredicto que emite sobre ti."
+				""
+				"&7Recompensas: x1 Saco de botín \\& x3 fragmento de Saco de botín."
+			]
+			id: "091DC655494F76F1"
+			rewards: [
+				{
+					id: "198280C2BF37EEF2"
+					item: "lootbundles:loot_bundle"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "2F532281106B05B9"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+			]
+			subtitle: "Adquiere un Amuleto Enigmático."
+			tasks: [
+				{
+					id: "7AA42225E80B3017"
+					item: {
+						Count: 1
+						id: "enigmaticlegacy:enigmatic_amulet"
+						tag: {
+							AssignedColor: 0.1f
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "33A00168EE125A9E"
+					item: "enigmaticlegacy:unwitnessed_amulet"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["19DF6D39AF363A9F"]
+			description: [
+				"“El Amuleto Enigmático antaño portaba una señal—una tenue Bendición desde lo Alto. Pero para ti… eso ya no es suficiente.”"
+				""
+				"Has caminado por un sendero de sombras y tormentas, has grabado tu nombre en ruinas olvidadas y tomos malditos."
+				""
+				"Has perseverado. Has conquistado. Has ascendido."
+				""
+				"Ahora, en reconocimiento a todo lo que has sufrido, los cielos ofrecen un último regalo: el Amuleto de Ascensión."
+				""
+				"“Un relicario no solo de poder, sino de reconocimiento divino—para el Aventura que vagó por lo Desconocido, para el caminante sobre el mar de nubes que conquistó la Oscuridad.”"
+				""
+				"“Este amuleto… eres tú. Un reflejo de tu legado. Un fragmento de la luz que creíste haber perdido.”"
+			]
+			id: "398ADFBDCD756442"
+			rewards: [
+				{
+					id: "11B510E30D24537E"
+					item: "lootbundles:loot_bundle"
+					type: "item"
+				}
+				{
+					id: "7C5FC383AA2B614E"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:strong_strength"
+						}
+					}
+					type: "item"
+				}
+			]
+			subtitle: "Fabricación de un Amuleto de Ascensión."
+			tasks: [{
+				id: "7DE69A684E420337"
+				item: {
+					Count: 1
+					id: "enigmaticlegacy:ascension_amulet"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: -4.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3D95E76A73543BF4"]
+			description: [
+				"Los endermen han desafiado tu voluntad durante mucho tiempo, deslizándose entre las sombras, burlando tu poder."
+				""
+				"Ahora, con el Exterminador de Ender en mano, avanza y somete a aquellos que se atrevan a desobedecer. Deja que el mismísimo tejido de el End tiemble ante tu poder."
+				""
+				"Los Ender no escaparán, ni te desafiarán más. Que su destino sea sellado bajo el peso de tu ira."
+				""
+				"&7Recompensas: x2 ojo de Ender, 1x Saco de botín"
+			]
+			id: "7C48451CE49D8FD7"
+			rewards: [
+				{
+					count: 2
+					id: "7C6FC8240879F32B"
+					item: "minecraft:ender_eye"
+					type: "item"
+				}
+				{
+					id: "4EBF6B53B05C02E3"
+					item: "lootbundles:loot_bundle"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4170087EE92635A7"
+					table_id: 7386055547922529481L
+					type: "loot"
+				}
+			]
+			subtitle: "Fabricación de un Matador de Ender."
+			tasks: [{
+				id: "6A75F03333A97B30"
+				item: {
+					Count: 1
+					id: "enigmaticlegacy:ender_slayer"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 7.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["3D95E76A73543BF4"]
+			description: [
+				"El Corazón del Abismo—una esencia perdida enterrada en las profundidades del vacío de el End—ahora palpita dentro del alma corrompida del Enderdragón."
+				""
+				"Está más allá de toda salvación... solo la muerte traerá la paz."
+				""
+				"Pero quizás, solo quizás… puedes reclamarlo."
+				""
+				"“Este Corazón, antiguo y consciente, no se rinde a cualquiera. Solo se revela a aquel que lo juzga digno: aquel que ha portado el Anillo de las Siete Maldiciones desde el momento en que pisó este mundo.”"
+				""
+				"“Tu viaje debe forjarse en el sufrimiento, en el sacrificio, en un tormento sin fin.”"
+				""
+				"Solo a través de un camino pavimentado en agonía podrá el Corazón ser tuyo—al final de todas las cosas."
+				""
+				"&7Recompensas: x1 Saco de botín"
+			]
+			id: "3B8FA3A0F9118BCC"
+			rewards: [
+				{
+					id: "3C612224E7BCB194"
+					item: "lootbundles:loot_bundle"
+					type: "item"
+				}
+				{
+					id: "628E5C50AC3CC2D4"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					exclude_from_claim_all: true
+					id: "316D777CBC004E39"
+					table_id: 7386055547922529481L
+					type: "loot"
+				}
+			]
+			subtitle: "Obtén el Corazon del Abismo."
+			tasks: [{
+				id: "7F08E0159B200892"
+				item: "enigmaticlegacy:abyssal_heart"
+				type: "item"
+			}]
+			x: 9.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3D95E76A73543BF4"]
+			description: [
+				"La Perla del Aprendiz de mago… un cristal rebosante de conocimiento inexplorado, un receptáculo de poder ancestral."
+				""
+				"Póntelo y siente la oleada de encantamientos recorrer tus venas. Con esta perla, tu poder de encantamiento crecerá más allá de toda medida."
+				""
+				"Su sabiduría es ilimitada, y tan vasto será tu crafteo, desvelando secretos que antaño se creían inalcanzables."
+				""
+				"&7Recompensas: x1 Saco de botín"
+			]
+			id: "7DA89687E05065B7"
+			rewards: [
+				{
+					id: "2232F749D4C7687C"
+					item: "lootbundles:loot_bundle"
+					type: "item"
+				}
+				{
+					id: "7EB93F5AAF0ED672"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [{
+								id: "minecraft:protection"
+								lvl: 3s
+							}]
+						}
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "50CF73526AF7AD84"
+					table_id: 7386055547922529481L
+					type: "loot"
+				}
+			]
+			subtitle: "Fabricación de la Perla del Aprendiz de mago."
+			tasks: [{
+				id: "3A02B522BA4B7F02"
+				item: "enigmaticlegacy:enchanter_pearl"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3B8FA3A0F9118BCC"]
+			description: [
+				"Incluso después de haber corrompido el Entendido con la Esencia Nefasta… Incluso aunque El Giro ahora se doblegue a tu voluntad…"
+				""
+				"No es suficiente."
+				""
+				"Tu sed de poder es insaciable. Como portador de Maldiciones, anhelas no la paz, ni la salvación—sino poder. Poder infinito, ilimitado."
+				""
+				"Ahora, con el Corazón del Abismo en tu poder, un nuevo camino se abre ante ti… el camino a El Infinito."
+				""
+				"Al corromper aún más la Distorsión, el Corazón se fusionará con ella, y El Infinito despertará—su Ojo se abrirá por primera vez en eones."
+				""
+				"Te observa, sin parpadear… no como un aliado, ni como un sirviente. Sino como un juez."
+				""
+				"“Contempla las profundidades de tu codicia, el hambre que te desgarrra el alma… y no olvida.”"
+				""
+				"&7Recompensas: x2 Saco de botín, 5 niveles"
+			]
+			id: "2887C05F57CED960"
+			rewards: [
+				{
+					count: 2
+					id: "422B99F5C3924C33"
+					item: "lootbundles:loot_bundle"
+					type: "item"
+				}
+				{
+					id: "2F4341E19D6BA5B7"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					exclude_from_claim_all: true
+					id: "384BB1FD7FB71E7E"
+					table_id: 7386055547922529481L
+					type: "loot"
+				}
+			]
+			subtitle: "Craftear el Infinitum."
+			tasks: [{
+				id: "1FE300DA62845709"
+				item: "enigmaticlegacy:the_infinitum"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -2.0d
+		}
+		{
+			description: [
+				"A lo largo de las edades, incontables buscadores de poder se han atrevido a reclamar las seis primordiales Piedras Mágicas — cada una un fragmento de la esencia primordial de la creación. Y sin embargo, con la ambición desatada, soñaron con algo más…\""
+				""
+				"\"Una unión. Una convergencia de fuerzas tan vasta, tan desafiante de la realidad, que nadie podría imaginar su resultado.\""
+				""
+				"\"La mayoría pereció en la locura. Otro desapareció en los pliegues de reinos retorcidos.\""
+				""
+				"\"Pero tú, has triunfado.\""
+				""
+				"\"El &dCorazón del Cosmos&f, una fuerza celestial más allá de la comprensión mortal, ahora palpita en tu alcance. Con él, forjas el &5Cubo No Euclidiano&f — una construcción que desafía la lógica, la dimensión y el destino mismo.\""
+				""
+				"Este artefacto no es meramente poder... es dominio. Sobre el tiempo. Sobre el espacio. Sobre la muerte. \""
+				""
+				"Mientras este cubo perdure, tu voluntad también lo hará."
+				""
+				"\"Y así, en su presencia... eres eterno.\""
+				""
+				"&7Recompensas: x1 Saco de botín"
+			]
+			id: "04E302A59593F58C"
+			rewards: [{
+				count: 2
+				id: "385B25EE74CCB4B0"
+				item: "lootbundles:loot_bundle"
+				random_bonus: 2
+				type: "item"
+			}]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "Craftear el Cubo No-Euclidiano."
+			tasks: [{
+				id: "6C21305AF65E70D4"
+				item: "enigmaticlegacy:the_cube"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.5d
+		}
+		{
+			description: [
+				"Una fruta divina duerme en la Ciudad al el End del Viaje."
+				""
+				"Radiante e intacto, palpita con un poder olvidado, esperando un alma ligada por el destino, por la carga, por Maldiciones."
+				""
+				"Para consumirlo es fortalecer tu alma, para ensanchar el camino labrado por tu sufrimiento. Con su bendición, ganarás la fuerza para portar un Anillo adicional, y con él, ejercer más poder."
+				""
+				"Pero ten cuidado, El caminante sobre el mar de nubes."
+				""
+				"“La fruta no es para los indecisos. Solo se revela si tu primer cofre del tesoro se abre mientras llevas el Anillo de las Siete Maldiciones.”"
+				""
+				"“Si fallas esta prueba—si llegas sin marcas, sin cicatrices—entonces la fruta desaparecerá de este mundo, para no ser encontrada jamás.”"
+				""
+				"Incluso si llegas a portar el Anillo… éste ya no te considerará digno."
+			]
+			id: "477809F6433402A2"
+			rewards: [
+				{
+					id: "0612D123FC418AC0"
+					item: "lootbundles:loot_bundle"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "0A1332A1FF3CA6F9"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+			]
+			subtitle: "Localiza una Fruta Celestial en una ciudad del fin."
+			tasks: [{
+				id: "667D1F446B60601B"
+				item: "enigmaticlegacy:astral_fruit"
+				type: "item"
+			}]
+			x: 5.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["3B8FA3A0F9118BCC"]
+			description: [
+				"El Amuleto de Ascensión es ahora tuyo… ¿pero por qué?"
+				""
+				"“¿Por qué tu corazón aún se siente vacío?”"
+				""
+				"Tú—el Aventura Maldita, el caminante sobre el mar de nubes de la Ruina—no estás contento."
+				""
+				"Tu sed no conoce límites. Anhelas más. Más que poder. Más que divinidad. Maldicesterías incluso los cielos si eso significara ganar una pulgada más de fuerza."
+				""
+				"Y el Corazón del Abismo... observa."
+				""
+				"“Juzga. Pero ya no te importa.”"
+				""
+				"En cambio, ofrece... un pacto. Una perversión."
+				""
+				"Corrompe el Amuleto de Ascensión, y deja que se retuerza y se transforme en El Testamento del Desprecio."
+				""
+				"“Una criatura miserable con un único ojo, penetrante… lleno no de asombro ni de piedad… sino de un juicio puro e inflexible.”"
+				""
+				"“Fija su mirada en tu alma.”"
+				""
+				"Y tú lo miras fijamente."
+				""
+				"No te importa. Pues al final… es Poder lo que buscas. Infinito. Absoluto. Eterno."
+				""
+				"&7Recompensas: x1 Saco de botín"
+			]
+			id: "4A5D49E6FA0DD092"
+			rewards: [
+				{
+					id: "7BA2C5A9462CE079"
+					item: "lootbundles:loot_bundle"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "4BC3E23B9919CED8"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "62383555070CB154"
+					table_id: 7386055547922529481L
+					type: "loot"
+				}
+			]
+			subtitle: "Fabricación: El Testamento del Desprecio."
+			tasks: [{
+				id: "2A90D1AF1353546A"
+				item: {
+					Count: 1
+					id: "enigmaticlegacy:eldritch_amulet"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: 11.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["64BB495A6EB14DCF"]
+			description: [
+				"Bebe de este elixir, y deja que los hilos del destino se desenrollen."
+				""
+				"Tu esencia será arrastrada a través del velo... de vuelta al lugar donde diste tu último aliento."
+				""
+				"Donde la muerte te reclamó, regresarás—ya sea para recuperar lo perdido... o para caer una vez más."
+				""
+				"&7Recompensas: x2 fragmento de Saco de botín"
+			]
+			id: "77E4FAE2C6BFDCF1"
+			rewards: [
+				{
+					count: 2
+					id: "47E37376C515D771"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+				{
+					id: "5CD3F85F301D0280"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+			]
+			subtitle: "Prepara una poción de Retorcido Misericordia."
+			tasks: [{
+				id: "56A91DACF683E4C0"
+				item: "enigmaticlegacy:twisted_potion"
+				type: "item"
+			}]
+			x: 12.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["64BB495A6EB14DCF"]
+			description: [
+				"“Contempla el Mirror de Retirada, y el camino a casa se revelará.”"
+				""
+				"Úsalo para escapar del peligro, para escabullirte del agarre de la muerte… como un alma asustada huyendo del destino."
+				""
+				"No te juzgará… pero quizás te juzgues tú mismo."
+				""
+				"&7Recompensas: x1 Saco de botín"
+			]
+			id: "106B58066A10677A"
+			rewards: [
+				{
+					id: "2E230D28F7664948"
+					item: "lootbundles:loot_bundle"
+					type: "item"
+				}
+				{
+					id: "6779DC938221F538"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0D5BEF3CD2F5C378"
+					table_id: 7386055547922529481L
+					type: "loot"
+				}
+			]
+			subtitle: "Fabricación de un Espejo Retorcido."
+			tasks: [{
+				id: "771ABC884879AEC9"
+				item: "enigmaticlegacy:twisted_mirror"
+				type: "item"
+			}]
+			x: 12.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["709F519678E10920"]
+			description: [
+				"Durante incontables lunas, el Aventura Maldita — tú — has soportado el desprecio de un mundo que nunca entendió, nunca perdonó. Tú, que nunca atacaste primero, pero siempre sangraste.\""
+				""
+				"\"Pero ahora... no más.\""
+				""
+				"\"El &dCorazón del Abismo&f, antiguo y omnisciente, ofrece su oscura misericordia una vez más.\""
+				""
+				"Y de esa misericordia, el \"Peso de la Desolación&8 es nacido.&f"
+				""
+				"\"Un decreto silencioso inscrito en el tejido de la existencia — cualquier criatura, mortal o no, que se atreva a levantar hostilidad contra ti...\""
+				""
+				"\"...será deshecho, borrado del tejido del tiempo en tan solo unos minutos.\""
+				""
+				"\"Ninguna hoja te alcanzará. Ninguna garra perforará tu piel.\""
+				""
+				"\"Solo el silencio permanece... y tú, intacto.\""
+				""
+				"Seguro. Y absolutamente, irrevocablemente... solo.\""
+			]
+			id: "38288DFB28EDE3F9"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "07FCD5791CF167FA"
+					item: "lootbundles:loot_bundle"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "7BA658ABEE654CF6"
+					item: "minecraft:gold_ingot"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			subtitle: "Craftear el Fardo de la Desolación."
+			tasks: [{
+				id: "79B662A32D51B54E"
+				item: "enigmaticlegacy:desolation_ring"
+				type: "item"
+			}]
+			x: 3.6d
+			y: -3.1d
+		}
+		{
+			dependencies: ["0D2B6CF259929CB2"]
+			description: [
+				"Forjado a través de la gracia divina de la Bendición del Ángel y la fuerza celestial del Ojo de la Nebulosa, estas no son unas alas ordinarias."
+				""
+				"Estas alas no planean. Ascienden."
+				""
+				"Con poder emanando desde lo profundo, los Élitros Majestuosos pueden impulsarte hacia el cielo, sin límite de altura, sin necesidad de ayuda."
+				""
+				"Eleva no solo tu cuerpo, sino tu espíritu mismo."
+				""
+				"Donde otros caen para volar..."
+				""
+				"Te alzas para gobernar."
+				""
+				"&7> Mantén presionada la tecla de salto mientras vuelas para acelerar continuamente hacia adelante. Los Élitros están dañados más rápido al acelerar."
+			]
+			id: "5CD39FABB39A5B6B"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1A20D1853FBDAFE1"
+					item: "lootbundles:loot_bundle"
+					type: "item"
+				}
+				{
+					id: "1555109B2F03F689"
+					item: "minecraft:dragon_breath"
+					type: "item"
+				}
+				{
+					id: "1512B53896B11101"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "diamond"
+			subtitle: "Fabricación de Élitros Majestuosos."
+			tasks: [{
+				id: "445692F96567B8D8"
+				item: {
+					Count: 1
+					id: "enigmaticlegacy:enigmatic_elytra"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 2.3d
+			y: -3.9d
+		}
+		{
+			description: [
+				"&e&l¡&f&r“Al usar el Ojo... podrías escuchar una voz.”"
+				""
+				"Débil, distante—como alguien observando desde más allá del velo de la realidad."
+				""
+				"…"
+				""
+				"“Bien, bien, dejemos por un momento ese tono de Enigma.”"
+				""
+				"No conozco su verdadero nombre, nadie lo conoce, pero siempre lo he llamado John."
+				""
+				"Es… extraño. Silencioso. Vigila la Aventura de Aventureros como tú."
+				""
+				"“No dice mucho, en realidad. Solo habla cuando el mundo cambia, cuando ocurre algo importante.”"
+				""
+				"¿Es amigo? ¿Es enemigo? No lo sé. Pero ha estado aquí más tiempo que cualquiera de nosotros."
+				""
+				"Así que si escuchas un susurro en la oscuridad, quizás... solo quizás... John está prestando atención."
+			]
+			id: "420919E128967D72"
+			rewards: [{
+				count: 2
+				id: "14D214EB4FBAE94F"
+				item: "lootbundles:fragment"
+				type: "item"
+			}]
+			shape: "octagon"
+			subtitle: "Encuentra o adquiere un Ojo Durmiente."
+			tasks: [{
+				id: "4422CDA3608E10EA"
+				item: {
+					Count: 1
+					id: "enigmaticlegacy:enigmatic_eye"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: 4.0d
+			y: -8.5d
+		}
+	]
+	subtitle: ["Tentado... Nuevos recursos, equipo poderoso y reliquias antiguas."]
+	title: "Heredado Enigmático &b"
+}

@@ -1,0 +1,467 @@
+{
+	autofocus_id: "61FFFE9D07386A84"
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "create"
+	group: "02AD8609A8FE6EE4"
+	icon: "create:cogwheel"
+	id: "67B1F5C6C5B523D4"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Crear se trata de transformar el movimiento en máquinas."
+				""
+				"Comenzarás con piezas sencillas, luego aprenderás a potenciarlas y a expandirlas."
+				""
+				"Consejo: La mayoría de los bloques Crear tienen un tutorial de Reflexión. Úsalo si te quedas atascado. "
+			]
+			disable_toast: true
+			id: "61FFFE9D07386A84"
+			rewards: [{
+				id: "6C2154391AB25A8F"
+				item: "create:wrench"
+				type: "item"
+			}]
+			shape: "pentagon"
+			size: 1.5d
+			subtitle: "Empieza con algo pequeño. Haz que gire. Haz que sea útil."
+			tasks: [{
+				block: "minecraft:andesite"
+				block_type: 0
+				checkItem: false
+				id: "4CBD4D8FBDCF23BA"
+				type: "questsadditions:break"
+				value: 1L
+			}]
+			title: "&6Crear: &eLa Era de la Rotación"
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["61FFFE9D07386A84"]
+			description: [
+				"Este es el material fundamental para las primeras máquinas de Crear."
+				"Una vez que puedas craftear esto de forma fiable, podrás construir casi todo lo demás en este capítulo."
+			]
+			id: "260DEAE6ED686D3B"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "47860D521E084E18"
+					table_id: 4935671014145890216L
+					type: "loot"
+				}
+				{
+					id: "31F72436802A6204"
+					type: "xp"
+					xp: 75
+				}
+			]
+			subtitle: "La columna vertebral de las primeras máquinas de Crear."
+			tasks: [{
+				id: "19BFBD353D90503D"
+				item: "create:andesite_alloy"
+				type: "item"
+			}]
+			title: "Aleación de Andesita"
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["260DEAE6ED686D3B"]
+			description: [
+				"Los Ejes son tus cables de rotación."
+				"Se mueven el poder en línea recta."
+			]
+			id: "3FF8C3938F6C4D88"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5FA51D4044F86D09"
+					table_id: 4935671014145890216L
+					type: "loot"
+				}
+				{
+					id: "5A9F34B2A4A8EC02"
+					type: "xp"
+					xp: 75
+				}
+			]
+			subtitle: "Avanza la rotación."
+			tasks: [{
+				id: "526351C4F99CAD74"
+				item: "create:shaft"
+				type: "item"
+			}]
+			title: "Ejes"
+			x: -2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["260DEAE6ED686D3B"]
+			description: [
+				"Los Engranajes te permiten tomar curvas y dirigir el movimiento con precisión."
+				""
+				"Consejo: El engranaje Pequeño al engranaje grande modifica la velocidad/par. &7"
+			]
+			id: "1EB7C4D10D137146"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7E03710E4C0815EC"
+					table_id: 4935671014145890216L
+					type: "loot"
+				}
+				{
+					id: "12B0CE7F242529DD"
+					type: "xp"
+					xp: 75
+				}
+			]
+			subtitle: "Redirige la rotación"
+			tasks: [{
+				id: "286E91F9BDA4CFFC"
+				item: "create:cogwheel"
+				type: "item"
+			}]
+			title: "Engranajes"
+			x: -2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"3FF8C3938F6C4D88"
+				"1EB7C4D10D137146"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"Ahora necesitas una forma de generar rotación."
+				"Elige una fuente de poder inicial de la siguiente lista."
+			]
+			id: "4E01DDF0DFD3ECE5"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7DB9D63059A494BD"
+				table_id: 4935671014145890216L
+				type: "loot"
+			}]
+			shape: "gear"
+			size: 1.25d
+			subtitle: "Elige cómo manipularás los hilos del destino."
+			tasks: [{
+				id: "298554D6725F79F6"
+				title: "Elige una fuente de poder."
+				type: "checkmark"
+			}]
+			title: "Orígenes de Poder"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4E01DDF0DFD3ECE5"]
+			description: [
+				"Perfecto para pruebas iniciales y configuraciones diminutas."
+				"No es eficiente, pero increíblemente práctico."
+			]
+			id: "2438131D949FB461"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4064351B2C7EEBB3"
+					table_id: 4935671014145890216L
+					type: "loot"
+				}
+				{
+					id: "7E8FAC3AD05BC14A"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "Poder del Manual para pruebas"
+			tasks: [{
+				id: "2B978CF69DCC8277"
+				item: "create:hand_crank"
+				type: "item"
+			}]
+			title: "Manivela"
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4E01DDF0DFD3ECE5"]
+			description: [
+				"Tu primera fuente de poder Crear sostenible."
+				"Ideal para fábricas y líneas de procesamiento tempranas."
+			]
+			id: "3ACD855248398139"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4B71D4376303C2E2"
+					table_id: 4935671014145890216L
+					type: "loot"
+				}
+				{
+					id: "07B9FF65CE486F3B"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "Rotación constante y fiable."
+			tasks: [{
+				id: "19548A1A4DD2DD3B"
+				item: "create:water_wheel"
+				type: "item"
+			}]
+			title: "Rueda de Agua"
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"2438131D949FB461"
+				"3ACD855248398139"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"Las máquinas de Crear pueden sobrecargarse si no tienen suficiente capacidad."
+				"El medidor de tensión te indica cuándo has exigido demasiado."
+			]
+			id: "0324A65EC8FA0BDE"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6FDD28F28C5684FF"
+					table_id: 4935671014145890216L
+					type: "loot"
+				}
+				{
+					id: "0CDB9E8190FBDF3A"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "¿Por qué mi máquina se detuvo?"
+			tasks: [{
+				id: "3C20F9E18259E470"
+				item: "create:stressometer"
+				type: "item"
+			}]
+			title: "Medidor de tensión"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0324A65EC8FA0BDE"]
+			description: [
+				"Algunas máquinas desean velocidad. Otros desean par."
+				"Esto te permite ajustar tu sistema con precisión."
+			]
+			id: "158614EC375C948E"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "025B2DA91CEE9857"
+					table_id: 4935671014145890216L
+					type: "loot"
+				}
+				{
+					id: "5080573E95FE3069"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "Ajusta las RPM sin reconstruir."
+			tasks: [{
+				id: "2492194F6FEA7DA5"
+				item: "create:rotation_speed_controller"
+				type: "item"
+			}]
+			title: "Controlador de Velocidad de Rotación"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["158614EC375C948E"]
+			description: [
+				"El procesamiento es donde Crear comienza a recompensarte."
+				"Conéctalo a la rotación y alimenta con objetos."
+			]
+			id: "7E723FC9AB561982"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7BE6FF2774325216"
+					table_id: 4935671014145890216L
+					type: "loot"
+				}
+				{
+					id: "3E3052F77C523739"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "Tu primer procesador verdadero."
+			tasks: [{
+				id: "7C9557B2F2EC12C7"
+				item: "create:millstone"
+				type: "item"
+			}]
+			title: "Mola piedra"
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7E723FC9AB561982"]
+			description: [
+				"Los conductos gestionan la inserción y extracción de objetos."
+				"Combina con filtros más adelante para una automatización más eficiente."
+			]
+			id: "047C63154FCA43DA"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "72D409333D6E9B78"
+					table_id: 4935671014145890216L
+					type: "loot"
+				}
+				{
+					id: "47F7788500D49531"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "Mueve los objetos con propósito."
+			tasks: [{
+				id: "57B3663D7FF215DC"
+				item: "create:andesite_funnel"
+				type: "item"
+			}]
+			title: "Embudo de Andesita"
+			x: 10.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["047C63154FCA43DA"]
+			description: [
+				"El lanzador puede colocar, usar y craftear como un trabajador mecánico."
+				"Es uno de los bloques de automatización temprana más versátiles."
+			]
+			id: "6B6D44F0FA3548B7"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0CFF1F5062613F17"
+					table_id: 4935671014145890216L
+					type: "loot"
+				}
+				{
+					id: "4E028D347825C182"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "Automatización con una \"mano\""
+			tasks: [{
+				id: "4207767CBC0CA773"
+				item: "create:deployer"
+				type: "item"
+			}]
+			title: "Lanzador"
+			x: 12.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["6B6D44F0FA3548B7"]
+			description: [
+				"Has desbloqueada el verdadero bucle de Crear:"
+				"poder → control → proceso → ruta → automatizar."
+				""
+				"Desde aquí, escalar es solo cuestión de creatividad (y capacidad de resistencia)."
+			]
+			id: "3F7988BC5FEC3080"
+			rewards: [{
+				id: "74556EC539C4EA9F"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "gear"
+			size: 1.35d
+			subtitle: "Ahora, oficialmente, estás construyendo máquinas."
+			tasks: [{
+				id: "3FD93C7297C11DB0"
+				title: "Hito de Crear completado."
+				type: "checkmark"
+			}]
+			title: "Orígenes de la Fábrica"
+			x: 14.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["4E01DDF0DFD3ECE5"]
+			description: [
+				"Los cinturones son una de las formas más sencillas de transportar objetos al principio."
+				"Ideal para líneas ordenadas y construcciones compactas."
+			]
+			id: "047C443C57C79E5B"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "03C046A1D9A215B9"
+					table_id: 4935671014145890216L
+					type: "loot"
+				}
+				{
+					id: "12763178AB82DD4E"
+					type: "xp"
+					xp: 75
+				}
+			]
+			subtitle: "Logística básica"
+			tasks: [{
+				id: "4B99FEEC4DBA5EE1"
+				item: "create:belt_connector"
+				type: "item"
+			}]
+			title: "Cinturón Mecánico"
+			x: 2.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["1EB7C4D10D137146"]
+			description: [
+				"Crear no es solo máquinas, es mover construcciones."
+				"Los rodamientos son la puerta de entrada a las maquinarias."
+			]
+			id: "74B218EC0B7421CE"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7856DBC992BFA8FD"
+					table_id: 4935671014145890216L
+					type: "loot"
+				}
+				{
+					id: "0E8D46E00F771111"
+					type: "xp"
+					xp: 75
+				}
+			]
+			subtitle: "Mueve estructuras, no solo objetos."
+			tasks: [{
+				id: "5EA96AA23A39141D"
+				item: "create:mechanical_bearing"
+				type: "item"
+			}]
+			title: "Rodamiento Mecánico"
+			x: 0.0d
+			y: 3.0d
+		}
+	]
+	subtitle: ["Primeras etapas de Crear"]
+	title: "&6Crear"
+}

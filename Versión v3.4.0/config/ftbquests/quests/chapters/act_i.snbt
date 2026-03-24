@@ -1,0 +1,1364 @@
+{
+	autofocus_id: "1185E4D359FD6DC9"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "act_i"
+	group: "2082B1037B9195D1"
+	hide_quest_until_deps_complete: true
+	icon: {
+		Count: 1
+		id: "enigmaticlegacy:lore_fragment"
+		tag: {
+			display: { }
+		}
+	}
+	id: "479B115618AB54ED"
+	images: [
+		{
+			alpha: 100
+			height: 20.0d
+			image: "loe:textures/other/wither.png"
+			rotation: 0.0d
+			width: 22.7d
+			x: -9.095238095238095d
+			y: -17.738095238095227d
+		}
+		{
+			height: 7.0d
+			image: "loe:textures/other/knight.png"
+			rotation: 0.0d
+			width: 7.0d
+			x: -17.0d
+			y: -13.0d
+		}
+		{
+			height: 5.0d
+			image: "loe:textures/other/cloud.png"
+			rotation: 0.0d
+			width: 5.0d
+			x: -3.0d
+			y: -12.2d
+		}
+		{
+			height: 1.0d
+			image: "legendary_monsters:textures/mob_effect/freeze.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -1.0d
+			y: -14.0d
+		}
+		{
+			height: 1.0d
+			image: "legendary_monsters:textures/mob_effect/freeze.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -6.0d
+			y: -10.5d
+		}
+		{
+			height: 1.0d
+			image: "legendary_monsters:textures/mob_effect/freeze.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -4.0d
+			y: -9.5d
+		}
+		{
+			height: 1.0d
+			image: "legendary_monsters:textures/mob_effect/freeze.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -5.0d
+			y: -13.5d
+		}
+		{
+			height: 1.0d
+			image: "legendary_monsters:textures/mob_effect/freeze.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.0d
+			y: -10.0d
+		}
+	]
+	order_index: 0
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Has viajado, has conocido a muchos aldeanos y esmeraldas en miles han cambiado de manos para comprarte los materiales que necesitas para sobrevivir y prosperar en este extraño mundo. Tu base está fortificada, y toda la logística está resuelta para mantener a tu gente alimentada y las fraguas encendidas."
+				""
+				"Lo único que realmente queda es adentrarse en los lugares salvajes y demostrar tu derecho a gobernarlos a todos. ¡Así que prepárate, iza tus estandartes, reúne a tus compañeros más valientes y prepárate para un desafío!"
+			]
+			icon: {
+				Count: 1
+				id: "born_in_chaos_v1:skullbreaker_hammer"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "03E28F1CA713BA8E"
+			rewards: [{
+				id: "75A53A199C0D6453"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "pentagon"
+			size: 1.5d
+			subtitle: "¡Se puede llegar desde aquí!"
+			tasks: [{
+				id: "3DF5AFBA14E834C6"
+				title: "Estableciendo Credibilidad"
+				type: "checkmark"
+			}]
+			title: "¡Ha llegado el momento de tu Aventura!"
+			x: -9.0d
+			y: -19.0d
+		}
+		{
+			dependencies: ["03E28F1CA713BA8E"]
+			description: [
+				"Bienvenido al Nether—Un reino de almas inquietas, donde un calor insoportable se aferra a cada respiración, el Azufre pesa en el aire, y ecos tristes flotan a través de los cielos carmesí."
+				""
+				"Los sentimientos de putrefacción y corrupción que impregnan este lugar te recuerdan a las batallas contra el Lich Nocturno y el Lic Lich del Crepúsculo. Algo aquí en este abrasador infierno resuena con los no-muertos que sentiste tanto en el Overworld como en el Reino Crepuscular, algo siniestro y poderoso. Encontralo, y quizás puedas obtener alguna información sobre los Muertos Alzados y su fuerte presencia en los Reinos."
+				""
+				"Logro requerido:&6&f"
+				"Elimina al &2Naga&f en el &aBosque del Crepúsculo&f para poder entrar en &cEl Inframundo&f! ¡Se aplican reglas Estándar de construcción de portales!"
+			]
+			icon: "minecraft:crying_obsidian"
+			id: "1E71B57AD2BD8F84"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "12FE1BF3C5C6AF7E"
+				table_id: 5393747632124787178L
+				type: "loot"
+			}]
+			subtitle: "La mayor parte del suelo es, en realidad, lava."
+			tasks: [{
+				dimension: "minecraft:the_nether"
+				id: "54EC71016D464C6B"
+				type: "dimension"
+			}]
+			title: "El Nether"
+			x: -6.5d
+			y: -19.0d
+		}
+		{
+			dependencies: ["03E28F1CA713BA8E"]
+			description: [
+				"Has escuchado de algunos de los comerciantes errantes más aventureros que existe una extensión forestal envuelta en crepúsculo y rebosante de nuevas regiones para explorar y, por supuesto, tesoros para saquear. Los relatos de estos viajeros te hacen comprender que la entrada a esta madera crepuscular requiere un sacrificio ritual de una gema valiosa y un dominio de la magia suficiente para imbuir tu armadura con energías que te permitan superar los límites incluso de los materiales más fantásticos que has encontrado."
+				""
+				"Logro requerido:&6&f"
+				"&dEncantar&f tu primer equipo o herramienta para poder entrar en &aEl Bosque Crepuscular&f"
+			]
+			icon: "twilightforest:twilight_portal_miniature_structure"
+			id: "762C0381A3EC5E7E"
+			require_sequential_tasks: true
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "00D78F2EA967F36B"
+				table_id: 3034821864176397678L
+				type: "random"
+			}]
+			subtitle: "El Reino Crepuscular"
+			tasks: [
+				{
+					advancement: "minecraft:story/enchant_item"
+					criterion: ""
+					id: "55804DAF22F211FD"
+					type: "advancement"
+				}
+				{
+					dimension: "twilightforest:twilight_forest"
+					id: "324DF667479D9B72"
+					type: "dimension"
+				}
+			]
+			title: "El Bosque Crepuscular"
+			x: -11.5d
+			y: -19.0d
+		}
+		{
+			dependencies: ["73D720BAF82FD8F4"]
+			description: [
+				"Bueno, para bien o para mal, funcionó."
+				""
+				"Apilaste silicatos imbuídos de almas y colocaste los cráneos encima, y con un sonido repugnante entre un estallido y un sorbo, la efigie desapareció."
+				""
+				"En su lugar, aparece otra monstruosidad de hueso chamuscado, flotando ligeramente sobre el suelo con una inmensa dosis de odio explosivo. Dispara cráneos reminiscentes de los que recolectaste de los esqueletos altos, y una versión fantasmal que emite una luz azul fantasmal que destruye por completo todo lo que alcanza."
+				""
+				"La criatura se renueva lentamente, uniendo vértebra y cráneo con una energía oscura. ¡Destrúyela rápidamente y libera al mundo de la malicia y la No-muerte!"
+			]
+			id: "2CD695FAF1E809AE"
+			rewards: [
+				{
+					command: "/skills add @p DEFENSE 1"
+					elevate_perms: true
+					icon: "sophisticatedbackpacks:xp_pump_upgrade"
+					id: "219AF0520279E9DF"
+					title: "Nivel de Defensa 1"
+					type: "command"
+				}
+				{
+					id: "740B60C499764C69"
+					item: {
+						Count: 1
+						id: "tarotcards:death"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6340D0495199AED1"
+					item: "tieredreforge:fucdu_hard"
+					type: "item"
+				}
+				{
+					id: "04D5D4220308BC54"
+					item: {
+						Count: 1
+						id: "simplyswords:soulrender"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1B0ABFF4ADEFEC7B"
+					item: "skillcloaks:red_sack"
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			subtitle: "Odia Absolutamente Todo."
+			tasks: [{
+				entity: "minecraft:wither"
+				icon: "minecraft:nether_star"
+				id: "5D2CF0B70D2F0423"
+				title: "&bWither"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Malicia Inconcebible"
+			x: -9.0d
+			y: -25.5d
+		}
+		{
+			dependencies: ["1E71B57AD2BD8F84"]
+			description: [
+				"Tu primera parada en las tierras baldías es un laberinto masivo de pasillos de ladrillo y puentes."
+				""
+				"Montones dispersos de tesoros recolectados y habitaciones aparentemente sin propósito abundan, y ocasionalmente se alzan torres con jaulas de enfoque que escupen criaturas elementales de fuego y furia."
+				""
+				"Haste encontrado una variante ennegrecida de la amenaza esquelética aquí, que absorbe la vida de cualquiera desafortunado que entre en contacto con sus huesos carbonizados."
+			]
+			id: "7B56B7393B067482"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "74F1CE60D0F79755"
+				table_id: 5393747632124787178L
+				type: "loot"
+			}]
+			subtitle: "Pero… ¿a dónde conducen estos pasillos?"
+			tasks: [{
+				icon: "minecraft:nether_bricks"
+				id: "7367914F6D5E2540"
+				structure: "#minecraft:fortress"
+				type: "structure"
+			}]
+			title: "Ruinas Antiguas"
+			x: -6.5d
+			y: -21.0d
+		}
+		{
+			dependencies: ["7B56B7393B067482"]
+			description: [
+				"La malicia concentrada es, sin duda, perjudicial. No estás seguro de si estos esqueletos son negros por el hollín o simplemente están increíblemente saturados de maldad. Los trozos de carbón que quedan tras desmantelarlos rápidamente tampoco son un indicador útil, ya que todo este Reino parece estar compuesto de llamas y cosas inflamables."
+				""
+				"Una cosa es segura, pueden ser destruidos."
+			]
+			icon: "minecraft:wither_skeleton_spawn_egg"
+			id: "1185E4D359FD6DC9"
+			rewards: [{
+				id: "246B2C41A3AAC820"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "Humo y Sombra y Pestilencia."
+			tasks: [{
+				icon: "minecraft:wither_skeleton_skull"
+				id: "042A1390B33B6BAF"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:wither_skeleton"
+				type: "observation"
+			}]
+			title: "Amenaza Carbonizada"
+			x: -9.0d
+			y: -21.0d
+		}
+		{
+			dependencies: ["1185E4D359FD6DC9"]
+			description: [
+				"Hordas de estas criaturas existen aquí, constantemente haciendo clic y arrastrándose desde los oscuros pasillos de las oscuras fortalezas de ladrillo."
+				""
+				"Tómate unos momentos para reducir su número."
+			]
+			id: "62515D5060E31480"
+			rewards: [{
+				id: "7C52CE627945B618"
+				item: "handcrafted:wither_skeleton_trophy"
+				type: "item"
+			}]
+			shape: "diamond"
+			subtitle: "Si siempre regresas, ¿puede esto considerarse una guerra de desgaste?"
+			tasks: [{
+				entity: "minecraft:wither_skeleton"
+				icon: "minecraft:wither_skeleton_spawn_egg"
+				id: "3F992DE7122400E2"
+				type: "kill"
+				value: 10L
+			}]
+			title: "Reducción de Impulso"
+			x: -9.0d
+			y: -22.5d
+		}
+		{
+			dependencies: ["03E28F1CA713BA8E"]
+			description: ["Abrirte paso a través de la interminable horda de No-Muertos ha demostrado ser una excelente fuente de materiales orgánicos y munición. Parece que estas criaturas también portan un objeto con forma de estrella que palpita con energía fría. Tu primer instinto fue arrojar el objeto, pero al hacerlo demostró propiedades inesperadas; simplemente se elevó en el aire y comenzó a alejarse de ti como si respondiera a un lejano llamado. Tal vez encontrar más de estas estrellas y seguirlas te revele resultados aún más inesperados."]
+			hide_until_deps_complete: true
+			icon: "bosses_of_mass_destruction:soul_star"
+			id: "6D6B92717EF302D5"
+			rewards: [{
+				count: 2
+				id: "68B885340A72AEDC"
+				item: "bosses_of_mass_destruction:soul_star"
+				type: "item"
+			}]
+			shape: "octagon"
+			subtitle: "¿A dónde lleva?"
+			tasks: [{
+				id: "2805F9F8216836CC"
+				item: "bosses_of_mass_destruction:soul_star"
+				type: "item"
+			}]
+			x: -9.0d
+			y: -17.0d
+		}
+		{
+			dependencies: ["6613A6E26372A4C8"]
+			description: [
+				"La escarcha y los bancos de nieve albergan una torre alta, gris y fría. En su interior, encuentras jaulas encantadas que desatan un suministro aparentemente ilimitado de soldados no muertos, y cuatro altares de piedra que presentan hendiduras que coinciden con el tamaño y la forma de la pequeña estrella que te trajo hasta aquí."
+				""
+				"Elevado sobre el terreno helado, el maestro de la torre está llevando a cabo un ritual de algún tipo en este ejemplo de arquitectura rudimentaria e inacabada."
+				"En lugar de examinar los efectos del ritual, interrúmpelo. Destruye a esta amenaza no-muerta e investiga la intención detrás de la creación de una aguja de este tipo que se alza hacia los cielos."
+				""
+				"&o&7[Pista: ¡El Lich Nocturno vuela! Asegúrate de tener un arma de proyectiles confiable a mano y quizás un amigo u otra medida protectora para mantener a los habitantes de la Noche a raya durante tu escaramuza. Derrota al Lich Nocturno para desbloquear el acceso a El Aether.]"
+			]
+			id: "7983348996AD60E7"
+			rewards: [
+				{
+					id: "429CC6487662C4BE"
+					item: {
+						Count: 1
+						id: "tarotcards:the_magician"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "6EE8F8FFE48F32F9"
+					item: {
+						Count: 1
+						id: "simplyswords:magispear"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "/tellraw @p \"Watcher: This was clearly a being with great power once, now wasting away building towers to try to reach the heavens....\""
+					id: "5B72EAD881FFB73B"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "77407158CB946830"
+					table_id: 7386055547922529481L
+					type: "loot"
+				}
+				{
+					id: "69E476B6B4A72D9A"
+					item: {
+						Count: 1
+						id: "tiered:armorers_hammer"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			subtitle: "Señor de la Noche"
+			tasks: [{
+				advancement: "bosses_of_mass_destruction:adventure/night_lich_defeat"
+				criterion: ""
+				icon: "bosses_of_mass_destruction:ancient_anima"
+				id: "183D5B662EF7D4A4"
+				title: "&bLich Nocturno"
+				type: "advancement"
+			}]
+			title: "&bLich Nocturno"
+			x: -9.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["6D6B92717EF302D5"]
+			description: [
+				"El lejano llamado al que parecían responder las pequeñas estrellas te ha conducido a una torre en lo alto de las frías montañas. Está en muy mal estado, y la sensación de malicia y decadencia que emana de ella refuerza la idea de que algo aliado con la No-muerte e intenciones siniestras reside allí."
+				""
+				"Es mejor que empieces a escalar."
+			]
+			icon: "born_in_chaos_v1:spawn_structures_lookout_tower"
+			id: "6613A6E26372A4C8"
+			rewards: [
+				{
+					id: "12EE444CFFA5CC86"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0F84ECC2577E6856"
+					table_id: 5576410721870332972L
+					type: "loot"
+				}
+			]
+			size: 1.0d
+			subtitle: "Sorprendentemente fácil de pasar por alto..."
+			tasks: [{
+				id: "129BE420DB1429C0"
+				structure: "bosses_of_mass_destruction:lich_tower"
+				title: "Torre del Liche"
+				type: "structure"
+			}]
+			title: "&bAdversario Arcano"
+			x: -9.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["0A1377FFF7BFA159"]
+			description: [
+				"Sumergido en los aparentemente interminables océanos de roca fundida, encuentras otra estructura masiva de piedra negra. Esto tiene la sensación de una arena de combate, pero no parecen haber barracas ni jaulas para los participantes...solo un obelisco de más piedra negra con cuatro caras talladas en relieve."
+				""
+				"&o&7[Pista: Romper uno de estos bloques hará que el monumento se abra, y el Guantelete del Nether aparecerá.]"
+			]
+			icon: "born_in_chaos_v1:spawn_structures_lookout_tower"
+			id: "3C3428568C29E523"
+			rewards: [{
+				id: "4982D25456F46030"
+				type: "xp"
+				xp: 100
+			}]
+			size: 1.0d
+			subtitle: "Esto no parece un campo de pruebas."
+			tasks: [{
+				icon: "alexscaves:abyssal_altar"
+				id: "0325245A104B5DD8"
+				structure: "bosses_of_mass_destruction:gauntlet_arena"
+				title: "Encuentra el &cGuantelete Arena"
+				type: "structure"
+			}]
+			title: "La Arena Olvidado"
+			x: -1.8d
+			y: -22.5d
+		}
+		{
+			dependencies: ["3C3428568C29E523"]
+			description: [
+				"El obelisco se hace añicos después de que profanes uno de los cuatro paneles, revelando un gigantesco Guantelete hecho de un metal que se asemeja a los fragmentos que has encontrado y a los densos minerales que has descubierto en la extraña piedra rojiza."
+				""
+				"Esto claramente está destinado a ser una prueba de combate de algún tipo, quizás para evaluar la preparación de los soldados al servicio de aquel reino que alguna vez dominó este Reino."
+				""
+				"Desafortunadamente, el constructo parece tener solo un nivel de intensidad para el entrenamiento: Letal. O los eones han desgastado los hechizos y grabados que rigen su funcionamiento, o hubo algunos Ejemplos extremos de ejercicios de fuego real aquí en el pasado."
+				""
+				"Tal vez sea mejor aprovecharlo y poner a prueba tus habilidades para asegurarte de estar preparado para los desafíos que se avecinan."
+				""
+				""
+				"&o&7[Pista: El Guantelete del Nether no recibirá daño a menos que sea golpeado en el ojo, que está en la parte frontal. Derrotar al Guantelete del Nether desbloqueará el acceso a el End.]"
+			]
+			id: "1EDBF74D9D622B71"
+			rewards: [
+				{
+					id: "13353C3FC4E27C87"
+					item: {
+						Count: 1
+						id: "simplyswords:emberlash"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					command: "/skills add @p ATTACK 1"
+					elevate_perms: true
+					icon: "sophisticatedbackpacks:xp_pump_upgrade"
+					id: "194B5083E488418C"
+					title: "Nivel de Ataque 1"
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/tellraw @p \"Watcher: This shows that you are a force of reckoning.  Go now, find a way to the Void Realms and continue your quest!\""
+					elevate_perms: true
+					id: "034452D99D551F5D"
+					type: "command"
+				}
+				{
+					id: "25662BAE1874EA39"
+					item: {
+						Count: 1
+						id: "runes_of_power:fire_resistance_rune"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			subtitle: "¿Está En ejecución el Guantelete, o En ejecución DESDE el Guantelete?"
+			tasks: [{
+				advancement: "bosses_of_mass_destruction:nether/gauntlet_defeat"
+				criterion: ""
+				icon: "bosses_of_mass_destruction:blazing_eye"
+				id: "37BBD64E7D80D421"
+				title: "&cGuantelete del Nether"
+				type: "advancement"
+			}]
+			title: "Guardián de la Puerta"
+			x: -3.5d
+			y: -21.25d
+		}
+		{
+			dependencies: ["62515D5060E31480"]
+			description: [
+				"Has visto las señales en el Overworld, templos antiguos en los desiertos más calurosos que muestran grabados de una espina con tres cráneos adheridos a ella."
+				""
+				"Pensaste que era solo una fantasía tallada por pueblos primitivos, hasta que presenciaste la singular clase de no-muertos en El Inframundo. Ahora está claro para ti que hubo una especie de culto primitivo a algo. Este conocimiento podría ayudarte a descubrir la naturaleza de la entidad."
+				""
+				"Recolecta algo de la arena imbuida con alma, júntalas en la forma de "espina" de los grabados, y coloca tres de los cráneos marchitos sobre la estructura. Esto debería proporcionar energía para enfocar a través de los cráneos seccionados, invocando la fuerza oscura desde su escondite secreto para que puedas destruirla."
+			]
+			icon: "minecraft:wither_skeleton_skull"
+			id: "73D720BAF82FD8F4"
+			rewards: [{
+				id: "0DFB5EB7E838199B"
+				item: {
+					Count: 1
+					id: "minecraft:enchanted_book"
+					tag: {
+						StoredEnchantments: [{
+							id: "minecraft:fire_protection"
+							lvl: 4s
+						}]
+					}
+				}
+				type: "item"
+			}]
+			subtitle: "Ha sido inscrito en la propia piedra."
+			tasks: [
+				{
+					count: 4L
+					id: "2BD295EC39230DA0"
+					item: "minecraft:soul_sand"
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "368EA8B6D333CC89"
+					item: "minecraft:wither_skeleton_skull"
+					type: "item"
+				}
+			]
+			title: "Ensambla la Efigie."
+			x: -9.0d
+			y: -24.0d
+		}
+		{
+			dependencies: ["253C674B4CCFA857"]
+			description: [
+				"Una extensa torre se eleva sobre el dosel, austera y gris contra el verdor del Reino Crepuscular boscoso. Una luz mortecina ilumina las ramas circundantes con un brillo sobrenatural, en perfecta armonía con la atmósfera tenebrosa siempre presente en este Reino."
+				""
+				"Este es claramente un lugar de importancia para tu búsqueda. Algo aliado con la No-muerte acecha aquí, y a juzgar por el poder crudo que chispea en el aire, no es un representante débil del mal."
+				""
+				"Escala la torre, saquea sus secretos y riquezas, y destruye a su maestro."
+				""
+				"&o&7Pista: El Lic Lich del Crepúsculo tiene una fase inicial donde está protegido. Reflejar las perlas del fin que él y sus clones te lanzan romperá el escudo, moviéndote a una posición para simplemente golpear a la criatura hasta convertirla en fragmentos desmoronados de hueso, como has hecho con tantas otras monstruosidades esqueléticas."
+			]
+			icon: "twilightforest:lich_trophy"
+			id: "39767E42C2255EF1"
+			rewards: [
+				{
+					id: "2FCAD10412E8DDC7"
+					item: {
+						Count: 1
+						id: "tarotcards:the_tower"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "0E3B7EF88C5F6D3C"
+					item: {
+						Count: 1
+						id: "simplyswords:slumbering_lichblade"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "52E0EE7B31DA3135"
+					item: "skillcloaks:brown_sack"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "65231A54DD6D66DF"
+					table_id: 7386055547922529481L
+					type: "loot"
+				}
+				{
+					command: "/skills add @p AGILITY 1"
+					icon: "sophisticatedbackpacks:xp_pump_upgrade"
+					id: "6D87FC4A915DC180"
+					silent: true
+					title: "Nivel de Agilidad 1"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			subtitle: "Al menos un 20% más malvado."
+			tasks: [{
+				advancement: "twilightforest:progress_lich"
+				criterion: ""
+				id: "7E2E2C74FB7E119D"
+				title: "&bLich"
+				type: "advancement"
+			}]
+			title: "El Lich Crepuscular"
+			x: -18.0d
+			y: -21.25d
+		}
+		{
+			dependencies: ["1063FB9CAE038CF0"]
+			description: [
+				"Este mapa que has fabricado revela mucho del paisaje circundante. Hay algunas marcas extrañas en él, como una especie de indicador de que una estructura o entidad reside en una ubicación particular."
+				""
+				"¿Por qué no te acercas al que parece la cabeza de un reptil y ves de qué se trata?"
+			]
+			icon: "twilightforest:naga_trophy"
+			id: "253C674B4CCFA857"
+			rewards: [
+				{
+					command: "/skills add @p ATTACK 1"
+					elevate_perms: true
+					icon: "sophisticatedbackpacks:xp_pump_upgrade"
+					id: "5A657CF02E2016BA"
+					title: "Nivel de Ataque 1"
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/tellraw @p \"Watcher: Hmph, they certainly grow large here.  That tower in the distance, the energy there feels like...death.\""
+					elevate_perms: true
+					id: "3292BB13A516B5BD"
+					type: "command"
+				}
+				{
+					id: "2110665837A5B517"
+					item: {
+						Count: 1
+						id: "tiered:toolsmiths_hammer"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			subtitle: "¿Por qué siempre tienen que ser serpientes...?"
+			tasks: [{
+				advancement: "twilightforest:progress_naga"
+				criterion: ""
+				id: "32BE6415C619B5DC"
+				type: "advancement"
+			}]
+			title: "¡Una serpiente...gigantesca!?"
+			x: -16.285714285714285d
+			y: -18.976190476190474d
+		}
+		{
+			dependencies: ["39767E42C2255EF1"]
+			description: [
+				"En su mayor parte, este Reino Crepuscular es tranquilo y hermoso. Solo debes mirar más allá de los cadáveres corruptos de druidas muertos deambulando, y las serpientes gigantes, y las arañas, y los perros hambrientos, y los trasgos, y..."
+				""
+				"Y entonces encuentras esto. En las profundidades del laberinto bajo el pantano, has encontrado vacas-hombre, corriendo y haciendo ruidos, balanceando hachas increíblemente pesadas hacia ti. Pero esto supera a todo lo demás. Es un Mooshroom, como cualquier otro que encontrarías en las exóticas islas de hongos, pero sobre su sección frontal se encuentra el torso, la cabeza y los brazos de una de esas vacas-hombre."
+				""
+				"¿Quién siquiera hizo esto..."
+			]
+			icon: "twilightforest:minoshroom_trophy"
+			id: "227772223FA80C12"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4B70D6C5131298AB"
+					table_id: 7005991227151607963L
+					type: "loot"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5489055A82FF7796"
+					table_id: 3407043161375062910L
+					type: "loot"
+				}
+				{
+					id: "2E11CA88A1B98A1E"
+					item: {
+						Count: 1
+						id: "tiered:weaponsmiths_hammer"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			subtitle: "¡Bebo tu sopa! ¡LA BEBO TODA!"
+			tasks: [{
+				entity: "twilightforest:minoshroom"
+				id: "130019B552F91EBA"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Hongos y vacas-hombre."
+			x: -16.23809523809524d
+			y: -22.547619047619044d
+		}
+		{
+			dependencies: ["227772223FA80C12"]
+			description: [
+				"Uno debe preguntarse si esta historia en particular, sobre esta criatura en particular, es una constante universal."
+				""
+				"La amenaza polifacial de la mitología está presente aquí en el Reino Crepuscular. Mantente firme contra su aliento llameante, y sigue golpeando hasta que se quede sin cabezas. Intenta devolverle algunos de los explosivos retardados que escupe hacia ti, no querrás recibir el impacto de esos y puedes aprovechar la energía."
+				""
+				"&o&7[Pista: Derrota a la Hidra para desbloquear el acceso a El Inframundo, permitiéndote continuar la búsqueda para descubrir la fuente de No-muerte que aflige a Los Reinos.]"
+			]
+			icon: "twilightforest:hydra_trophy"
+			id: "50CD3585A0E31EAD"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "38E5B4ABF506A096"
+					table_id: 7005991227151607963L
+					type: "loot"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7321C9AECC9B4B7E"
+					table_id: 3407043161375062910L
+					type: "loot"
+				}
+				{
+					id: "4DED609FBA5FB52C"
+					item: "skillcloaks:ranging_cloak"
+					type: "item"
+				}
+				{
+					command: "/skills add @p DEFENSE 1"
+					elevate_perms: true
+					icon: "sophisticatedbackpacks:xp_pump_upgrade"
+					id: "46D16010BCEF582D"
+					title: "Habilidad de Defensa 1"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			subtitle: "Has escuchado una historia como esta antes."
+			tasks: [{
+				advancement: "twilightforest:progress_hydra"
+				criterion: ""
+				icon: "twilightforest:hydra_trophy"
+				id: "4B9CE4ADF0C2D572"
+				title: "derrota a la Hidra"
+				type: "advancement"
+			}]
+			title: "derrota a la Hidra"
+			x: -14.75d
+			y: -21.25d
+		}
+		{
+			dependencies: ["762C0381A3EC5E7E"]
+			description: [
+				"Esos mercaderes no exageraban cuando llamaron a este lugar mágico."
+				""
+				"Ahora que tienes cierta habilidad con las artes arcanas, veamos si podemos usar algunos de los materiales local para enfocar las energías del reino en una forma más compacta para registrar nuestros viajes aquí."
+				""
+				"Comencemos obteniendo una pluma de uno de los cuervos. Siempre han estado asociados con la memoria y la observación, quizás el foco pueda ser una pluma de algún tipo. Querrás usar el jugo de algunas de las bayas subterráneas brillantes, eso parece que llenará la necesidad de una tinta hecha de fuentes nativas, y el brillo natural de las bayas puede aumentarse con algo de polvo de piedra para que las imágenes en el mapa sean bonitas y brillantes. Deteriorar tu vista leyendo en un lugar tan sombrío simplemente no lo hará."
+			]
+			icon: "twilightforest:magic_map"
+			id: "1063FB9CAE038CF0"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "675CAF9C2755ECB0"
+				table_id: 3034821864176397678L
+				type: "random"
+			}]
+			subtitle: "¿Cuenta esto como artificio?"
+			tasks: [{
+				id: "6313C7AA686C81BA"
+				item: "twilightforest:magic_map"
+				type: "item"
+			}]
+			title: "Mapa Mágico"
+			x: -14.0d
+			y: -19.0d
+		}
+		{
+			dependencies: ["03E28F1CA713BA8E"]
+			description: [
+				"En las profundidades más recónditas bajo imponentes montañas, yacen secretos ancestrales por descubrir."
+				""
+				"Buscar en estas Ruinas Antiguas con cautela, pues plantas extrañas aúllan en la oscuridad, e invocan un horror sin ojos para defender la santidad de los antiguos lugares. Su range es impredecible."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			id: "7C085F42A1DBCE75"
+			rewards: [
+				{
+					id: "524005E4E4A68290"
+					item: {
+						Count: 1
+						id: "tarotcards:the_moon"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					command: "/skills add @p AGILITY 1"
+					elevate_perms: true
+					icon: "sophisticatedbackpacks:xp_pump_upgrade"
+					id: "6F446513B4BD37B7"
+					title: "Nivel de Destreza 1"
+					type: "command"
+				}
+				{
+					id: "04CBBF57B41AEF9D"
+					item: {
+						Count: 1
+						id: "runes_of_power:stealth_rune"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			subtitle: "¡Transgresores, cuidad!"
+			tasks: [{
+				entity: "minecraft:warden"
+				id: "22754D644B5E9BEE"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Ecos del Pasado"
+			x: -11.25d
+			y: -22.5d
+		}
+		{
+			dependencies: ["03E28F1CA713BA8E"]
+			description: [
+				"Ruinas inundadas marcan los lugares de naciones abandonadas hace mucho tiempo cuando el mundo cambió. Cosas Primigenias han reclamado estos monólitos empapados como propios y los más antiguos de esas cosas gobiernan sobre sus parientes menores y traen destrucción a todas las criaturas naturales que se acercan demasiado."
+				""
+				"560&c PV"
+			]
+			hide_dependency_lines: true
+			hide_details_until_startable: true
+			hide_until_deps_complete: true
+			id: "72C78CD76ADD286C"
+			rewards: [{
+				id: "68C95AE5FDF4B3B7"
+				item: {
+					Count: 1
+					id: "runes_of_power:water_rune"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.25d
+			subtitle: "...ese océano no está en silencio."
+			tasks: [{
+				entity: "minecraft:elder_guardian"
+				id: "6B5E6B1A5B50F900"
+				type: "kill"
+				value: 1L
+			}]
+			title: "En las Profundidades"
+			x: -10.642857142857139d
+			y: -24.375d
+		}
+		{
+			description: [
+				"Durante tus viajes por los reinos, te encontrarás y derrotarás a seres poderosos. Cada uno de ellos representa una fuerza o concepto, y poseen una insignia que puede ser reclamada."
+				""
+				"Esta baraja puede mantener las cartas organizadas y convenientemente accesibles para ti, útil ya que los tokens potencian tus propias habilidades mientras los llevas."
+				""
+				"&o&7[Pista: La baraja se puede crear si pierdes la que obtienes como recompensa aquí. Las cartas de Replace se pueden comprar al Mercader a un gran costo.]"
+			]
+			id: "4358E6E658667604"
+			rewards: [{
+				id: "59925C0B25F12C94"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							Items: [ ]
+							Size: 22
+						}
+					}
+					id: "tarotcards:tarot_deck"
+				}
+				type: "item"
+			}]
+			shape: "heart"
+			subtitle: "Apostando por una Fortuna diferente."
+			tasks: [{
+				id: "499F1A0C60AC6489"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "tarotcards:tarot_cards"
+					}
+				}
+				title: "Cualquier #tarotcards:tarot_cards"
+				type: "item"
+			}]
+			title: "El Tarot"
+			x: -11.5d
+			y: -21.0d
+		}
+		{
+			dependencies: ["1E71B57AD2BD8F84"]
+			description: ["Deambulando en este más horripilante de balnearios, tropiezas con un monumento a las energías de la No-Vida, construido de piedra oscura y obsidiana y poseído de un aura odiosa y terrible."]
+			id: "417E5A2B1F7EC494"
+			rewards: [
+				{
+					id: "228D01E9B1D03E77"
+					item: {
+						Count: 1
+						id: "born_in_chaos_v1:charmof_power"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3D19D5561C05E85A"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "Necios entrometiéndose con fuerzas que no pueden comprender... otra vez."
+			tasks: [{
+				advancement: "eeeabsmobs:eeeabsmobs/bloody_altar"
+				criterion: ""
+				id: "6EA24143F1A6551F"
+				type: "advancement"
+			}]
+			title: "Servicio Impío"
+			x: -1.8d
+			y: -19.0d
+		}
+		{
+			dependencies: ["417E5A2B1F7EC494"]
+			description: [
+				"Asistiendo a este montículo de horrores, una figura encapuchada, encarnando los clichés más simples del mal, se cierne sobre el cadáver recién excavado de un Piglin bruto."
+				""
+				"Claramente lo suficientemente potente para combatir el poderío militar de los Piglin, y ciertamente aliado con las fuerzas oscuras que estás rastreando y eliminando, sabes cuál debe ser tu próxima parada en el camino a la conquista."
+				""
+				"Derriba a este súplicante de dolor y destruye su repugnante altar."
+			]
+			id: "0A1377FFF7BFA159"
+			rewards: [
+				{
+					id: "47D4247049B736A2"
+					item: {
+						Count: 1
+						id: "simplyswords:watching_warglaive"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "07492FDD413E1DB6"
+					item: {
+						Count: 1
+						id: "tiered:weaponsmiths_hammer"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			subtitle: "Promueve esta entidad a cliente."
+			tasks: [{
+				advancement: "eeeabsmobs:eeeabsmobs/kill_corpse_warlock"
+				criterion: ""
+				id: "5B56EE566339DD67"
+				type: "advancement"
+			}]
+			title: "Diáconos de la Muerte."
+			x: -0.25d
+			y: -21.25d
+		}
+		{
+			description: [
+				"Ocasionalmente, al explorar cuevas, encuentras lugares donde la piedra fue trabajada por manos mortales, en lugar de la naturaleza."
+				""
+				"En una reciente aventura de exploración de cuevas, has encontrado más que simples rastros o mampostería, ¡has descubierto un antiguo cementerio!"
+			]
+			id: "3726B48B8154C0E2"
+			rewards: [{
+				id: "040FAB590468BFD8"
+				type: "xp"
+				xp: 100
+			}]
+			size: 1.0d
+			subtitle: "Trae una Luz."
+			tasks: [{
+				advancement: "legendary_monsters:locate_abandoned_crypt"
+				criterion: ""
+				icon: {
+					Count: 1
+					id: "legendary_monsters:soul_great_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "1AE244514A87C38F"
+				title: "&dLocaliza el Dominio del Paladín Poseído."
+				type: "advancement"
+			}]
+			title: "Criptas Tenebrosas"
+			x: -15.5d
+			y: -11.0d
+		}
+		{
+			dependencies: ["3EFC8FA95CF2F214"]
+			description: [
+				"Las figuras blindadas de menor rango son agresivas hasta el extremo, pero al encontrar la figura blindada mayor y el aura de malicia y corrupción que la rodea, crees que podrían estar allí para disuadir a los visitantes por muy buenas razones. Perturbar a esta gigantesca figura blindada desencadena un ataque inmediato."
+				" "
+				"&o&7[Pista: Tiene ataque aturdidor y segunda fase.]"
+			]
+			id: "26E0987409A57C69"
+			rewards: [
+				{
+					id: "6F1C315BAC682401"
+					item: {
+						Count: 1
+						id: "tarotcards:judgement"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "6ED0D9C2FD392B53"
+					item: {
+						Count: 1
+						id: "simplyswords:tainted_relic"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "543A126531C05BAF"
+					item: "skillcloaks:red_sack"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6726E6CE14D83DDA"
+					table_id: 3407043161375062910L
+					type: "loot"
+				}
+				{
+					id: "7F388FB4BCD59FEB"
+					item: {
+						Count: 1
+						id: "tiered:armorers_hammer"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			subtitle: "Es solo una manera Elegante de decir Caballero."
+			tasks: [{
+				advancement: "legendary_monsters:defeat_posessed_paladin"
+				criterion: ""
+				icon: {
+					Count: 1
+					id: "legendary_monsters:soul_great_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "0F04C9003469657B"
+				title: "&cGolpeo al Paladín!"
+				type: "advancement"
+			}]
+			title: "Un Caballero Impío"
+			x: -18.0d
+			y: -11.25d
+		}
+		{
+			dependencies: ["021CC4F96CCBD2D2"]
+			description: ["En la cima del ventoso Templo, yace un constructo de nubes y tormentas esperando para asaltarte. ¡Tan pronto como pises su arena, la batalla comenzará!"]
+			id: "2963AFAA7F069718"
+			rewards: [
+				{
+					id: "0C18282001E15C13"
+					item: {
+						Count: 1
+						id: "tarotcards:wheel_of_fortune"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "458DC816B84E0A95"
+					item: {
+						Count: 1
+						id: "simplyswords:enigma"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6C77C784F8E01DF3"
+					item: "skillcloaks:brown_sack"
+					type: "item"
+				}
+				{
+					id: "09501BB62DDEA1B3"
+					item: {
+						Count: 1
+						id: "tiered:weaponsmiths_hammer"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "¡Escuadra de vendavales! Ahahaha, oh...perdón."
+			tasks: [{
+				advancement: "legendary_monsters:defeat_cloud_golem"
+				criterion: ""
+				id: "73F78C884B1988FA"
+				title: "Destruye al Gólem Nube."
+				type: "advancement"
+			}]
+			title: "Diez Gólem Nube."
+			x: -3.0d
+			y: -12.75d
+		}
+		{
+			dependencies: ["0D4F3D0841A7EB9C"]
+			description: [
+				"Hasta ahora, ni monjes ni bestias esponjosas. Muy decepcionante."
+				""
+				"La buena noticia es que los elementales de viento furiosos que te atacan pueden ser derrotados. Derrriba a algunos elementales y calma un poco los vientos de esta zona."
+			]
+			id: "021CC4F96CCBD2D2"
+			rewards: [{
+				id: "6436B8399C388186"
+				item: {
+					Count: 1
+					id: "legendary_monsters:atmospheric_boots"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			shape: "gear"
+			subtitle: "El mal tiempo siempre parece peor a través de una ventana."
+			tasks: [{
+				entity: "legendary_monsters:hovering_hurricane"
+				icon: "legendary_monsters:hovering_hurricane_spawn_egg"
+				id: "0750046F2EE91F4D"
+				type: "kill"
+				value: 4L
+			}]
+			title: "Constructos Elementales"
+			x: -2.0d
+			y: -11.0d
+		}
+		{
+			description: ["Por el aspecto de este lugar, crees que podría haber sabios monjes ancianos aquí arriba con quienes hablar, o una gran y esponjosa bestia descansando que puedas hacer tu amigo."]
+			icon: "supplementaries:wind_vane"
+			id: "0D4F3D0841A7EB9C"
+			rewards: [{
+				id: "53AFE4355AD8BD4B"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "La cantidad de Domadores de Aire aquí es la misma que había en aquel otro lugar..."
+			tasks: [{
+				icon: "supplementaries:wind_vane"
+				id: "797F8E31352D0AFE"
+				structure: "legendary_monsters:cloudy_temple"
+				type: "structure"
+			}]
+			title: "Templo del Viento"
+			x: -4.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["3726B48B8154C0E2"]
+			description: ["Al entrar en la cripta que has descubierto, te enfrentas inmediatamente a silenciosas figuras blindadas que parecen muy interesadas en impedir que investigues más a fondo."]
+			id: "3EFC8FA95CF2F214"
+			rewards: [
+				{
+					id: "61BD040478594B40"
+					item: "legendary_monsters:guard_summoner"
+					type: "item"
+				}
+				{
+					id: "37ECD5B40A181AC3"
+					item: "legendary_monsters:knight_summoner"
+					type: "item"
+				}
+			]
+			subtitle: "¿Qué Protegen Exactamente?"
+			tasks: [{
+				entity: "legendary_monsters:haunted_knight"
+				icon: "legendary_monsters:deactivated_guard_summoner"
+				id: "1472FDAFBE921740"
+				type: "kill"
+				value: 5L
+			}]
+			title: "Compañía Blindada"
+			x: -15.5d
+			y: -12.5d
+		}
+		{
+			dependencies: ["7B56B7393B067482"]
+			description: ["La amenaza no-muerta tiene oposición aquí en las tierras baldías. Un pueblo porcino habita estructuras masivas de piedra negra y oro, antiguos baluartes erigidos en desafío al dominio de la no-muerte sobre este lugar. Quizás encuentres objetos útiles aquí, algo que te fortalezca en tu conflicto con aquello que está desgarrando almas del Reino Envuelto para utilizarlas en sus insidiosos planes."]
+			hide_details_until_startable: true
+			hide_until_deps_complete: true
+			icon: "born_in_chaos_v1:spawn_structures_lookout_tower"
+			id: "5502DBA533CAD250"
+			subtitle: "Extraño descubrir que no eres el primero."
+			tasks: [{
+				id: "126A11824F7CA855"
+				secret: true
+				structure: "#minecraft:bastion_remnant"
+				type: "structure"
+			}]
+			title: "La Oposición"
+			x: -7.0d
+			y: -22.5d
+		}
+		{
+			dependencies: ["5502DBA533CAD250"]
+			description: [
+				"Hay 'gente' habitando estas antiguas ruinas, criaturas antropomorfizadas con aspecto de cerdo. De hecho, los fragmentos de información que puedes encontrar indican que se llaman 'Piglin'. Todos ellos, sin embargo, son agresivos. Algunos más que otros."
+				""
+				"Los Piglin más, uh...normales, son fácilmente engañados para creer que estás aliado con ellos aprovechando su muy obvia obsesión con el oro. Llevar una armadura dorada, aunque sea muy poco práctica, los convencerá de que no eres ninguna amenaza para su gente. También has descubierto que dejar caer accidentalmente algunas barras de oro en el suelo cerca de ellos hace que las persigan, las recojan y, accidentalmente, dejen caer algo que llevaban para que lo recojas."
+				""
+				"Supongo que esto cuenta técnicamente como un trueque..."
+			]
+			hide_details_until_startable: true
+			hide_until_deps_complete: true
+			id: "2F45D1A5583A27CF"
+			subtitle: "Al menos el nombre tiene sentido…"
+			tasks: [{
+				advancement: "minecraft:nether/distract_piglin"
+				criterion: ""
+				id: "2872004FA270B385"
+				type: "advancement"
+			}]
+			title: "Habitantes Extraños"
+			x: -7.5d
+			y: -24.37d
+		}
+		{
+			dependencies: ["2CD695FAF1E809AE"]
+			description: [
+				"Tu batalla no fue particularmente épica. Más bien, una frenética lucha por romper la forma física de esta criatura y dispersar sus energías en el vacío, o quizás en el Reino Envuelto."
+				""
+				"Tus esfuerzos no han producido los resultados esperados. La palpable malicia y el terror aún están presentes, y un breve salto de vuelta a tu Reino natal muestra que la amenaza de No-muerte sigue siendo muy real. Recibiste algunos tokens potentes al derribar a la criatura, uno de los cuales es una estrella de cuatro puntas que posee una energía bruta increíble."
+				""
+				"El ritual de invocación funcionó una vez, quizás pueda repetirse. Ahora que tienes el beneficio del conocimiento previo, y puedes invocarlo directamente a la ubicación donde se realiza el ritual, quizás también puedas idear algún tipo de plan o material para contener a la bestia para que no cause tanta destrucción desenfrenada. Varias 'Estrellas del Nether' podrían resultar útiles..."
+			]
+			hide_details_until_startable: true
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			id: "65F29B8AC3D4CB29"
+			rewards: [{
+				command: "/skills add @p MAGIC 1"
+				icon: "sophisticatedbackpacks:xp_pump_upgrade"
+				id: "6828A30B2A0D1ACA"
+				title: "Nivel de Magia 1"
+				type: "command"
+			}]
+			subtitle: "¿Toque de difuntos? ¿O quizás una campana de advertencia?"
+			tasks: [{
+				id: "5E5F7D6608563E5C"
+				title: "Descubrimiento Desafortunado."
+				type: "checkmark"
+			}]
+			x: -9.0d
+			y: -27.0d
+		}
+	]
+	title: "&aActo I - &7&oPasadizo de los Ritos"
+}

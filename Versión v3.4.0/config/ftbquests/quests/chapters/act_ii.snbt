@@ -1,0 +1,1341 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "act_ii"
+	group: "2082B1037B9195D1"
+	hide_quest_until_deps_complete: true
+	icon: {
+		Count: 1
+		id: "irons_spellbooks:scroll"
+		tag: {
+			ISB_Spells: {
+				data: [{
+					id: "irons_spellbooks:portal"
+					index: 0
+					level: 1
+					locked: 1b
+				}]
+				maxSpells: 1
+				mustEquip: 0b
+				spellWheel: 0b
+			}
+		}
+	}
+	id: "2152F01E9F8411B8"
+	images: [{
+		alpha: 125
+		height: 20.0d
+		image: "loe:textures/other/dragon.png"
+		rotation: 0.0d
+		width: 29.978586723768736d
+		x: -0.5d
+		y: 1.0d
+	}]
+	order_index: 1
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["50CD3585A0E31EAD"]
+			description: [
+				"Después de la batalla con la Hidra demostró que podías soportar el calor, te aventuraste a investigar el Nether, pero tu Mapa Mágico aún tiene algunas imágenes que merecen ser investigadas."
+				""
+				"Tu primera parada es ese bosque increíblemente denso que rodea una torre de altura imposible. Cerca del borde del bosque, te encuentras observando unas zanjas estabilizadas con ladrillos y una especie de barrera que impide la exploración o la entrada, junto con un pedestal con extraños grabados. Después de colocar uno de los trofeos que tomaste de una de las otras entidades superiores sobre el pedestal, el dominio subterráneo de los goblins se abre y puedes proceder a entrar."
+				""
+				"Si es algo parecido al resto de los lugares que has visto marcados en el Mapa de Magia, aquí hay otro guardián de algún tipo para que lo desafíes."
+			]
+			icon: "twilightforest:knight_phantom_trophy"
+			id: "4E61F5225879DB6B"
+			rewards: [
+				{
+					id: "02996AB4335858D4"
+					item: {
+						Count: 1
+						id: "tarotcards:the_lovers"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "7A526F409B200524"
+					item: {
+						Count: 1
+						id: "simplyswords:caelestis"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0C7411267B6D4A53"
+					item: "skillcloaks:blue_sack"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4428A55BD946BD20"
+					table_id: 7386055547922529481L
+					type: "loot"
+				}
+			]
+			subtitle: "Si son un producto de mi imaginación, ¿por qué duele cuando me golpean?"
+			tasks: [{
+				advancement: "twilightforest:progress_knights"
+				criterion: ""
+				id: "21F410EF71973B46"
+				title: "Derrota al Caballero."
+				type: "advancement"
+			}]
+			title: "Guardiánes de la Cripta"
+			x: -5.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["4E61F5225879DB6B"]
+			description: [
+				"Esos guardianes sepulcrales sostenían una barrera alrededor de la parte más interior de este bosque sombrío. Ahora que puedes acercarte lo suficiente, puedes ver Ghasts flotando alrededor de la torre como enormes, molestos, globos chillones que escupen bolas de fuego. Estos son nuevos, sin embargo, tienen marcas rojas y parecen estar más restringidos en sus movimientos."
+				""
+				"La parte superior de la torre está cubierta de netherrack y llamas, y hay extrañas máquinas alimentadas por redstone. Pequeñas versiones de los Ghasts con detalles rojos flotan alrededor de estas máquinas, y parecen ser absorbidos por ellas... quizás puedas encontrar una forma de hacer que la máquina atraiga a ese Ghast gigante con los tentáculos más retorcidos..."
+			]
+			icon: "twilightforest:ur_ghast_trophy"
+			id: "50EEFEE9BAD96BF7"
+			rewards: [
+				{
+					id: "1A6109C13E24BFDB"
+					item: {
+						Count: 1
+						id: "tarotcards:the_hierophant"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "5080289CE20838A0"
+					item: {
+						Count: 1
+						id: "simplyswords:magiscythe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1470FB07CEEAC533"
+					item: "skillcloaks:green_sack"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "51E5ACBB3B57427B"
+					table_id: 7386055547922529481L
+					type: "loot"
+				}
+				{
+					count: 2
+					id: "0BCE58D8252960E3"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+			]
+			subtitle: "¿Y por qué sus tentáculos son tan extraños?"
+			tasks: [{
+				advancement: "twilightforest:progress_ur_ghast"
+				criterion: ""
+				id: "003636FED3B942D2"
+				title: "Lágrimas de Fuego"
+				type: "advancement"
+			}]
+			title: "¿Cómo llegó esto aquí?"
+			x: -8.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["50EEFEE9BAD96BF7"]
+			description: [
+				"Solo quedan algunos puntos de interés más marcados en el mapa con rostros por explorar. Parecen estar en lugares fríos, y el siguiente parece una gran boca enfurecida llena de dientes, con cuernos o cabello que lo rodean, es difícil distinguirlo."
+				""
+				"Incluso una vez que entres en la cueva de la bestia, realmente no podrás decir si esas cosas azules en su rostro son cuernos o no. Parece que no tendrás la oportunidad de preguntar, ¡es una criatura salvaje y en cuanto te huela en su hogar, la pelea comienza!"
+			]
+			id: "6CF0DCCD55EFCA3F"
+			rewards: [
+				{
+					id: "62093FC1A4B5D0AF"
+					item: {
+						Count: 1
+						id: "tarotcards:the_fool"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "0320D1FAF3DE1E12"
+					item: {
+						Count: 1
+						id: "simplyswords:frostfall"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "77D23A4FD3874834"
+					item: "skillcloaks:red_sack"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1768D9D9C6719488"
+					table_id: 7386055547922529481L
+					type: "loot"
+				}
+				{
+					count: 2
+					id: "30F5DAC0A5B788C3"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+			]
+			subtitle: "Grande y fuerte guiando a pequeño y débil."
+			tasks: [{
+				advancement: "twilightforest:progress_yeti"
+				criterion: ""
+				icon: "twilightforest:alpha_yeti_trophy"
+				id: "7262A743A73E7292"
+				title: "&bYeti"
+				type: "advancement"
+			}]
+			title: "Hombre de Nieve Furioso"
+			x: -10.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["6CF0DCCD55EFCA3F"]
+			description: [
+				"Limpiar está el libro de reglas para los malos en esta realidad. Esta es la cuarta torre que has tenido que escalar para enfrentarte a alguna variedad de megalómano o psicópata. Al menos esta se ve bien..."
+				""
+				"El ascenso a las cámaras más elevadas revela a la Reina de Nieve, y ninguna indicación de quién es ni qué pretende hacer, pero no está contenta de que estés interrumpiendo sus inescrutables planes..."
+			]
+			id: "26D6D5B168A2A967"
+			rewards: [
+				{
+					id: "45AE959DFCD50CC2"
+					item: {
+						Count: 1
+						id: "tarotcards:the_high_priestess"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "746333C070099204"
+					item: {
+						Count: 1
+						id: "simplyswords:livyatan"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7DD924FFF25988AC"
+					item: "skillcloaks:red_sack"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5956ED4683B3C247"
+					table_id: 7386055547922529481L
+					type: "loot"
+				}
+				{
+					auto: "invisible"
+					command: "/tellraw @p \"Watcher: She feels...familiar, but I do not know her.  She must be like the rest of us; corrupted, or perhaps a failure\""
+					elevate_perms: true
+					id: "0BC1BCFE309F12F5"
+					title: "Familiaridad"
+					type: "command"
+				}
+				{
+					count: 2
+					id: "4C8AF945722FE136"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "Parece que las torres son obligatorias para los adversarios."
+			tasks: [{
+				advancement: "twilightforest:progress_glacier"
+				criterion: ""
+				id: "1611251A97246326"
+				title: "&bReina de las Nieves"
+				type: "advancement"
+			}]
+			title: "¡Derrota a la Reina &b!"
+			x: -12.75d
+			y: -0.75d
+		}
+		{
+			dependencies: ["0A1377FFF7BFA159"]
+			description: [
+				"Derrotar al Guantelete en aquella arena ardiente despertó algo, una compulsión a regresar a un nullscape interminable que te resulta extrañamente familiar."
+				""
+				"Has escuchado que existen fortalezas ancestrales donde los practicantes de magias prohibidas podrían desgarrar la realidad para permitir el viaje más allá de los confines del tiempo y el espacio, para ver el End de todas las cosas."
+			]
+			id: "0122BCF8254117F0"
+			rewards: [{
+				auto: "invisible"
+				command: "/tellraw @p \"Watcher: The creature circling above is the Guardian of the Void Realm.  If you wish to explore the Final Infinity, you will need to kill it.\""
+				elevate_perms: true
+				id: "04C3BD4E102A2F9B"
+				type: "command"
+			}]
+			subtitle: "Isla encantadora…sería una lástima si una horda de jugadores la devastara sin razón."
+			tasks: [{
+				dimension: "minecraft:the_end"
+				id: "2ADEF039935CA0E3"
+				title: "Visita &dEl Fin"
+				type: "dimension"
+			}]
+			x: 7.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["0122BCF8254117F0"]
+			description: [
+				"Creo que quizás El Vigilante, John, quiso decir algo como \"...si planeas sobrevivir más que un par de minutos aquí, necesitas matarlo.\""
+				""
+				"Una cosa es ciertamente constante sobre los monstruos destinados a proteger cosas y lugares en esta realidad: son muy entusiastas al cumplir con sus deberes."
+			]
+			id: "24E5A58734EE7998"
+			rewards: [
+				{
+					id: "6D9488C573DF8B1E"
+					item: {
+						Count: 1
+						id: "runes_of_power:teleport_rune"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "/tellraw @p \"Watcher: Another step taken towards building your lasting legend.  Not many can face the raw power inherent in the denizens of the Void Realm.\""
+					elevate_perms: true
+					id: "763C4839DB27F8E3"
+					type: "command"
+				}
+			]
+			subtitle: "Sabes lo que debes hacer."
+			tasks: [
+				{
+					entity: "minecraft:ender_dragon"
+					id: "39A25CF31BC13B2C"
+					title: "Derrota al Enderdragón &d."
+					type: "kill"
+					value: 1L
+				}
+				{
+					advancement: "minecraft:end/kill_dragon"
+					criterion: ""
+					id: "72741D23D6644D7C"
+					type: "advancement"
+				}
+			]
+			x: 8.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["24E5A58734EE7998"]
+			description: ["Los endermen parecen ser capaces de colarse por estas pequeñas aberturas para ir a otros lugares. Lanza una de sus perlas para ver si la magia de teletransportación latente te permitirá entrar en la distorsión y viajar a otro sitio."]
+			hide_dependency_lines: false
+			id: "4A3268DF4B2271B2"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "630B27AC251FA1A7"
+					table_id: 2614350496967698251L
+					type: "loot"
+				}
+				{
+					id: "34CBDCD2A8D288B1"
+					type: "xp"
+					xp: 10
+				}
+			]
+			subtitle: "Si este lugar siguiera reglas sensatas, esto serían algo parecido a agujeros de gusano."
+			tasks: [{
+				advancement: "minecraft:end/enter_end_gateway"
+				criterion: ""
+				icon: "minecraft:ender_pearl"
+				id: "049710363D418D9E"
+				type: "advancement"
+			}]
+			title: "Portales Diminutos"
+			x: 5.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["4A3268DF4B2271B2"]
+			description: [
+				"El resto de la Arena de Obsidilita &cno puede ser entrado, así que, en cambio, dirígete al techo. Allí, encontrarás el &dAltar de Obsidiana&r. Cuando se añada un &aOjo de ender&r, la Obsidilita aparecerá, que parece un &emonolito&r."
+				""
+				"5.000&cHP"
+			]
+			id: "7156DB4F67422F8A"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "70C5AD41802B43C1"
+					table_id: 3407043161375062910L
+					type: "loot"
+				}
+				{
+					command: "/skills add @p MINING 3"
+					elevate_perms: true
+					icon: "sophisticatedbackpacks:xp_pump_upgrade"
+					id: "05B5F2145E2606BA"
+					title: "4 Niveles de Minería"
+					type: "command"
+				}
+			]
+			shape: "gear"
+			subtitle: "¡Cuidado con la torre!"
+			tasks: [{
+				advancement: "bosses_of_mass_destruction:end/obsidilith_defeat"
+				criterion: ""
+				id: "51F8B736360F11AE"
+				type: "advancement"
+			}]
+			x: 8.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["72C78CD76ADD286C"]
+			description: [
+				"Aquí, en el mar helado, te has topado con un barco bloqueada en icebergs. Tu travesía hacia las regiones heladas persiguiendo al Lich Nocturno te ha hecho sentir que la escarcha podría estar guardando más secretos."
+				""
+				"Toma un sorbo de ese chocolate caliente y teletransporta un poco, esto no será un viaje cómodo."
+			]
+			icon: "enigmaticlegacy:animal_guidebook"
+			id: "38427A4B44D5A437"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/tellraw @p \"Watcher: Ahhh, Cornelia.  She came here around the same time I did.\""
+					elevate_perms: true
+					id: "233AEB9404FA7460"
+					type: "command"
+				}
+				{
+					count: 3
+					id: "021048A2FAEADEF4"
+					item: "farmersdelight:hot_cocoa"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7B47852CFCC4281A"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			subtitle: "Puede que necesites algo más que Chocolate Caliente para superar esto."
+			tasks: [{
+				icon: "aquamirae:ship_graveyard_echo"
+				id: "2CBF8971C8DC36A6"
+				structure: "aquamirae:ship"
+				type: "structure"
+			}]
+			title: "Un Naufragio Congelado."
+			x: -3.75d
+			y: 3.0d
+		}
+		{
+			dependencies: ["38427A4B44D5A437"]
+			description: [
+				"Uno de los saqueadores en el barco portaba un cuerno de Caracol, permaneciendo cerca de un libro de bitácora en los aposentos del Capitán."
+				""
+				"Parece que el Capitán ha estado buceando y buscando en el lecho marino cercano algo. La última entrada del diario dice que ha estado fuera por más de un día en el último viaje. Eso no es un buen presagio, señor. Los trajes de buceo generalmente solo tienen suficiente aire para una o dos horas. Desafortunadamente, esa entrada del diario no está fechada, así que no hay forma de saber cuánto tiempo ha estado fuera el Capitán."
+				""
+				"Me pregunto si esta es la misma Cornelia de la que habló John..."
+			]
+			id: "2D5D265C1DCB9ECC"
+			rewards: [
+				{
+					id: "1D07A9796EE2AAAA"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 2
+					id: "494456A4F81305A4"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			subtitle: "Estoy seguro de que no visten apropiadamente para este tipo de existencia."
+			tasks: [{
+				entity: "minecraft:vindicator"
+				id: "61CBE15E9517FE05"
+				title: "&bPrimer Oficial asesino"
+				type: "kill"
+				value: 1L
+			}]
+			title: "¡Saqueadores!?"
+			x: -5.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["2D5D265C1DCB9ECC"]
+			description: [
+				"Soplar en la caracola cubierta de escarcha produce un lamento profundo, ligeramente distorsionado por algo de otro mundo."
+				""
+				"Un momento pasa y sientes ese pulso demasiado familiar, algo corrompido por la No-muerte se acerca."
+				""
+				"Cualquiera que sea, lo mejor es prepararse para una pelea. Siento que va a estar aquí pronto..."
+			]
+			id: "4563F28F4FCC010A"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/tellraw @p \"Watcher: I had wondered where she went.  The depths were not kind to her.\""
+					elevate_perms: true
+					id: "292B9D332E2B91EF"
+					type: "command"
+				}
+				{
+					id: "1943932FE0968BFA"
+					item: {
+						Count: 1
+						id: "tarotcards:the_empress"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "78C21C65D22FF9AD"
+					item: {
+						Count: 1
+						id: "simplyswords:icewhisper"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7C6500053E10B4BE"
+					item: "skillcloaks:green_sack"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5540B4966F61232E"
+					table_id: 7386055547922529481L
+					type: "loot"
+				}
+				{
+					count: 2
+					id: "55ADF686160120EA"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			subtitle: "Sopla en la caracola, quizás ella lo escuche."
+			tasks: [
+				{
+					id: "71DA56CD27DD49A3"
+					item: "aquamirae:shell_horn"
+					type: "item"
+				}
+				{
+					entity: "aquamirae:captain_cornelia"
+					icon: {
+						Count: 1
+						id: "aquamirae:three_bolt_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "00D994EE45172A38"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "El Caracol de la Capitana Cornelia"
+			x: -7.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["4563F28F4FCC010A"]
+			description: [
+				"El Capitán es un fantasma y hay varios barcos aquí con tripulaciones completamente diferentes. Toda la situación huele a pescado no-muerto."
+				""
+				"¿Es esto lo que John quiso decir cuando dijo que llegaron aquí al mismo tiempo? ¿Son como yo, traídos aquí por El Que Está Sobre Todos para conquistar y gobernar y ser... probados? ¿Son los equipos adicionales el resultado de algún tipo de extraño poder duplicando cosas, o Cornelia simplemente contrató a un montón de saqueadores para ayudar a buscar el lecho marino?"
+				""
+				"Quizás invocarla de nuevo con una caracola de los otros barcos que encontraste desbloqueará otra pieza del rompecabezas, o quizás proporcione una pista sobre lo que ella estaba buscando en las profundidades de los mares helados."
+			]
+			icon: {
+				Count: 1
+				id: "aquamirae:three_bolt_helmet"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "0DABBFEC68034353"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					icon: {
+						Count: 1
+						id: "sophisticatedbackpacks:diamond_backpack"
+						tag: {
+							contentsUuid: [I;
+								-1035260071
+								1123041576
+								-2065562705
+								517096816
+							]
+							inventorySlots: 108
+							renderInfo: {
+								upgradeItems: [
+									{
+										Count: 1b
+										id: "minecraft:air"
+										tag: {
+											Charged: 0b
+										}
+									}
+									{
+										Count: 1b
+										id: "minecraft:air"
+										tag: {
+											Charged: 0b
+										}
+									}
+									{
+										Count: 1b
+										id: "minecraft:air"
+										tag: {
+											Charged: 0b
+										}
+									}
+									{
+										Count: 1b
+										id: "minecraft:air"
+										tag: {
+											Charged: 0b
+										}
+									}
+									{
+										Count: 1b
+										id: "minecraft:air"
+										tag: {
+											Charged: 0b
+										}
+									}
+								]
+							}
+							upgradeSlots: 5
+						}
+					}
+					id: "03A0FE828CBBE1F3"
+					title: "Botín de Aquamirae"
+					type: "loot"
+				}
+				{
+					count: 2
+					id: "02108638434293D3"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			subtitle: "Hazlo de nuevo."
+			tasks: [{
+				entity: "aquamirae:captain_cornelia"
+				icon: {
+					Count: 1
+					id: "aquamirae:three_bolt_helmet"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "0A2229F86EAAA0D6"
+				title: "Derrota al &dCapitán &7Dosveces."
+				type: "kill"
+				value: 1L
+			}]
+			title: "Ella sigue viniendo..."
+			x: -10.625d
+			y: 8.125d
+		}
+		{
+			dependencies: ["0DABBFEC68034353"]
+			description: [
+				"Cornelia tenía esta llave consigo, hecha de un material espeluznante, un coral de hielo, congelado pero aún vivo. Vibra con poder, y sientes vibraciones resonantes a veces cuando viajas sobre los témpanos de hielo."
+				""
+				"Quizás puedas usar el equipo de buceo que recuperaste de ella para explorar uno de esos lugares; debe haber una cerradura en algún sitio que esta llave abra."
+			]
+			id: "3DC74CF3ED85FC55"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "08AACB9DEEB7E310"
+					table_id: 2614350496967698251L
+					type: "loot"
+				}
+				{
+					count: 2
+					id: "7214E7B74084B036"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 0.75d
+			subtitle: "\"...más antiguo que las montañas, y cargado con los recuerdos y los sueños del Tiempo.\" - Lovecraft"
+			tasks: [{
+				id: "49E33C54B6BC3E4E"
+				item: "aquamirae:frozen_key"
+				type: "item"
+			}]
+			x: -12.375d
+			y: 6.75d
+		}
+		{
+			dependencies: ["4CE4BF5B16C18EF4"]
+			description: ["La mayoría llamaría a una abominación segmentada como esta muy irreal. Ciertamente no es lo peor que has visto, pero podría ser lo más extraño. Después de esto, probablemente pocas cosas podrían ofrecerte un verdadero desafío."]
+			id: "4A83C09A487BE37A"
+			rewards: [
+				{
+					id: "18CD2B6A16CC974F"
+					item: {
+						Count: 1
+						id: "tarotcards:the_star"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "33AA09335305E13A"
+					item: {
+						Count: 1
+						id: "simplyswords:stars_edge"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1BCBC044ED134E51"
+					item: "skillcloaks:brown_sack"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "09F5B3050D584490"
+					table_id: 7386055547922529481L
+					type: "loot"
+				}
+				{
+					command: "/skills add @p AGILITY 1"
+					elevate_perms: true
+					icon: "sophisticatedbackpacks:xp_pump_upgrade"
+					id: "50673E23F4B590D8"
+					type: "command"
+				}
+				{
+					count: 2
+					id: "26032F6D74CFA9E9"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			subtitle: "Si cortas un gusano por la mitad, obtendrás dos gusanos…"
+			tasks: [{
+				advancement: "alexsmobs:alexsmobs/void_worm_kill"
+				criterion: ""
+				id: "4DBABD0B371BE98A"
+				title: "Destruye al Gusano abisal."
+				type: "advancement"
+			}]
+			x: -2.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["750B5B37641CD8A6"]
+			description: [
+				"La última instrucción de John es arrojar la larva recién nacida al vacío, para que absorba las energías infinitas de este Reino."
+				""
+				"Tómate un momento para prepararte, John dice que este será un desafío digno..."
+			]
+			id: "4CE4BF5B16C18EF4"
+			rewards: [
+				{
+					id: "5BFC6687A034350C"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 2
+					id: "4DBA3A95DA864F55"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+			]
+			subtitle: "No se puede evitar, ya sea que camines con ritmo o no..."
+			tasks: [{
+				advancement: "alexsmobs:alexsmobs/void_worm_summon"
+				criterion: ""
+				id: "495CEEAB5B0AC0F4"
+				type: "advancement"
+			}]
+			title: "Energías Extrañas"
+			x: -3.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["40BE0D2013F6B98E"]
+			description: [
+				"La siguiente instrucción que recibas es colocar la parte superior de la criatura viral sobre una superficie estable en el End, y luego sumergir la larva que recolectaste en él."
+				""
+				"Ya sea Ciencia o Hechicería en juego no está claro, pero la larva se transforma en una cosa parecida a un gusano azul-negro."
+			]
+			id: "750B5B37641CD8A6"
+			rewards: [
+				{
+					id: "1E907206D6B8CE84"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 2
+					id: "79DBFDA266793EFC"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+			]
+			subtitle: "Creo que la técnica utilizada aquí se llama “crispy”? o algo parecido."
+			tasks: [{
+				advancement: "alexsmobs:alexsmobs/mysterious_worm"
+				criterion: ""
+				id: "06ACB600F2B2F0B4"
+				type: "advancement"
+			}]
+			title: "Manipulación Genética"
+			x: -2.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["74ECFA093E7689C6"]
+			description: ["La siguiente tarea de John para ti es regresar al Nether y recolectar larvas de los gigantescos mosquitos en los Bosques carmesí."]
+			id: "40BE0D2013F6B98E"
+			rewards: [
+				{
+					id: "3A2C0450E1E2B093"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 2
+					id: "4615974DB5CF9C43"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+			]
+			subtitle: "Crudo y Retorciéndose."
+			tasks: [{
+				advancement: "alexsmobs:alexsmobs/crimson_mosquito_larva"
+				criterion: ""
+				id: "1E8ED800775E0734"
+				type: "advancement"
+			}]
+			title: "Energía pesadilla"
+			x: 0.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4A3268DF4B2271B2"]
+			description: [
+				"El ser atrapado en esta reliquia afirma conocer un uso para los extraños, alargados, cúbicos, voladores, infecciosos, cuadrúpedos que se ven ocasionalmente flotando por este Reino."
+				""
+				"Según él, necesitarás obtener la parte superior de una de estas criaturas."
+			]
+			hide_dependency_lines: false
+			id: "74ECFA093E7689C6"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/tellraw @p \"Watcher: These creatures can be used for other purposes.  I can provide you with instructions in their use, to summon a creature that will offer a fine challenge.\""
+					elevate_perms: true
+					id: "69400684675E33B2"
+					type: "command"
+				}
+				{
+					count: 2
+					id: "4C4B4C5D38CB3E62"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+			]
+			subtitle: "¿El Límite Ilimitado de John...¿Imaginación?"
+			tasks: [{
+				advancement: "alexsmobs:alexsmobs/capsid"
+				criterion: ""
+				id: "740590149670F6A7"
+				type: "advancement"
+			}]
+			title: "Marketing Viral"
+			x: 1.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["7983348996AD60E7"]
+			description: [
+				"La torre del Lich Nocturno parecía ser más que solo la guarida de algún mago no muerto loco, como si estuviera destinada a algo más que a hacer cubos de hielo gigantes y un suministro ilimitado de soldados esqueléticos."
+				""
+				"Pensándolo bien, después de reducirlo a polvo de huesos, sí viste algunas pistas sobre luz y agua corriente. Quizás esto estaba destinado a ser un punto de partida para una invasión dimensional."
+				""
+				"&o&7[Recuerda: Se aplican reglas Estándar de construcción de portales. Una vez que hayas hecho descansar al Lich Nocturno, construye un marco de portal de bloques de piedra luminosa y haz clic derecho en el límite interior del marco con un cubo de agua.]"
+			]
+			id: "3EDAC16B0032B5A2"
+			rewards: [{
+				id: "581A3D90055D691E"
+				item: "skillcloaks:crafting_cloak"
+				type: "item"
+			}]
+			subtitle: "Hostil y Celestial"
+			tasks: [{
+				dimension: "aether:the_aether"
+				id: "3EFDED03F0FE139F"
+				type: "dimension"
+			}]
+			title: "&bEl Éter"
+			x: -1.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["76EF076A1761E499"]
+			description: ["Saltando de isla en isla, divisas a lo lejos una estructura de proporciones megalíticas, sus fachadas dóricas brillando doradas bajo la luz del sol. Inmediatamente al entrar, te enfrentas a una mujer alada, claramente un desafío para demostrar tu valía para entrar en esta sagrada estructura."]
+			id: "171774120069632F"
+			rewards: [
+				{
+					id: "01E75FA4BB6A2BB5"
+					type: "xp"
+					xp: 10
+				}
+				{
+					count: 2
+					id: "4925C8011CCD5CAB"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+			]
+			subtitle: "Derrota a los Campeones para desafiar a la Reina."
+			tasks: [{
+				count: 10L
+				id: "21B9531A7BA58540"
+				item: { Count: 10, id: "aether:victory_medal" }
+				type: "item"
+			}]
+			title: "Campeones en el Cielo"
+			x: -5.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["171774120069632F"]
+			description: [
+				"Parece que has terminado de laberirte entre todas las habitaciones y escaleras, para encontrarte de pie ante otro de los Guerreros Alado, este más grande y portando una majestad que los demás carecían."
+				""
+				"Ella te pregunta el motivo por el que te encuentras ante ella hoy, y le presentas los tokens que las Valquirias Menores te entregaron al concluir tus duelos."
+				""
+				"Otro desafío entonces, mientras ella desciende de su trono y te saluda con su espada..."
+			]
+			icon: {
+				Count: 1
+				id: "aether:valkyrie_helmet"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "214D09E87B67D0F8"
+			rewards: [
+				{
+					id: "2C72EDD50D2ABD23"
+					item: {
+						Count: 1
+						id: "tarotcards:justice"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "128E133B174B9A5E"
+					item: {
+						Count: 1
+						id: "simplyswords:righteous_relic"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2675D3889B68E395"
+					item: "skillcloaks:blue_sack"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7C5756E1CC224DD4"
+					table_id: 7386055547922529481L
+					type: "loot"
+				}
+				{
+					count: 2
+					id: "453ECAF491FD39A7"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			subtitle: "¡No puedo creer que no sea No-muerto!"
+			tasks: [{
+				advancement: "aether:silver_dungeon"
+				criterion: ""
+				id: "14DC28BD95352FC3"
+				type: "advancement"
+			}]
+			title: "¿Eres digno?"
+			x: -5.7d
+			y: 0.0d
+		}
+		{
+			dependencies: ["220B6896382BD70C"]
+			description: [
+				"Esta labor de Piedra enmarca una extensa catacumba, ¡lo que significa tesoro y conocimiento perdido!"
+				""
+				"Está ocupado, eso sí, ¡y su dueño es un poderoso hechicero! No sorprende, se trata de otro Lich con un ejército de no-muertos merodeando cerca. Desafíalo, y una vez derrotado, quizás puedas encontrar más revelaciones sobre este reino y la aparente corriente constante de catástrofes que ha estado sufriendo."
+			]
+			id: "1178573FE1A2FC05"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/tellraw @p \"Watcher: The Ancient King, another of us who failed.  He made it so far, passed so many tests, yet still fell.  The Dead King now, I suppose.\""
+					elevate_perms: true
+					id: "2CC812DE3ECAE3A2"
+					ignore_reward_blocking: true
+					type: "command"
+				}
+				{
+					id: "05F603C2DF9CCC5F"
+					item: {
+						Count: 1
+						id: "tarotcards:the_hanged_man"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "424C0F816BAC0B17"
+					item: {
+						Count: 1
+						id: "simplyswords:decaying_relic"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4EF71CB0A5EA3D9D"
+					item: "skillcloaks:brown_sack"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "05FB9D25A30CB002"
+					table_id: 7386055547922529481L
+					type: "loot"
+				}
+				{
+					command: "/skills add @p MAGIC 1"
+					elevate_perms: true
+					icon: "sophisticatedbackpacks:xp_pump_upgrade"
+					id: "6932C965FF50EC0B"
+					title: "Nivel de Magia 1"
+					type: "command"
+				}
+			]
+			shape: "gear"
+			subtitle: "Derrota al Rey Muerto."
+			tasks: [{
+				advancement: "irons_spellbooks:irons_spellbooks/staff_blood_staff"
+				criterion: ""
+				id: "213EED652E32A58E"
+				type: "advancement"
+			}]
+			x: 3.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["214D09E87B67D0F8"]
+			description: [
+				"La última de las estructuras que encuentras es pequeña, una cámara cúbica incrustada en una globulación de la tierra azul y la piedra plateada y gris de este lugar."
+				""
+				"En su interior reside un espíritu cuya presencia contradice la sencillez de la estructura, un espíritu compuesto por el poder del Sol y su arrogancia."
+			]
+			icon: "aether:sun_altar"
+			id: "65F48544CEB2D593"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/tellraw @p \"Watcher: You've progressed further than the others, quite impressive.  What further challenges await you, I wonder?\""
+					elevate_perms: true
+					id: "05E9B994651D3003"
+					type: "command"
+				}
+				{
+					id: "43985B4D32F8BF42"
+					item: {
+						Count: 1
+						id: "tarotcards:the_sun"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "6BA2909C3AA1BDD6"
+					item: {
+						Count: 1
+						id: "simplyswords:emberblade"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "68595BF5553508DB"
+					item: "skillcloaks:green_sack"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "034987ECF21EFE3D"
+					table_id: 7386055547922529481L
+					type: "loot"
+				}
+				{
+					count: 2
+					id: "347FA63F02859760"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+			]
+			subtitle: "Ni el Sol ni la Muerte pueden ser contemplados con mirada firme."
+			tasks: [{
+				advancement: "aether:gold_dungeon"
+				criterion: ""
+				id: "2A66EA79410A6DD7"
+				type: "advancement"
+			}]
+			title: "Calor Primigenio"
+			x: -6.25d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3EDAC16B0032B5A2"]
+			description: [
+				"El paisaje aquí es fragmentado, islas flotantes rodeadas de nubes y rebosantes de flora y fauna alienígena."
+				""
+				"Hay estructuras aquí también, una de las cuales tiene cofres que cobran vida para asaltarte junto a criaturas de piedra. Pon a prueba tu valía aquí, acero y magia contra geografía etérea y fuerzas elementales."
+				""
+				"La primera de estas pruebas parece ser una criatura flotante en forma de bloque que se lanza directamente hacia ti si cruzas su línea de visión."
+				""
+				"&o&7[Pista: Como con cualquier otro bloque de piedra que hayas encontrado, tu hoja será mínimamente efectiva. Usa un §7[§8Pico§7] para dañar al Deslizante.]"
+			]
+			id: "76EF076A1761E499"
+			rewards: [
+				{
+					id: "7DFE3DEE9D48972B"
+					item: {
+						Count: 1
+						id: "simplyswords:watcher_claymore"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "64C54B52D88EF8A7"
+					table_id: 7386055547922529481L
+					type: "loot"
+				}
+				{
+					count: 2
+					id: "2DC0148FAE4FF052"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+			]
+			subtitle: "No se requieren artilugios de redstone..."
+			tasks: [{
+				advancement: "aether:bronze_dungeon"
+				criterion: ""
+				id: "779DF942C12A9BA5"
+				type: "advancement"
+			}]
+			title: "Bloques en movimiento."
+			x: -3.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["26E0987409A57C69"]
+			description: ["Ya sea excavando en busca de recursos o explorando cuevas en las profundidades del mundo, siempre resulta un tanto inquietante y a la vez emocionante encontrar muros de piedra labrados, enterrados y olvidados."]
+			id: "220B6896382BD70C"
+			subtitle: "\"Bien, estoy trazando una línea en la arena. ¡NO leas el latín!\""
+			tasks: [{
+				icon: "born_in_chaos_v1:spawn_structures_dark_tower"
+				id: "4419CF0F7F636120"
+				structure: "irons_spellbooks:catacombs"
+				type: "structure"
+			}]
+			title: "Trono Sepultado"
+			x: 3.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3EDAC16B0032B5A2"]
+			description: [
+				"Un monumento antiguo en el Nether perteneciente a una época lejana. Se pueden crear Mapas Antiguos para localizar la estructura."
+				""
+				"Crear: &bAlma Conjuradora de Ceniza&f usado para invocar al jefe."
+			]
+			icon: "irons_spellbooks:cinderous_soulcaller"
+			id: "250B5696171E3687"
+			rewards: [
+				{
+					id: "3400F5005C01A387"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 2
+					id: "35493E5AAC2B9705"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "089BAB7BB022F071"
+				structure: "irons_spellbooks:citadel"
+				type: "structure"
+			}]
+			title: "Localiza la &cCiudadela."
+			x: -4.500000000000007d
+			y: -5.583333333333329d
+		}
+		{
+			dependencies: ["250B5696171E3687"]
+			description: ["Craftear este objeto para invocar al Jefe de Fuego &cTyros."]
+			id: "3B961B7284488A7E"
+			rewards: [
+				{
+					count: 6
+					id: "1FDC2F5B3C700937"
+					item: "irons_spellbooks:cinder_essence"
+					type: "item"
+				}
+				{
+					id: "1DA967EB285A5E75"
+					item: "irons_spellbooks:divine_soulshard"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "0BC8D2D75EFD5721"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+			]
+			subtitle: "¡Craftear!"
+			tasks: [{
+				id: "7B98055536990FBA"
+				item: "irons_spellbooks:cinderous_soulcaller"
+				type: "item"
+			}]
+			x: -7.119047619047635d
+			y: -3.154761904761905d
+		}
+		{
+			dependencies: ["3B961B7284488A7E"]
+			description: ["Encuentra este bloque en el área central de la zona en la cima de la Ciudadela."]
+			id: "4796927B5E111B42"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "634BFF8A92E14BE7"
+					table_id: 7386055547922529481L
+					type: "loot"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "69640E90C2B95859"
+					table_id: 255314140086928802L
+					type: "loot"
+				}
+				{
+					id: "47E4930572DA9853"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					command: "/skills add @p ATTACK 2"
+					elevate_perms: true
+					icon: "relics:relic_experience_bottle"
+					id: "3A998CAFEA7393B1"
+					silent: true
+					title: "2 Niveles de Ataque"
+					type: "command"
+				}
+				{
+					count: 2
+					id: "637A8D04F96844AB"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			tasks: [{
+				entity: "irons_spellbooks:fire_boss"
+				icon: "irons_spellbooks:cinderous_soul_rune"
+				id: "6D883B0CF80B7C03"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Derrota a &cEl Primer Nacido del Fuego."
+			x: -9.166666666666679d
+			y: 0.75d
+		}
+	]
+	title: "&cActo II -&7&o El Héroe Evoluciona"
+}

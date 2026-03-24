@@ -1,0 +1,1527 @@
+{
+	autofocus_id: "5CCAFCBE9E5D24E1"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "a_greeting_from_beyond"
+	group: "20F67971AC218528"
+	icon: {
+		Count: 1
+		id: "irons_spellbooks:scroll"
+		tag: {
+			"irons_spellbooks:spell_container": {
+				data: [{
+					id: "irons_spellbooks:shield"
+					index: 0
+					level: 1
+					locked: 1b
+				}]
+				maxSpells: 1
+				mustEquip: 0b
+				spellWheel: 0b
+			}
+		}
+	}
+	id: "1816EBC6544A9E83"
+	images: [
+		{
+			height: 6.0d
+			image: "loe:textures/other/hud.png"
+			rotation: 0.0d
+			width: 11.0d
+			x: -0.5d
+			y: -8.5d
+		}
+		{
+			height: 5.0d
+			image: "loe:textures/other/bandit-arcadia1.png"
+			rotation: 0.0d
+			width: 10.0d
+			x: -0.5d
+			y: -12.0d
+		}
+		{
+			click: "#19BE083ACF488E0F"
+			height: 1.5d
+			image: "irons_spellbooks:item/iron_spell_book"
+			rotation: 0.0d
+			width: 1.5d
+			x: 5.0836734693877546d
+			y: -10.056122448979579d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -6.5d
+			y: -5.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -5.5d
+			y: -5.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -4.5d
+			y: -5.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -3.5d
+			y: -5.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.5d
+			y: -5.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -1.5d
+			y: -5.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -0.5d
+			y: -5.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.5d
+			y: -5.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 1.5d
+			y: -5.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 2.5d
+			y: -5.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 3.5d
+			y: -5.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 4.5d
+			y: -5.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 5.5d
+			y: -5.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -6.0d
+			y: -4.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -5.0d
+			y: -4.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -4.0d
+			y: -3.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -4.0d
+			y: -4.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -3.0d
+			y: -4.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -3.0d
+			y: -3.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -3.0d
+			y: -2.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.0d
+			y: -4.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -1.0d
+			y: -4.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.0d
+			y: -4.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 1.0d
+			y: -4.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 2.0d
+			y: -4.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 3.0d
+			y: -4.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 4.0d
+			y: -4.5d
+		}
+		{
+			click: "#53C9B66BEC667ED0"
+			height: 1.5d
+			image: "loe:textures/other/magical.png"
+			rotation: 0.0d
+			width: 7.5d
+			x: 7.0836734693877474d
+			y: -10.627551020408156d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 4.0d
+			y: -3.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 3.0d
+			y: -3.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 2.0d
+			y: -2.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 1.0d
+			y: -2.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 3.0d
+			y: -2.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 2.0d
+			y: -3.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 1.0d
+			y: -3.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.0d
+			y: -3.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -1.0d
+			y: -2.5d
+		}
+		{
+			click: "#1C275250E864FCDA"
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -1.0d
+			y: -3.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.0d
+			y: -3.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.0d
+			y: -2.5d
+		}
+		{
+			click: "#7303734C4ABA552D"
+			height: 1.0d
+			image: "minecraft:item/emerald"
+			rotation: 0.0d
+			width: 1.0d
+			x: 2.7489795918367506d
+			y: -8.080612244897935d
+		}
+		{
+			height: 1.5d
+			image: "loe:textures/other/start.png"
+			order: 2
+			rotation: 0.0d
+			width: 6.0d
+			x: -7.610204081632638d
+			y: -7.52551020408162d
+		}
+		{
+			click: "#1D24C398A990FE26"
+			height: 1.5d
+			image: "minecraft:item/wooden_sword"
+			rotation: 0.0d
+			width: 1.5d
+			x: -6.014285714285698d
+			y: -6.889285714285698d
+		}
+		{
+			height: 1.5d
+			image: "loe:textures/other/shop.png"
+			rotation: 0.0d
+			width: 3.0d
+			x: 3.328571428571429d
+			y: -8.91326530612244d
+		}
+		{
+			click: "#2E88D7B85E632DFF"
+			height: 1.5d
+			image: "too_many_bows:item/dragons_breath_pulling_0_old"
+			rotation: 0.0d
+			width: 1.5d
+			x: 5.0d
+			y: -6.785714285714278d
+		}
+		{
+			click: "#0B38429424F05B4D\""
+			height: 1.5d
+			image: "loe:textures/other/archery_bubble.png"
+			rotation: 0.0d
+			width: 7.5d
+			x: 6.750000000000007d
+			y: -7.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -5.0d
+			y: -3.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -4.0d
+			y: -2.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 5.0d
+			y: -4.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -6.0d
+			y: -5.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -6.5d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -6.0d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -5.0d
+			y: -5.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -5.5d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -5.5d
+			y: -4.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -5.0d
+			y: -4.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -5.5d
+			y: -4.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -4.5d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -5.0d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -4.0d
+			y: -5.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -4.0d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -4.5d
+			y: -4.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -4.5d
+			y: -4.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -4.5d
+			y: -3.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -4.0d
+			y: -3.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -3.5d
+			y: -3.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -3.0d
+			y: -3.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.5d
+			y: -3.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -3.5d
+			y: -2.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.5d
+			y: -2.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.0d
+			y: -3.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -1.5d
+			y: -3.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -1.5d
+			y: -2.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -1.0d
+			y: -3.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -0.5d
+			y: -3.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -0.5d
+			y: -2.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.5d
+			y: -3.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.5d
+			y: -2.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 1.0d
+			y: -3.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 1.5d
+			y: -3.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 1.5d
+			y: -2.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 2.5d
+			y: -3.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 2.0d
+			y: -3.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 2.5d
+			y: -2.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 3.0d
+			y: -3.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 3.5d
+			y: -3.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 3.5d
+			y: -3.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 4.5d
+			y: -4.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 5.0d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 5.5d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 5.0d
+			y: -5.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 4.0d
+			y: -5.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 3.0d
+			y: -5.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 2.0d
+			y: -5.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 1.0d
+			y: -5.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.0d
+			y: -5.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -1.0d
+			y: -5.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.0d
+			y: -5.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -3.0d
+			y: -5.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -3.0d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -4.0d
+			y: -4.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -3.5d
+			y: -4.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -3.5d
+			y: -3.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -3.5d
+			y: -4.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -3.5d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.5d
+			y: -4.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.5d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -3.0d
+			y: -4.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.5d
+			y: -4.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.5d
+			y: -3.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -1.5d
+			y: -4.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.0d
+			y: -4.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -1.5d
+			y: -3.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -0.5d
+			y: -4.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -1.0d
+			y: -4.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -0.5d
+			y: -3.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.5d
+			y: -4.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.5d
+			y: -3.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 1.0d
+			y: -4.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 1.5d
+			y: -4.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 1.5d
+			y: -3.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 2.0d
+			y: -4.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 2.5d
+			y: -4.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 2.5d
+			y: -3.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 3.0d
+			y: -4.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 3.5d
+			y: -4.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 4.0d
+			y: -4.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 3.5d
+			y: -4.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 3.5d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 4.0d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 4.5d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 4.5d
+			y: -4.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 3.0d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 2.5d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 2.5d
+			y: -4.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 2.0d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 1.5d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 1.5d
+			y: -4.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 1.0d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.5d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.5d
+			y: -4.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -0.5d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -0.5d
+			y: -4.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -1.0d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -1.5d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -1.5d
+			y: -4.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/coarse_dirt"
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.0d
+			y: -5.0d
+		}
+		{
+			click: "#1BC4C82E0DE96AE4"
+			height: 1.5d
+			hover: ["It is not a key you found, it is an eye that opened..."]
+			image: "enigmaticlegacy:item/abyssal_heart"
+			rotation: 0.0d
+			width: 1.5d
+			x: -5.95d
+			y: -10.2d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				""
+				"¡Buena suerte, héroe!"
+			]
+			id: "228CB8D70F780A7F"
+			rewards: [{
+				id: "696CF10534AE7918"
+				item: "ftbquests:book"
+				type: "item"
+			}]
+			shape: "pentagon"
+			size: 1.0d
+			subtitle: "Os traigo un mensaje del Que Está Por Encima De Todos."
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					Count: 1
+					id: "enigmaticlegacy:lore_fragment"
+					tag: {
+						display: { }
+					}
+				}
+				id: "223FEEA38C010081"
+				type: "dimension"
+			}]
+			title: "Bienvenida a los Reinos."
+			x: -0.12857142857140502d
+			y: -10.223469387755081d
+		}
+		{
+			description: [
+				"Este libro comienza siendo muy básico, ¡pero puede adaptarse a mucho más! Localiza pueblos y otras áreas de botín para encontrar &afragmentos de pergamino.&fEstos se utilizan con otros diversos objetos para craftear nuevas habilidades para que las desbloquees y atributos dentro de tu libro."
+				""
+				"Una vez que hayas tocado dicho libro, ¡no necesitas conservarlo! &c¡Lánzalo!&f El Botón en el inventario está ahora desbloqueada!"
+			]
+			icon: "improvableskills:skills_book"
+			id: "5CCAFCBE9E5D24E1"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "29AD0696FFD14F23"
+					item: "improvableskills:skills_book"
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "/tellraw @p \"Watcher:Greetings Adventurer! i see you've gotten ahold of one of my skill books!\""
+					elevate_perms: true
+					id: "59576109875124B6"
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/tellraw @p \"Watcher:...Now that you have one of these you'll be able to get some really nice skills! Remember you can find better skills to add to this book around the world! \""
+					elevate_perms: true
+					id: "47FE8CD4A9C5D976"
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			subtitle: "El principio..."
+			tasks: [{
+				id: "4CF3A3B4A3511C84"
+				title: "Libro de Habilidades"
+				type: "checkmark"
+			}]
+			title: "&aLibro de Habilidades"
+			x: -0.23061224489793375d
+			y: -8.203061224489772d
+		}
+		{
+			description: ["Estoy seguro de que has jugado suficiente con mods para saber qué hace este botón, ¡pero si no lo sabes! Este pequeño y práctico botón sirve para equipar todos esos divertidos objetos que puedes craftear y encontrar."]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "curios:slot/empty_curio_slot"
+				}
+			}
+			id: "59A1851F039966E9"
+			rewards: [{
+				id: "49CCEF0FEA3F5C80"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5BA3CE821A8C37F5"
+					title: "Curios"
+					type: "checkmark"
+				}
+				{
+					id: "482E3B7593999EF2"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "curios:ring"
+						}
+					}
+					title: "Cualquier #curios:anillo"
+					type: "item"
+				}
+			]
+			title: "&6Curios"
+			x: -2.4687074829931674d
+			y: -8.976870748299305d
+		}
+		{
+			description: ["Como la pestaña &6Curios&f, esta es básicamente la misma pero para los Ítems de &bAether&f!"]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "aether:textures/gui/inventory/button/accessories_button.png"
+				}
+			}
+			id: "7CF1D7711DBCA623"
+			rewards: [{
+				id: "317283875B665615"
+				type: "xp"
+				xp: 10
+			}]
+			subtitle: "Hacia los cielos"
+			tasks: [{
+				id: "51DDFF07B5C6EB74"
+				title: "&bEl Éter"
+				type: "checkmark"
+			}]
+			title: "&bEl Éter"
+			x: -2.4806122448979337d
+			y: -6.328061224489787d
+		}
+		{
+			description: [
+				"Las dimensiones están bloqueada por un Logro &c, puedes encontrar misiones de viaje dimensional en los \"Actos\" con detalles sobre qué Logros necesitarás para atravesarlas."
+				""
+				"&eMonedas! &f Monedas serán la moneda del reino, ¡puedes usarlas para un objeto de tienda en el capítulo de la misión del mercader!"
+			]
+			icon: "blue_skies:everdawn_portal"
+			id: "3ADD7B65E0B88DA3"
+			rewards: [
+				{
+					count: 3
+					id: "3108C4ABEA23991D"
+					item: "minecraft:apple"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "13D1AA2E7BE95C13"
+					table_id: 3283448521356161865L
+					type: "loot"
+				}
+			]
+			shape: "pentagon"
+			size: 1.0d
+			subtitle: "Cómo acceder a las dimensiones."
+			tasks: [{
+				id: "39CF46885CD89BD7"
+				title: "&6Avance Portales"
+				type: "checkmark"
+			}]
+			x: 1.371428571428595d
+			y: -10.223469387755081d
+		}
+		{
+			id: "1C275250E864FCDA"
+			rewards: [
+				{
+					count: 9
+					id: "6C0CCB35A7B74381"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "1DA3ECF75EAD0B13"
+					item: "minecraft:apple"
+					type: "item"
+				}
+			]
+			size: 0.01d
+			subtitle: "¡Excelente hallazgo!"
+			tasks: [{
+				id: "3F34246CEC2B9D99"
+				title: "¡Huevo de Pascua!"
+				type: "checkmark"
+			}]
+			title: "&a¡Huevo de Pascua!!!"
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			description: [
+				"Hay un Encantamiento del &cCorail Lápida&f llamado &adecrepitude&f. Si tienes este Encantamiento en tus armas, no &cREGISTRARÁN&f la eliminación para las misiones. Este es un Encantamiento roto/habilidad para hacer trampas. ¡Así que tenerlo &eEQUIPADO&f arruinará el progreso de la misión!"
+				""
+				"Este encantamiento ha sido eliminado para evitar abusos."
+			]
+			id: "17F4A425CD0AAD2E"
+			rewards: [{
+				id: "49D4C010893D31D9"
+				type: "xp"
+				xp: 7
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "0F5361FAF195ABD8"
+				title: "¡LEAN ESTO!!"
+				type: "checkmark"
+			}]
+			title: "&cL E E M E ~"
+			x: 2.871428571428595d
+			y: -10.223469387755081d
+		}
+		{
+			description: [
+				"Para poder usar un equipo, armadura, herramientas, armas, etc. mejores, necesitarás subir algunos niveles."
+				""
+				"Puedes acceder a la pantalla de &bHabilidades &f a través de tu menú de &aInventario&f en el lado &cIZQUIERDO &f de tu inventario. Puedes hacer clic en el icono con forma de libro para acceder a la nueva pantalla de &bHabilidades."
+				""
+				"Reentrenable es el nombre del mod; Reentrenable ahora otorga bonificaciones por cada &e5 niveles&f de dicha habilidad."
+				""
+				"Cada &e10 niveles&f de habilidades recibes 0.5 &ccorazones"
+			]
+			icon: "minecraft:book"
+			id: "37F99376CA78A2F3"
+			rewards: [{
+				id: "779320FC029FA96C"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "square"
+			tasks: [{
+				id: "478CBFA4588118DC"
+				title: "&a¡LEEME!!!"
+				type: "checkmark"
+			}]
+			x: -4.202040816326516d
+			y: -7.362244897959172d
+		}
+	]
+	subtitle: ["\"Tutorial y familiarízate con tu HUD\""]
+	title: "&l&eUn Saludo Desde Más Allá"
+}

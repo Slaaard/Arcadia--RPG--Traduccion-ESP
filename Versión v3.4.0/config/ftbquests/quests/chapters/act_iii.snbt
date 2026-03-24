@@ -1,0 +1,1680 @@
+{
+	autofocus_id: "43A5B83862D9E94C"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "act_iii"
+	group: "2082B1037B9195D1"
+	hide_quest_until_deps_complete: true
+	icon: "aquamirae:frozen_key"
+	id: "7B99D0C8D39F05A8"
+	images: [
+		{
+			height: 3.0d
+			image: "loe:textures/other/act3.png"
+			rotation: 0.0d
+			width: 7.0d
+			x: 16.5d
+			y: -5.5d
+		}
+		{
+			height: 5.0d
+			image: "loe:textures/other/monstros.png"
+			rotation: 0.0d
+			width: 5.0d
+			x: 14.0d
+			y: -2.0d
+		}
+		{
+			height: 5.0d
+			image: "loe:textures/other/ignis.png"
+			rotation: 0.0d
+			width: 5.0d
+			x: -4.0d
+			y: -2.0d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:block/melting_netherrack_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: -4.25d
+			y: 1.7d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:block/melting_netherrack_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: -3.4d
+			y: 1.7d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:block/melting_netherrack_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.55d
+			y: 0.85d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:block/melting_netherrack_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.55d
+			y: 1.7d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:block/melting_netherrack_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.85d
+			y: 1.7d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:block/melting_netherrack_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: 1.7d
+			y: 1.7d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:block/melting_netherrack_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: 4.25d
+			y: 1.7d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:block/melting_netherrack_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: 5.1d
+			y: 1.7d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:block/melting_netherrack_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: 6.8d
+			y: 1.7d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:block/melting_netherrack_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: 8.5d
+			y: 0.85d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:block/melting_netherrack_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: 10.2d
+			y: 0.85d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:block/melting_netherrack_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: 11.049999999999999d
+			y: 0.85d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:block/melting_netherrack_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: 11.9d
+			y: 1.7d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:block/melting_netherrack_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: 13.6d
+			y: 0.85d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:block/melting_netherrack_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: 14.45d
+			y: 1.7d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:block/melting_netherrack_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: 16.15d
+			y: 0.85d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:block/melting_netherrack_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: 15.299999999999999d
+			y: 1.7d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:block/melting_netherrack_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: 14.45d
+			y: 0.85d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:block/melting_netherrack_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: 12.75d
+			y: 1.7d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:block/melting_netherrack_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: 12.75d
+			y: 0.85d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:block/melting_netherrack_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: 11.9d
+			y: 0.85d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:block/melting_netherrack_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: 10.2d
+			y: 1.7d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:block/melting_netherrack_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: 9.35d
+			y: 1.7d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:block/melting_netherrack_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: 8.5d
+			y: 1.7d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:block/melting_netherrack_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: 7.6499999999999995d
+			y: 1.7d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:block/melting_netherrack_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: 6.8d
+			y: 0.85d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:block/melting_netherrack_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: 5.95d
+			y: 0.85d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:block/melting_netherrack_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: 5.1d
+			y: 0.85d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:block/melting_netherrack_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: 4.25d
+			y: 0.85d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:block/melting_netherrack_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: 2.55d
+			y: 1.7d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:block/melting_netherrack_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: 5.95d
+			y: 1.7d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:block/melting_netherrack_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: 3.4d
+			y: 0.85d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:block/melting_netherrack_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: 2.55d
+			y: 0.85d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:block/melting_netherrack_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: 1.7d
+			y: 0.85d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:block/melting_netherrack_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.85d
+			y: 0.85d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:block/melting_netherrack_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.0d
+			y: 1.7d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:block/melting_netherrack_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: -1.7d
+			y: 0.85d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:block/melting_netherrack_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.0d
+			y: 0.85d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:block/melting_netherrack_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: -4.25d
+			y: 0.85d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:block/melting_netherrack_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: -1.7d
+			y: 1.7d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:block/melting_netherrack_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: -5.95d
+			y: 0.85d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:block/melting_netherrack_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: -5.1d
+			y: 0.85d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:block/melting_netherrack_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: -5.1d
+			y: 1.7d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:block/melting_netherrack_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: -3.4d
+			y: 0.85d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:block/melting_netherrack_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: -0.85d
+			y: 0.85d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:block/melting_netherrack_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: -0.85d
+			y: 1.7d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:block/melting_netherrack_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: 3.4d
+			y: 1.7d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:block/melting_netherrack_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: 7.6499999999999995d
+			y: 0.85d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:block/melting_netherrack_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: 9.35d
+			y: 0.85d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:block/melting_netherrack_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: 11.049999999999999d
+			y: 1.7d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:block/melting_netherrack_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: 13.6d
+			y: 1.7d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:block/melting_netherrack_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: 15.299999999999999d
+			y: 0.85d
+		}
+		{
+			height: 1.0d
+			image: "cataclysm:item/burning_ashes"
+			rotation: 0.0d
+			width: 1.0d
+			x: 11.5d
+			y: -3.0d
+		}
+	]
+	order_index: 2
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"7156DB4F67422F8A"
+				"1178573FE1A2FC05"
+				"4A83C09A487BE37A"
+				"0DABBFEC68034353"
+				"214D09E87B67D0F8"
+				"26D6D5B168A2A967"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"Al regresar al Overworld, tus contactos en los diversos pueblos y tribus te han traído noticias de temblores y encuentros aterradores en todo el mundo."
+				""
+				"Has aprendido un truco o dos, así que pon en práctica lo de los Ojos de Ender y craftea unos Ojos especializados con materiales que resuenen con las perturbaciones."
+			]
+			hide_until_deps_visible: true
+			icon: "minecraft:ender_eye"
+			id: "18EB86F91CBBCCC6"
+			min_required_dependencies: 1
+			progression_mode: "linear"
+			rewards: [{
+				count: 3
+				id: "4212990D5B6F9247"
+				item: "minecraft:ender_eye"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Las Máquinas de la Destrucción"
+			tasks: [{
+				id: "648E89CEF275D455"
+				item: "minecraft:ender_eye"
+				type: "item"
+			}]
+			title: "Retumbidos Cataclísmicos"
+			x: 4.5d
+			y: -6.75d
+		}
+		{
+			dependencies: ["18EB86F91CBBCCC6"]
+			description: ["Algunas piezas relacionadas con la maquinaria, hierro y redstone, deberían servir para el Ojo necesario para rastrear la guarida de lo que está causando actividad sísmica cerca de las aldeas."]
+			id: "775AB10F8196F27B"
+			rewards: [
+				{
+					id: "2891A088FD613B60"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:long_regeneration"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2CB251ACD1503BEB"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:fire_resistance"
+						}
+					}
+					type: "item"
+				}
+			]
+			subtitle: "...en el cielo."
+			tasks: [{
+				id: "23B2C8BA85A59929"
+				item: "cataclysm:mech_eye"
+				type: "item"
+			}]
+			title: "Ojo Eléctrico"
+			x: 1.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["18EB86F91CBBCCC6"]
+			description: ["Una de las dos perturbaciones reportadas por tus contactos comerciales entre los Piglin es un coliseo de ladrillo ardiente. Una estructura columnada abierta al calor del Nether y poblada por seres elementales blindados de llama y hollín. Adquiere algunos fragmentos del metal antiguo de este reino infernal, un poco de su arena infundida y algo de polvo de Blaze para crear el Ojo que necesitas y descubrir la ubicación de este edificio."]
+			id: "43A5B83862D9E94C"
+			rewards: [{
+				id: "579ED982EEBD8D8B"
+				item: {
+					Count: 1
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:long_strength"
+					}
+				}
+				type: "item"
+			}]
+			subtitle: "Íntimamente Caliente"
+			tasks: [{
+				id: "3A18B988A59BE186"
+				item: "cataclysm:flame_eye"
+				type: "item"
+			}]
+			title: "Ojo del Fuego"
+			x: 1.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["18EB86F91CBBCCC6"]
+			description: [
+				"Mientras vagabas por el Reino del End buscando...las piezas...para invocar al gusano gigante, también encontraste ruinas de una antigua ciudadela."
+				""
+				"Usa la magia del Ojo de Ender y algunos materiales selectos de el End para craftear un 'Ojo del Vacío' y encontrar la ciudadela."
+			]
+			id: "62C32905C33E2D88"
+			rewards: [{
+				id: "3587D800DDF74D5C"
+				item: {
+					Count: 1
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:long_slow_falling"
+					}
+				}
+				type: "item"
+			}]
+			subtitle: "Utilizado en el End para redescubrir la Ruine."
+			tasks: [{
+				id: "41D397FD467CCBD1"
+				item: "cataclysm:void_eye"
+				type: "item"
+			}]
+			title: "Ojo del Vacío"
+			x: 7.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["18EB86F91CBBCCC6"]
+			description: [
+				"Una de las dos perturbaciones reportadas por los Piglin durante tus viajes regulares para intercambiar oro por materiales, la aparición de la Forja del Alma y sus consecuencias causa preocupación entre los Piglin debido a los rumores de cosas monstruosas siendo creadas en la fragua y liberadas para devastar el paisaje."
+				""
+				"Algunos restos de metal del Nether y un poco del fluido más abundante del Nether deberían imbuir el Ojo de Ender con suficiente energía resonante."
+			]
+			id: "7C848C7011726470"
+			rewards: [{
+				id: "0A9E745422DB3BE6"
+				item: {
+					Count: 1
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:long_fire_resistance"
+					}
+				}
+				type: "item"
+			}]
+			subtitle: "Terribles obras se forjan allí..."
+			tasks: [{
+				id: "40208E5FC2BBFAEA"
+				item: "cataclysm:monstrous_eye"
+				type: "item"
+			}]
+			title: "La Forja del Alma"
+			x: 4.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["18EB86F91CBBCCC6"]
+			description: [
+				"Los aldeanos marineros describen sombras en las profundidades y una terrible presencia los atormenta mientras navegan de un lugar a otro, comerciando con las demás aldeas."
+				""
+				"Crea este Ojo con lava congelada y su variedad empapada, representando los abismos insondables de abajo."
+			]
+			id: "3E8C7D92F99496BE"
+			rewards: [{
+				id: "7DA676C4472E397D"
+				item: {
+					Count: 1
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:long_water_breathing"
+					}
+				}
+				type: "item"
+			}]
+			subtitle: "El abismo submarino, para que quede claro."
+			tasks: [{
+				id: "2E1B52E024B7A6F8"
+				item: "cataclysm:abyss_eye"
+				type: "item"
+			}]
+			title: "Ojo del Abismo"
+			x: 5.95d
+			y: -5.1d
+		}
+		{
+			dependencies: ["18EB86F91CBBCCC6"]
+			description: ["Los Aldeanos de las regiones áridas están informando de perturbaciones subterráneas y la aparición de hordas de pequeños lagartos erguidos. Utiliza algunos materiales de los climas áridos para crear un Ojo y descubre de dónde provienen estas criaturas lagarto, y qué terrible amenaza contienen."]
+			id: "2542D8A6894816C6"
+			rewards: [{
+				id: "7CD940DCF052F4C4"
+				item: {
+					Count: 1
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:long_swiftness"
+					}
+				}
+				type: "item"
+			}]
+			subtitle: "No es comida, eso tiene dos 's'."
+			tasks: [{
+				id: "7C31D3E8DF8C47C5"
+				item: "cataclysm:desert_eye"
+				type: "item"
+			}]
+			title: "Ojo del Desierto"
+			x: 3.05d
+			y: -5.1d
+		}
+		{
+			dependencies: ["7C848C7011726470"]
+			description: ["La estructura a la que te guía el Ojo es una gran fragua abierta con todo el equipo estándar asociado a ella. Hay fundiciones, cadenas, fosas de lava, yunques, constructos gigantes y amenazantes. Dicho constructo amenazante es probablemente la cosa responsable de todas las cosas malas creadas aquí, y la fuente de la preocupación de los Piglin."]
+			id: "6BE1AC99BA60D74C"
+			rewards: [
+				{
+					id: "33FA5CD43F6A05AA"
+					item: {
+						Count: 1
+						id: "tarotcards:strength"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "1283849450D55818"
+					item: {
+						Count: 1
+						id: "simplyswords:hearthflame"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "042706418FC7DD4B"
+					item: "skillcloaks:brown_sack"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "687B9B5E5ACF821F"
+					table_id: 7386055547922529481L
+					type: "loot"
+				}
+				{
+					count: 4
+					id: "7511C9AE00699102"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			subtitle: "Una parte martillo, una parte yunque, y una parte fragua."
+			tasks: [{
+				entity: "cataclysm:netherite_monstrosity"
+				icon: "cataclysm:monstrous_eye"
+				id: "25E10DA17FE89990"
+				title: "¡Monstruosidad de netherita &c!"
+				type: "kill"
+				value: 1L
+			}]
+			title: "El Constructo Netherita"
+			x: 4.5d
+			y: -10.625d
+		}
+		{
+			dependencies: ["6C9D9A7F3B059EA8"]
+			description: [
+				"En el piso superior de este edificio abrasador se encuentra un círculo de combate que rodea un brasero central. Los restos dentro del brasero se asemejan a las cenizas que encontraste antes, brasas muertas de los menores sinhabs elementales que habitan el piso inferior y sus alrededores."
+				""
+				"Ubica un montón de las brasas que has creado aquí, y observa qué tipo de monstruo ha estado aterrorizando a los Piglin cercanos."
+			]
+			id: "58FE5DCC46CD3748"
+			rewards: [
+				{
+					id: "63438FA7F9D1BD89"
+					item: {
+						Count: 1
+						id: "tarotcards:the_hermit"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "146CF7AF82EE1C0E"
+					item: {
+						Count: 1
+						id: "simplyswords:flamewind"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7B66852C2FED9799"
+					item: "skillcloaks:green_sack"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1960286ECC9FDC57"
+					table_id: 7386055547922529481L
+					type: "loot"
+				}
+				{
+					count: 4
+					id: "5C810A9122E4D47E"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			subtitle: "No es realmente un dios..."
+			tasks: [{
+				entity: "cataclysm:ignis"
+				icon: {
+					Count: 1
+					id: "cataclysm:ignitium_helmet"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "1EADDF115D029B72"
+				title: "Elimina a Ignis"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Guerrero-Dios de Llama"
+			x: -2.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["128F91F61D051973"]
+			id: "6C9D9A7F3B059EA8"
+			rewards: [{
+				icon: "minecraft:experience_bottle"
+				id: "027AC156F9614742"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "square"
+			subtitle: "Una impresionante arena de fuego y lava. De múltiples pisos con centinelas que arrojan Cenizas ardientes Ardiendo."
+			tasks: [{
+				advancement: "cataclysm:find_burning_arena"
+				criterion: ""
+				id: "26F36B522E7CBB4C"
+				title: "Descubre la Arena Ardiendo"
+				type: "advancement"
+			}]
+			title: "La Arena Ardiendo"
+			x: -1.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["3634BDFDC1F57A47"]
+			description: [
+				"¿Molestos monstruos pequeños y numerosos? Presente."
+				"¿Más moluscos de la caja? Comprobado."
+				"¿Tesoro? ¡Comprobado, Comprobado, Comprobado!"
+				""
+				"Todas esas otras cosas significan que habrá guardias mucho más grandes por aquí."
+			]
+			id: "170A7AF8AF653203"
+			rewards: [
+				{
+					id: "61906BBC13D1B379"
+					item: "cataclysm:music_disc_ender_guardian"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "119887DE3A3FE122"
+					table_id: 6140479905622921234L
+					type: "loot"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3847E8787E41BA4A"
+					table_id: 255314140086928802L
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			subtitle: "Pronunciado con una 'O' larga."
+			tasks: [{
+				entity: "cataclysm:ender_golem"
+				icon: "cataclysm:void_core"
+				id: "6FDDD81FBA79F135"
+				title: "Elimina a un Gólem del End."
+				type: "kill"
+				value: 1L
+			}]
+			title: "Estatuas Errantes"
+			x: 10.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["170A7AF8AF653203"]
+			description: [
+				"Te abres paso entre los pasajes con destreza, evitando la mayoría de las trampas del suelo, recoges todo el botín y encuentras una trampilla que conduce a otro laberinto de pasillos bajo tierra."
+				""
+				"El proceso se repite, pero el segundo descenso conduce a una gran arena subterránea con una versión mucho más grande y mejor equipada de esos golems. Derríbalo, y espera que estos destructivos retumbar disminuyan un poco."
+			]
+			id: "39CD37F2FE8524B9"
+			rewards: [
+				{
+					id: "16D5DF88FB7FA01E"
+					item: {
+						Count: 1
+						id: "tarotcards:temperance"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "6E41289F77834EC9"
+					item: {
+						Count: 1
+						id: "simplyswords:arcanethyst"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6AE1D9E26F54A6D5"
+					item: "skillcloaks:green_sack"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "715D2644A6B0045C"
+					table_id: 7386055547922529481L
+					type: "loot"
+				}
+				{
+					count: 4
+					id: "6255ABCFB42E6094"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			subtitle: "Trampas de suelo y suelos trampa."
+			tasks: [{
+				entity: "cataclysm:ender_guardian"
+				icon: "cataclysm:gauntlet_of_guard"
+				id: "1301D916FDD1A24C"
+				title: "Elimina al Guardián del End."
+				type: "kill"
+				value: 1L
+			}]
+			title: "Una Estatua Ambulatoria Mucho Más Grande"
+			x: 11.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["62C32905C33E2D88"]
+			description: ["Ah, bien, el Ojo te trae directamente a una de las estructuras que recuerdas haber visto."]
+			id: "3634BDFDC1F57A47"
+			rewards: [
+				{
+					id: "690C5712C3C95A11"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3022E587B8BACFAB"
+					table_id: 7386055547922529481L
+					type: "loot"
+				}
+			]
+			shape: "square"
+			subtitle: "Bastante bien conservado, en realidad."
+			tasks: [{
+				advancement: "cataclysm:find_ruined_citadel"
+				criterion: ""
+				id: "4DFB67962A090F0D"
+				title: "Descubre una &eRuine Citadel"
+				type: "advancement"
+			}]
+			title: "La Ruine"
+			x: 10.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["775AB10F8196F27B"]
+			description: ["El Ojo conduce a lo que parece una antigua fábrica, contradiciéndose al contener pequeñas criaturas mecánicas trabajadoras de tecnología claramente avanzada."]
+			id: "51BDE9809022784B"
+			rewards: [
+				{
+					id: "5ED1F8832AE22032"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "58E633CC53F350E3"
+					table_id: 7386055547922529481L
+					type: "loot"
+				}
+			]
+			shape: "square"
+			subtitle: "Maravillas de acero y hierro, redstone y cobre."
+			tasks: [{
+				advancement: "cataclysm:find_ancient_factory"
+				criterion: ""
+				id: "4D5D6F515252DA40"
+				type: "advancement"
+			}]
+			title: "Ingeniería Inigualable"
+			x: 1.5d
+			y: -10.0d
+		}
+		{
+			dependencies: ["51BDE9809022784B"]
+			description: [
+				"En la cámara más grande de la fábrica, una construcción de forma familiar se encuentra sobre un estrado. Parece que la civilización que alguna vez pobló estos pasillos tenía planes de fusionar un Wither con mejoras mecánicas...y lo logró."
+				""
+				"Esta cosa debe ser destruida, pero es impenetrable mientras está inactivo. Quizás alimentarla con una estrella del Nether proporcionaría la energía necesaria para despertarla."
+			]
+			id: "2C93DAC03595769F"
+			rewards: [
+				{
+					id: "0CBC59ADD5BA3B9C"
+					item: {
+						Count: 1
+						id: "tarotcards:the_chariot"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "440C7EC6C6C6E2A6"
+					item: {
+						Count: 1
+						id: "simplyswords:thunderbrand"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0451936804FA7762"
+					item: "skillcloaks:red_sack"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "560090A76111CD0F"
+					table_id: 7386055547922529481L
+					type: "loot"
+				}
+				{
+					count: 4
+					id: "1888BD704F9A9CF5"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			subtitle: "¿O quizás Recreados?"
+			tasks: [{
+				advancement: "cataclysm:kill_harbinger"
+				criterion: ""
+				id: "3FA162F77434B551"
+				type: "advancement"
+			}]
+			title: "El Wither, Renacido"
+			x: -0.5d
+			y: -10.0d
+		}
+		{
+			dependencies: ["70CDA5F1593DB4B2"]
+			description: [
+				"Deambulando por estos antiguos salones y túneles, te has topado con Escorpiones, la inusual muerte, más escorpiones, gente lagarto fosilizada(?), aún más escorpiones (todos increíblemente grandes), y al fondo de una cámara muy grande, varias figuras fosilizadas de mayor estatura."
+				""
+				"Parece que se requiere una ofrenda para llamar su atención..."
+				""
+				"&o&7[Pista: La tienda del Comerciante Viajero en este libro de misiones tiene un Fragmento de Joya del Desierto a la venta]"
+			]
+			id: "0B7F2B63D867D221"
+			rewards: [{
+				id: "5DF0B0D1479AE532"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "Collar de Perla"
+			tasks: [{
+				id: "4A5A607229B4F242"
+				item: "cataclysm:necklace_of_the_desert"
+				type: "item"
+			}]
+			title: "Una Ofrenda"
+			x: -0.35d
+			y: -3.4d
+		}
+		{
+			dependencies: ["0B7F2B63D867D221"]
+			description: ["Los Comerciantes Viajeros con los que te mantienes en contacto mencionaron algo sobre la naturaleza ceremonial del fragmento de joya y el collar que lo creas con él: parece que fue utilizado en un ritual de los Koboleton del pasado antiguo para contactar a sus ancestros legendarios. Ya que ya has encontrado las cámaras de adoración, utiliza el objeto para la ceremonia y apacigua la furia de la bestia ancestral para que deje de amenazar el modo de vida de los aldeanos que habitan el desierto."]
+			icon: "cataclysm:music_disc_ancient_remnant"
+			id: "33B1D3FD4C0B5514"
+			rewards: [
+				{
+					id: "11377C9F1A66AFBE"
+					item: {
+						Count: 1
+						id: "simplyswords:soulpyre"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "69952CC7BD82FE7F"
+					item: "skillcloaks:blue_sack"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7928480DE1BBE653"
+					table_id: 7386055547922529481L
+					type: "loot"
+				}
+				{
+					count: 3
+					id: "4DA1DD99BD28FD39"
+					item: "paraglider:paraglider"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "14566057DA912EF4"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+			]
+			subtitle: "Un Alimento básico funerario en Regiones áridas."
+			tasks: [{
+				entity: "cataclysm:ancient_remnant"
+				icon: "cataclysm:remnant_skull"
+				id: "331CDAB944917322"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Restos Conservados"
+			x: -2.04d
+			y: -1.7d
+		}
+		{
+			dependencies: ["2542D8A6894816C6"]
+			description: ["El Ojo te conduce a una pirámide antigua bastante estándar. Abundante piedra arenisca, forma de pirámide, muy antigua."]
+			icon: "minecraft:sandstone"
+			id: "70CDA5F1593DB4B2"
+			rewards: [{
+				count: 3
+				id: "1782568B675839C9"
+				item: "minecraft:golden_apple"
+				type: "item"
+			}]
+			subtitle: "Quizás momias, quizás no."
+			tasks: [{
+				icon: "minecraft:chiseled_sandstone"
+				id: "397BEEBF069AE7BF"
+				structure: "cataclysm:cursed_pyramid"
+				type: "structure"
+			}]
+			title: "Saqueador Antiguo"
+			x: 1.36d
+			y: -4.25d
+		}
+		{
+			dependencies: ["1C5EA7D62BAF2108"]
+			description: ["Una vez que coloques la ofrenda en el altar, todo el área se impregna de un terror incomprensible. Tras solo unos momentos, aparece la fuente de ese terror: un ser inenarrable proveniente de las profundidades que hace que las otras criaturas serpentinas a las que has desafiado parezcan meros gusanos en fuerza. Este será un desafío digno, y superarlo asegurará la seguridad de tus aliados marítimos."]
+			icon: "cataclysm:music_disc_the_leviathan"
+			id: "746DE905D45A396C"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7FF8F62C5E635D74"
+					table_id: 7386055547922529481L
+					type: "loot"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5072E26836583848"
+					table_id: 255314140086928802L
+					type: "loot"
+				}
+				{
+					id: "186AD37C9E3A2F74"
+					item: {
+						Count: 1
+						id: "runes_of_power:water_rune"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					command: "/skills add @p MAGIC 2"
+					elevate_perms: true
+					icon: "sophisticatedbackpacks:xp_pump_upgrade"
+					id: "558934390AE10306"
+					title: "2 Niveles de Magia"
+					type: "command"
+				}
+				{
+					count: 4
+					id: "47E44324C55EA91D"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+			]
+			subtitle: "Más grande por dentro"
+			tasks: [{
+				entity: "cataclysm:the_leviathan"
+				id: "043F030DD013235B"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Gran Serpiente"
+			x: 11.049999999999999d
+			y: -1.7d
+		}
+		{
+			dependencies: ["3E8C7D92F99496BE"]
+			description: ["El Ojo muestra el camino a una ciudad sumergida. Columnas de Piedra y amplias avenidas hundidas guían el camino a través de una metrópolis extensa de algas marinas y prismarina. La ciudad está habitada por una especie de cultura marina de seres aparentemente alienígenas y sus creaciones."]
+			icon: "minecraft:stone_bricks"
+			id: "45FBEABEBA7CC09E"
+			rewards: [
+				{
+					count: 3
+					id: "2F3B0C7B10ACE0A6"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "73218BA1F7EABEA9"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:water_breathing"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "23DAD9EB4218B350"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [{
+								id: "minecraft:respiration"
+								lvl: 3s
+							}]
+						}
+					}
+					type: "item"
+				}
+			]
+			subtitle: "Una ciudad entera..."
+			tasks: [{
+				icon: "minecraft:chiseled_stone_bricks"
+				id: "78AFAE165BEF2155"
+				structure: "cataclysm:sunken_city"
+				type: "structure"
+			}]
+			title: "Perdido en las Profundidades"
+			x: 7.6499999999999995d
+			y: -4.25d
+		}
+		{
+			dependencies: ["45FBEABEBA7CC09E"]
+			description: [
+				"En el centro de la ciudad se encuentra una inmensa cámara con un altar central. Los Profundinos utilizan algún tipo de objeto místico como sacrificio para invocar o comunicarse con una criatura monstruosa."
+				""
+				"Esto podría ser la fuente de los temores de los aldeanos. Reúne los componentes para el objeto sacrificial e invoca a esta bestia para que puedas poner fin a la amenaza que representa para las comunidades marítimas."
+				""
+				"&o&7[Pista: Crea el objeto con un Atame de los Hechiceros Profundinos, algo del coral que los Profundinos usan para construir sus centinelas de gólem, y algunos materiales marinos varios.]"
+			]
+			id: "1C5EA7D62BAF2108"
+			rewards: [
+				{
+					id: "2FA0D9A75B465BD1"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5F145A718A215009"
+					table_id: 255314140086928802L
+					type: "loot"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "7E6867522EE80BE7"
+				item: "cataclysm:abyssal_sacrifice"
+				type: "item"
+			}]
+			title: "Sacrificio"
+			x: 9.35d
+			y: -3.4d
+		}
+		{
+			dependencies: ["18EB86F91CBBCCC6"]
+			description: ["Los rumores de una prisión para almas condenadas persisten en las regiones más frías. Las energías necrománticas sentidas y los seres espectrales avistados te inspiran a usar algunas membranas fantasmales y partes de no-muertos para buscar esta espeluznante instalación de contención."]
+			id: "61D844D0984712D2"
+			rewards: [{
+				id: "5DE817C4CF95E5B5"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "Meramente malas intenciones"
+			tasks: [{
+				id: "72AE52195EB43A15"
+				item: "cataclysm:cursed_eye"
+				type: "item"
+			}]
+			title: "Ojo Maligno"
+			x: 7.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["61D844D0984712D2"]
+			description: ["El ojo te guía hacia una extensa estructura de piedra en los páramos helados, construida principalmente de piedra. Uno podría entender el deseo de escapar, pues las paredes de piedra son lo suficientemente frías sin estar construidas en un lugar frío."]
+			id: "11E7037466E40CA8"
+			rewards: [
+				{
+					id: "4BD417566B3DE662"
+					item: "minecraft:gold_block"
+					type: "item"
+				}
+				{
+					id: "021C16300C266E77"
+					item: "minecraft:phantom_membrane"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "658D1CFADE9132E0"
+					table_id: 7386055547922529481L
+					type: "loot"
+				}
+			]
+			shape: "square"
+			subtitle: "Como un congelador de almas."
+			tasks: [{
+				advancement: "cataclysm:find_frosted_prison"
+				criterion: ""
+				id: "60FFD80D84D16527"
+				type: "advancement"
+			}]
+			title: "Una Penitenciaría Congelado."
+			x: 7.5d
+			y: -10.0d
+		}
+		{
+			dependencies: ["11E7037466E40CA8"]
+			description: [
+				"En las profundidades de este infierno helado, una lápida se alza sobre un estrado. No hay indicación de cuyo cadáver yace aquí, si es que alguno, pero un miasma de oscura intención lo envuelve por completo."
+				""
+				"Te acercas y el más leve contacto provoca una reacción violenta, la niebla se arremolina rápidamente y un espectro masivo con armadura emerge de la tumba, alas espectrales extendidas que cubren la estancia con oscuridad. No había cadáver en la tumba, solo un constructo forjado de numerosas almas malvadas."
+			]
+			id: "03057AA4E7A279E7"
+			rewards: [
+				{
+					id: "02836A11BE157BCC"
+					item: {
+						Count: 1
+						id: "tarotcards:the_devil"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "0B9F0B3D517BEEC7"
+					item: {
+						Count: 1
+						id: "simplyswords:shadowsting"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "607E9928611B18A2"
+					item: "skillcloaks:blue_sack"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1836B120CC3BB759"
+					table_id: 7386055547922529481L
+					type: "loot"
+				}
+				{
+					count: 4
+					id: "4B20D10906CB4D92"
+					item: "lootbundles:fragment"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			subtitle: "Corrupción Compuesta"
+			tasks: [{
+				entity: "cataclysm:maledictus"
+				icon: {
+					Count: 1
+					id: "cataclysm:cursium_helmet"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "2FCECDE6B67026AD"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Una Compilación de la Maldad"
+			x: 9.375d
+			y: -10.0d
+		}
+		{
+			dependencies: ["43A5B83862D9E94C"]
+			description: ["Los gladiadores menores de esta arena dejan tras de sí brasas que se extinguen lentamente, los últimos vestigios de la furia que los atrapó en el coliseo infernal en primer lugar. Aún irradian energía y recolectarlos en un montón provoca que se transmuten en una fuente más potente de calor y ira."]
+			id: "128F91F61D051973"
+			rewards: [{
+				id: "08C3809924F714B4"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "El Calor Eterna de la Batalla"
+			tasks: [{
+				id: "4BAB67C216FEE463"
+				item: "cataclysm:burning_ashes"
+				type: "item"
+			}]
+			title: "Brasas Furiosas"
+			x: -1.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["18EB86F91CBBCCC6"]
+			description: [
+				"¿Buscas penetrar el velo, viajero? ¿Caminar donde la luz de tu mundo no se atreve a pisar? Entonces debes craftear la brújula que apunta a ninguna parte."
+				""
+				"El Ojo de Nada. No es meramente una herramienta; es una paradoja contenida en forma. Craftearlo es sostener un espejo al abismo. Al unir los materiales, sentirás el vacío gélido del espacio entre las estrellas. El Ojo no \"ve\" de la manera en que tú entiendes. Anhela. Busca su hogar en el silencio."
+				""
+				"Termina tu trabajo. Levanta el Ojo en alto. No te alarmes cuando te atraiga a tu misma esencia, guiándote hacia los fríos y olvidados rincones de la realidad. Seguir su mirada, pues te conduce a la Catedral del Vacío, un monumento a una pena tan profunda que destrozó los límites de la vida y la muerte."
+			]
+			hide_until_deps_complete: true
+			id: "1F3E4F7584A6D25E"
+			rewards: [{
+				id: "6AAA99D50B6C55D1"
+				item: "minecraft:echo_shard"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0C65E286871F4615"
+				item: "traveloptics:eye_of_nothingness"
+				type: "item"
+			}]
+			title: "La Mirada del Vacío"
+			x: 5.95d
+			y: -3.4d
+		}
+		{
+			dependencies: ["1F3E4F7584A6D25E"]
+			description: [
+				"El Ojo te ha guiado al santuario, pero el salón está en silencio. El Warden de la Noche se encuentra ante ti, no como un guardián, sino como una estatua de tristeza, bloqueada en un sueño pétreo y profundo. Es una cáscara que ya no se mueve, atada por una promesa que ha superado su propia alma."
+				""
+				"Para liberarlo, debes encontrar el Excruciante."
+				""
+				"Yace dentro de las sombras de la catedral, un artefacto retorcido que palpita con el potencial para un ritual. La inscripción susurra que puede \"salvar a alguien,\" pero no te dejes engañar por la suavidad de esa palabra. Pues para un ser como este, la salvación no es una mano curativa; es la liberación de la muerte."
+				""
+				"Debes realizar el ritual. Usa el Excruciante para perforar su sueño. Pero ten cuidado: no despertará amablemente."
+				""
+				"Cuando sus ojos se abran, el vacío gritará. Te atacará con la desesperación de un hombre que ha olvidado cómo morir. Cambiará su forma, primero desatando magia sobre ti, luego acechándote con golpes cuerpo a cuerpo letales, y finalmente fusionando ambos en una tormenta caótica. No confíes en un solo elemento, pues se adapta a tus ataques. Trae toda la amplitud de tu conocimiento mágico, al menos tres escuelas de hechicería, o tus hechizos se romperán contra su determinación."
+				""
+				"Observa las sombras. Si se teletransporta dos veces, esquiva al instante para evitar su guadaña. Y cuando comience a canalizar la estrella moribunda para aniquilarte, ten tus contrahechizos preparados. Debes extinguir su luz antes de que explote en supernova."
+				""
+				"Despiértalo, viajero. Y luego, concédeles el End que se ha ganado."
+			]
+			hide_until_deps_complete: true
+			icon: "traveloptics:excrucis"
+			id: "52A745EB3D29C2E8"
+			rewards: [
+				{
+					id: "6AB9A5D9E08ED168"
+					item: {
+						Count: 1
+						id: "simplyswords:dormant_relic"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "374B1332939F208F"
+					item: {
+						Count: 1
+						id: "tarotcards:the_world"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "227FF860EEACB20B"
+					item: "irons_spellbooks:ancient_knowledge_fragment"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "2F04040CE1073E1D"
+					item: "irons_spellbooks:legendary_ink"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "42658736EAC4DF42"
+					table_id: 7386055547922529481L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "56401A4EBDBDF7CC"
+					item: "traveloptics:excrucis"
+					title: "Encuéntralo."
+					type: "item"
+				}
+				{
+					entity: "traveloptics:the_nightwarden"
+					icon: "traveloptics:withered_excrucis"
+					id: "76FFA98373C281F7"
+					title: "Y ponga fin a su sufrimiento."
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "El Eco de la Promesa"
+			x: 7.6499999999999995d
+			y: -1.7d
+		}
+		{
+			dependencies: ["18EB86F91CBBCCC6"]
+			description: ["¡Craftea el ojo para transportarte a ¡la Acrópolis!"]
+			id: "7F42B4FD632890C0"
+			rewards: [
+				{
+					count: 2
+					id: "3CE57B25E4A31154"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "10F2A34FB6A58F8B"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "4248D5770B54F2D8"
+				item: "cataclysm:storm_eye"
+				type: "item"
+			}]
+			x: 3.4d
+			y: -3.4d
+		}
+		{
+			dependencies: ["7F42B4FD632890C0"]
+			description: ["¿Serás capaz de superar el desafío de navegar hasta su guarida y aventurarte en el cielo para derrotarlo?"]
+			id: "2CC5ADF4353BA3AC"
+			rewards: [{
+				id: "5F866DB1C65169A2"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "cataclysm:find_acropolis"
+				criterion: ""
+				id: "63710FA911FD5437"
+				type: "advancement"
+			}]
+			x: 2.55d
+			y: -1.7d
+		}
+		{
+			dependencies: ["2CC5ADF4353BA3AC"]
+			description: [
+				"El nuevo jefe del Cataclismo añade un temible residente de Agua al Overworld. Una vez que hayas llegado a la mazmorra, elimina a las bestias en el camino para conocer a &bScyilla!"
+				""
+				"Buscarás una &bAncla GIGANTE &fsimplemente haz clic en ella y ¡el jefe será invocado!"
+			]
+			id: "272C65B9555A116D"
+			rewards: [
+				{
+					id: "269187EECD423F5A"
+					item: "cataclysm:essence_of_the_storm"
+					random_bonus: 1
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5511F651A98FBAAB"
+					table_id: 7386055547922529481L
+					type: "loot"
+				}
+				{
+					id: "297BD969B4294DFA"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "4CC5A622CE14D50A"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							ISB_Spells: {
+								data: [{
+									id: "traveloptics:hydroshot"
+									index: 0
+									level: 7
+									locked: 1b
+								}]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			subtitle: "Seguir el ojo hasta el Antro."
+			tasks: [{
+				entity: "cataclysm:scylla"
+				icon: "cataclysm:ceraunus"
+				id: "6751C59B382DD86B"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&bScylla te espera!"
+			x: 0.85d
+			y: -1.7d
+		}
+		{
+			dependencies: ["2CC5ADF4353BA3AC"]
+			description: [
+				"Algo así como un mini jefe en la mazmorra. ¡No te puedes perder a este grandote con la garra!"
+				""
+				"Deja caer un hechizo de agua de hierro."
+				""
+				"Elimina a &aClawdin"
+			]
+			id: "74AB6E993370A8C7"
+			rewards: [
+				{
+					id: "7952BF114D534ACA"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					exclude_from_claim_all: true
+					id: "356FD2EADFEDA88B"
+					table_id: 377933700796306313L
+					type: "loot"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "47CB75D025E18B79"
+					table_id: 3283448521356161865L
+					type: "loot"
+				}
+			]
+			subtitle: "Si te encuentras con este tipo, ¡elimínalo!"
+			tasks: [
+				{
+					entity: "cataclysm:clawdian"
+					id: "2AD73CC877DDB442"
+					type: "kill"
+					value: 1L
+				}
+				{
+					advancement: "cataclysm:kill_clawdian"
+					criterion: ""
+					id: "64A9F241E46C9204"
+					type: "advancement"
+				}
+			]
+			title: "¡No Tan Sencillo Ahora!"
+			x: 2.55d
+			y: 0.0d
+		}
+	]
+	title: "Acto III - &4&7&o Prueba de los Inmortales"
+}
